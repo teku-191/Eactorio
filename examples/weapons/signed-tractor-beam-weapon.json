@@ -1,0 +1,14 @@
+{
+  // 片段：放进单位 weapons 数组。单位用的差扰武器（带符号拉力）。
+  "type": "SignedTractorBeamWeapon",
+  "beamRange": 200,            // 光束射程
+  "force": 16,                 // 基础拉力（负 = 推）
+  "scaledForce": 9,            // 随距离缩放的力
+  "damage": 0,                 // 每秒伤害（0 = 不伤害）
+  "status": "none",            // 命中附加的状态效果
+  "statusDuration": 300,
+  "statusChance": 1,
+  "targetAir": true, "targetGround": true,
+  "laserWidth": 0.6,
+  "laserSprite": "laser-white"
+}

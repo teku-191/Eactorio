@@ -1,0 +1,17 @@
+{
+"type": "UnitAssemblerModule",
+"category": "units",
+"research" : "常规机甲组装厂",
+"requirements": [
+"lead/40"
+"silicon/60"
+"tungsten/20"
+],
+"consumes": {
+"power": 1
+},
+"regionSuffix": "-dark",
+"researchCostMultiplier": 0.75,
+"size": 3
+"tier":0
+}

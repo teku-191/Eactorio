@@ -1,0 +1,38 @@
+{
+  // HealthUnitType：新建单位用 "template" 指定这个 UnitType，单位本体上的 Health 部件才有生命值上下文。
+  // 注意：template 只对“新建单位”（新文件名/新内容名）生效；不能用来给原版已有单位改类。
+  "template": "HealthUnitType",
+  "type": "flying",
+  "flying": true,
+  "health": 1000,
+  "speed": 1.6,
+  "accel": 0.1,
+  "drag": 0.05,
+  "hitSize": 10,
+  "parts": [
+    {
+      // HealthShapePart：属性在 满血起始值 -> 空血目标值 间插值；minHealth/maxHealth 是 0~1 的百分比
+      "type": "HealthShapePart",
+      "circle": true,
+      "radius": 9, "radiusTo": 4,
+      "color": "00ff88", "colorTo": "ff2200",
+      "minHealth": 0.2
+    },
+    {
+      "type": "HealthHaloPart",
+      "shapes": 4, "sides": 4,
+      "haloRadius": 15, "haloRadiusTo": 7,
+      "radius": 3, "radiusTo": 1.5,
+      "color": "7fd7ff", "colorTo": "ff3b3b",
+      "minHealth": 0.2
+    },
+    {
+      // HealthArcPart：进度 = 生命值（满血扫满由 invertHealth 决定）
+      "type": "HealthArcPart",
+      "radius": 22, "hollow": true, "stroke": 2,
+      "invertHealth": true,
+      "color": "ffd37f", "colorTo": "ff3b3b",
+      "minHealth": 0.2
+    }
+  ]
+}

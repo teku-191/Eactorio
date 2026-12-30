@@ -1,0 +1,171 @@
+{
+  "type": "MultiCrafter",
+  "category": "units",
+  "size": 3,
+  "health": 300,
+  "requirements": [
+      "graphite/150",          
+      "silicon/210"       
+      "tungsten/30"     
+  ],
+  "research": {
+"parent": "ground-factory"
+"objectives": [	
+            {
+			    "type": "OnSector",//着陆后解锁
+				//"type": "SectorComplete",//占领后解锁
+				"preset": "N218"//区块名称
+			}
+        ]
+}
+  "maxEfficiency": 3,
+  "overheatScale": 0.5,
+  "itemCapacity": 200,
+  "liquidCapacity": 200,
+  "rotate": true,
+  "rotateDraw": false,
+ // "alwaysUnlocked" : true,
+
+  "recipes": [
+  //尖刀配方
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/1",     
+     "ei-core-小铅块/1"
+      ],      
+      "outputPayloads": [
+      "dagger/1"
+      ],
+      "craftTime": 450,      
+      "inputPower": 4,
+    }
+    //新星配方
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/3",     
+     "ei-core-小铅块/2",     
+     "titanium-wall/8"
+      ],      
+      "outputPayloads": [
+      "nova/1"
+      ],
+      "craftTime": 1200,      
+      "inputPower": 4,
+    }
+    //爬虫
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/1",     
+     "copper-wall/4"
+      ],      
+      "outputPayloads": [
+      "crawler/1"
+      ],
+      "craftTime": 300,      
+      "inputPower": 4,
+    }
+    //星辉
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/2",     
+     "copper-wall/4"
+      ],      
+      "outputPayloads": [
+      "flare/1"
+      ],
+      "craftTime": 450,      
+      "inputPower": 4,
+    }
+    //独影
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/3",      
+     "ei-core-小铅块/2"
+      ],      
+      "outputPayloads": [
+      "mono/1"
+      ],
+      "craftTime": 900,      
+      "inputPower": 4,
+    }
+    //梭鱼
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/2",     
+     "ei-core-小玻璃块/4"
+      ],      
+      "outputPayloads": [
+      "risso/1"
+      ],
+      "craftTime": 1050,      
+      "inputPower": 4,
+    }    
+    //潜螺
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/2",     
+     "titanium-wall/8"     
+      ],      
+      "outputPayloads": [
+      "retusa/1"
+      ],
+      "craftTime": 900,      
+      "inputPower": 4,
+    }    
+    //围护
+    {
+      "inputPayloads": [
+     "beryllium-wall/8",     
+     "ei-core-小硅块/5"
+      ],      
+      "outputPayloads": [
+      "stell/1"
+      ],
+      "craftTime": 1020,      
+      "inputPower": 6,
+    }
+    //挣脱
+    {
+      "inputPayloads": [
+     "ei-core-小石墨块/5",     
+     "ei-core-小硅块/7"
+      ],      
+      "outputPayloads": [
+      "elude/1"
+      ],
+      "craftTime": 900,      
+      "inputPower": 6,
+    }    
+    //天守
+    {
+      "inputPayloads": [
+     "beryllium-wall/10",     
+     "ei-core-小硅块/7"
+      ],      
+      "outputPayloads": [
+      "merui/1"
+      ],
+      "craftTime": 900,      
+      "inputPower": 6,
+    }
+  ]
+      "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	     	
+        {
+		"type":"DrawDefault"
+		//"layer":30
+		}	        	
+		{
+        "type": "DrawHeatOutput"
+        //"layer":35
+        }   
+        {
+        "type": "DrawRegion",
+        "suffix": "-t"
+        "layer":35.1
+        },       	
+	
+		]
+    },
+}

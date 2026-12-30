@@ -1,0 +1,9 @@
+{
+  // ShieldMultFireBulletType：写法同原版 FireBulletType，额外支持 shieldDamageMultiplier（对单位护盾生效；仅命中走 hitEntity 的类型有效）。
+  // 对护盾造成 伤害 × shieldDamageMultiplier 点护盾伤害；护盾击空后剩余按 伤害 − 已吸盾量/倍率 折算血量。
+  "type": "ShieldMultFireBulletType",
+  "damage": 10,
+  "speed": 5,
+  "lifetime": 40,
+  "shieldDamageMultiplier": 0.5
+}

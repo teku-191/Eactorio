@@ -1,0 +1,12 @@
+{
+	"cost":1,
+	"color": "5ec1bf",	
+	"hidden":true  
+	//"alwaysUnlocked":true,   
+	"hardness":1,
+	"healthScaling": 1,
+	"radioactivity": 0,
+	"explosiveness": 3.5,
+	"flammability": 25, 
+	"research": "cyanogen"
+}

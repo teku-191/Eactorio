@@ -1,0 +1,24 @@
+{
+  // LinkedDrill 链接钻头（来自 momiji）。
+  // 继承 LinkedBlock 的链接/库存体系，字段大多与原版 Drill 相同。
+  "type": "LinkedDrill",
+  "size": 2,
+  "health": 200,
+  "requirements": [{"item": "copper", "amount": 30}],
+  "category": "production",
+  "itemCapacity": 20,
+  "tier": 2,                    // 可挖的矿物等级
+  "drillTime": 300,             // 挖一个物品所需时间（帧）
+  "hardnessDrillMultiplier": 50,
+  "liquidBoostIntensity": 1.6,  // 液体加速倍率
+  "warmupSpeed": 0.015,
+  "drawMineItem": true,         // 钻头中心显示当前矿物
+  "drawRim": false,
+  "drawSpinSprite": true,
+  "rotateSpeed": 2,
+  "drillEffect": "mine",
+  "updateEffect": "pulverizeSmall",
+  "heatColor": "ff5512",
+  "blockedItem": null,          // 可选：遇到该矿物停止挖掘
+  "blockedItems": []            // 可选：多个禁止矿物
+}

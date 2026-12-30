@@ -1,0 +1,27 @@
+{
+  // 单位立绘状态配置：放在模组根目录的 portraits/<单位名>.json（对应贴图 portraits/<单位名>.png）。
+  // 所有字段都可省略；不写就用默认值。这里用 gamma 的示例。
+  "lowHealthPercent": 35,       // 血量低于该百分比进入受伤/低血状态
+  "idleSeconds": 5,             // 闲置多久后切换闲置状态
+  "attackHoldSeconds": 0.25,    // 攻击状态保持时间
+  "idleMoveThreshold": 0.25,
+  "lowHealthSuffix": "hurt",    // 各状态贴图后缀（对应 portraits/<单位>-<suffix>.png）
+  "idleSuffix": "idle",
+  "attackSuffix": "attack",
+  "miningSuffix": "mining",
+  "buildingSuffix": "building",
+  "clickSuffix": "click",
+  "clickIdleSuffix": "click-idle",
+  "clickDuration": 1,
+  "variants": [],               // 额外变体贴图后缀
+  "damagedHoldSeconds": 3,
+  // 状态文字池（随机抽取一句；空数组/不写表示该状态不显示文字）
+  "attackTexts": ["开火！", "别想跑。"],
+  "lowHealthTexts": ["还能……再撑一下……"],
+  "damagedTexts": ["好痛……"],
+  "idleTexts": ["……有点无聊。"],
+  "clickTexts": ["嗯？"],
+  // 各状态震动幅度
+  "attackShake": 0, "lowHealthShake": 3, "damagedShake": 3,
+  "idleShake": 0, "clickShake": 0
+}

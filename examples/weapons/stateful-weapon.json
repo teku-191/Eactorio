@@ -1,0 +1,26 @@
+{
+  // 片段：放进单位 JSON 的 weapons 数组。StatefulWeapon 才能在每 tick 推进 StatefulRegionPart，
+  // 并在绘制前把当前单位传给部件；生命值部件挂在武器上也必须用它。
+  "type": "StatefulWeapon", // 必须写，才能注册为 StatefulWeapon 子类
+  "x": 0, "y": 0,
+  "reload": 30,
+  "shootSound": "shoot",
+  "bullet": {"type": "BasicBulletType", "damage": 10, "speed": 5, "lifetime": 40},
+  "parts": [
+    {
+      "type": "StatefulRegionPart",
+      "suffix": "-barrel",
+      "layerProgress": "warmup",
+      "colorProgress": "charge",
+      "color": "ffffff", "colorTo": "ff6600"
+    },
+    {
+      // 挂在武器上的 Health 部件：由 StatefulWeapon 注入单位血量上下文
+      "type": "HealthShapePart",
+      "circle": true,
+      "radius": 8, "radiusTo": 3,
+      "color": "00ff88", "colorTo": "ff2200",
+      "minHealth": 0.2
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  // 片段：赋给普通方块 JSON 的 "drawer" 字段（方块级 drawer）。让方块部件跟随方块血量。
+  "type": "HealthDrawBlockParts",
+  "parts": [
+    {
+      "type": "HealthShapePart",
+      "circle": true,
+      "radius": 4, "radiusTo": 1,
+      "color": "9ef0c0", "colorTo": "ff4040",
+      "minHealth": 0.3, "maxHealth": 1
+    }
+  ]
+}

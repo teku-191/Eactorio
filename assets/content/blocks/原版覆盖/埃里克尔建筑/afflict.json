@@ -1,0 +1,141 @@
+{
+"maxHeatEfficiency":1.5  
+"unitSort":"grouped"
+//优先对群
+"shootType":{
+  "type": "BasicBulletType",
+  "shootEffect": {
+    "type": "MultiEffect",
+    "effects": [
+      "shootTitan",
+      {
+        "type": "WaveEffect",
+        "colorTo": "F3E979",
+        "sizeTo": 26,
+        "lifetime": 14,
+        "strokeFrom": 4
+      }
+    ]
+  },
+  "smokeEffect": "shootSmokeTitan",
+  "hitColor": "F3E979",
+  "sprite": "large-orb",
+  "trailEffect": "missileTrail",
+  "trailInterval": 3,
+  "trailParam": 4,
+  "pierceCap": 2,
+  "fragOnHit": false,
+  "speed": 5,
+  "damage": 180,
+  "lifetime": 80,
+  "status": "shocked",
+  "width": 16,
+  "height": 16,
+  "backColor": "F3E979",
+  "frontColor": "FFFFFF",
+  "shrinkX": 0,
+  "shrinkY": 0,
+  "trailColor": "F3E979",
+  "trailLength": 12,
+  "trailWidth": 2.2,
+  "hitEffect": {
+    "type": "ExplosionEffect",
+    "waveColor": "F3E979",
+    "smokeColor": "808080",
+    "sparkColor": "A9D8FF",
+    "waveStroke": 4,
+    "waveRad": 40
+  },
+  "despawnEffect": {
+    "type": "ExplosionEffect",
+    "waveColor": "F3E979",
+    "smokeColor": "808080",
+    "sparkColor": "A9D8FF",
+    "waveStroke": 4,
+    "waveRad": 40
+  },
+  "despawnSound": "explosionAfflict",
+  "shootSound": "shootAfflict",
+  "fragBullet": {
+    "type": "BasicBulletType",  
+    "status": "shocked",
+    "speed": 3,
+    "damage": 35,
+    "width": 9,
+    "hitSize": 5,
+    "height": 15,
+    "pierce": true,
+    "lifetime": 35,
+    "pierceBuilding": true,
+    "hitColor": "F3E979",
+    "backColor": "F3E979",
+    "trailColor": "F3E979",
+    "frontColor": "FFFFFF",
+    "trailWidth": 2.1,
+    "trailLength": 5,
+    "hitEffect": {
+      "type": "WaveEffect",
+      "colorFrom": "F3E979",
+      "colorTo": "F3E979",
+      "sizeTo": 4,
+      "strokeFrom": 4,
+      "lifetime": 10
+    },
+    "despawnEffect": {
+      "type": "WaveEffect",
+      "colorFrom": "F3E979",
+      "colorTo": "F3E979",
+      "sizeTo": 4,
+      "strokeFrom": 4,
+      "lifetime": 10
+    },
+    "buildingDamageMultiplier": 0.3,
+    "homingPower": 0.2
+  },
+  "intervalBullet": {
+    "type": "BasicBulletType",
+    "speed": 3,
+    "status": "shocked",
+    "damage": 35,
+    "width": 9,
+    "hitSize": 5,
+    "height": 15,
+    "pierce": true,
+    "lifetime": 35,
+    "pierceBuilding": true,
+    "hitColor": "F3E979",
+    "backColor": "F3E979",
+    "trailColor": "F3E979",
+    "frontColor": "FFFFFF",
+    "trailWidth": 2.1,
+    "trailLength": 5,
+    "hitEffect": {
+      "type": "WaveEffect",
+      "colorFrom": "F3E979",
+      "colorTo": "F3E979",
+      "sizeTo": 4,
+      "strokeFrom": 4,
+      "lifetime": 10
+    },
+    "despawnEffect": {
+      "type": "WaveEffect",
+      "colorFrom": "F3E979",
+      "colorTo": "F3E979",
+      "sizeTo": 4,
+      "strokeFrom": 4,
+      "lifetime": 10
+    },
+    "buildingDamageMultiplier": 0.3,
+    "homingPower": 0.2
+  },
+  "bulletInterval": 3,
+  "intervalRandomSpread": 20,
+  "intervalBullets": 2,
+  "intervalAngle": 180,
+  "intervalSpread": 300,
+  "fragBullets": 20,
+  "fragVelocityMin": 0.5,
+  "fragVelocityMax": 1.5,
+  "fragLifeMin": 0.5
+}
+}

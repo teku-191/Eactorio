@@ -1,0 +1,559 @@
+{
+  "type": "MultiCrafter",
+  "category": "crafting",	
+  //"details":"集 成 工 业"
+  "size": 5,
+  "health": 514,
+  "requirements": [
+    {"item": "石头?", "amount": 5},
+  ],
+  "maxEfficiency": 3,
+  "overheatScale": 0.5,
+  "itemCapacity": 40,
+  "liquidCapacity": 80,
+  "rotate": true,
+  "rotateDraw": false,
+  "alwaysUnlocked" : false,
+  "hasPower": true,
+  "hasLiquids": true,
+  "hasItems": true,
+  "maxEfficiency":2
+  "recipes": [
+  //石墨压缩机配方
+    {
+      "inputItem": {"item": "coal", "amount": 12},
+      //"inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "graphite", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 90,
+      "allowOverdrive": true
+    },
+    
+    //多重压缩机配方
+    {    
+      "inputItem": {"item": "coal", "amount": 9},      
+      "inputPower": 5.4,
+      "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "graphite", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 30,
+      "allowOverdrive": true
+    },    
+    //硅冶炼厂配方
+    {    
+      "inputItems": [
+        {"item": "coal", "amount": 6},
+        {"item": "sand", "amount": 12}
+      ],
+      "inputPower": 3,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "silicon", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 40,
+      "allowOverdrive": true
+    },    
+    //热能坩埚配方
+    {    
+      "inputItems": [
+        {"item": "coal", "amount": 6},
+        {"item": "sand", "amount": 9},
+        {"item": "pyratite", "amount": 2}
+      ],
+      "inputPower": 12,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "silicon", "amount": 12}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 90,
+      "allowOverdrive": true
+    },
+    //窑炉配方
+    {    
+      "inputItems": [
+        {"item": "lead", "amount": 6},
+        {"item": "sand", "amount": 6}
+      ],
+      "inputPower": 3.6,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "metaglass", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 30,
+      "allowOverdrive": true
+    },    
+    //塑钢压缩机配方
+    {
+      "inputItem": {"item": "titanium", "amount": 12},
+      //
+     "inputLiquid": {"liquid": "oil", "amount": 1.5},
+      "outputItems": [{"item": "plastanium", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 60,
+      "allowOverdrive": true  
+      "inputPower": 18,
+    },
+    //相位物编织器配方
+    {    
+      "inputItems": [
+        {"item": "thorium", "amount": 24},
+        {"item": "sand", "amount": 60}
+      ],
+      "inputPower": 30,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "phase-fabric", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 120,
+      "allowOverdrive": true
+    },    
+    //合金冶炼厂配方
+        {    
+      "inputItems": [
+        {"item": "copper", "amount": 5},
+        {"item": "lead", "amount": 6},
+        {"item": "titanium", "amount": 3},
+        {"item": "silicon", "amount": 5}
+      ],
+      "inputPower": 12,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "surge-alloy", "amount": 2}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 75,
+      "allowOverdrive": true
+    },    
+    //冷冻液混合器配方
+        {
+      "inputItem": {"item": "titanium", "amount": 6},
+      //
+     "inputLiquid": {"liquid": "water", "amount": 1.2},
+     // "outputItems": [{"item": "plastanium", "amount": 1}],
+      "outputLiquids": [{"liquid": "cryofluid", "amount": 1.2}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 120,
+      "allowOverdrive": true  
+      "inputPower": 6,
+    },
+    //硫化物混合器配方
+        {    
+      "inputItems": [
+        {"item": "coal", "amount": 6},
+        {"item": "lead", "amount": 12},
+        {"item": "sand", "amount": 12}
+      ],
+      "inputPower": 1.2,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "pyratite", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 80,
+      "allowOverdrive": true
+    },   
+    //爆炸物混合器配方
+            {    
+      "inputItems": [
+        {"item": "pyratite", "amount": 6},
+        {"item": "spore-pod", "amount": 6},
+      ],
+      "inputPower": 2.4,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "blast-compound", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 80,
+      "allowOverdrive": true
+    },    
+    //熔炉配方
+        {
+      "inputItem": {"item": "scrap", "amount": 25},
+      
+     //"inputLiquid": {"liquid": "oil", "amount": 0.25},
+      //"outputItems": [{"item": "plastanium", "amount": 1}],
+      "outputLiquids": [{"liquid": "slag", "amount": 5}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 10,
+      "allowOverdrive": true  
+      "inputPower": 25,
+    },
+    //孢子压缩机配方
+        {
+      "inputItem": {"item": "spore-pod", "amount": 6},
+     //"inputLiquid": {"liquid": "oil", "amount": 0.25},
+      //"outputItems": [{"item": "plastanium", "amount": 1}],
+      "outputLiquids": [{"liquid": "oil", "amount": 1.5}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 20,
+      "allowOverdrive": true  
+      "inputPower": 4.2,
+    },
+    //粉碎机配方
+        {
+      "inputItem": {"item": "scrap", "amount": 25},
+      
+     //"inputLiquid": {"liquid": "oil", "amount": 0.25},
+      "outputItems": [{"item": "sand", "amount": 25}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 40,
+      "allowOverdrive": true  
+      "inputPower": 12.5,
+    },
+    //煤炭离心机配方
+            {    
+      "inputPower": 4.2,
+      "inputLiquid": {"liquid": "oil", "amount": 0.6},
+      "outputItems": [{"item": "coal", "amount": 6}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 30,
+      "allowOverdrive": true
+    },    
+    //电弧硅炉配方
+            {    
+      "inputItems": [
+        {"item": "graphite", "amount": 3},
+        {"item": "sand", "amount": 12}
+      ],
+      "inputPower": 15,
+     // "inputLiquid": {"liquid": "water", "amount": 0.1},
+      "outputItems": [{"item": "silicon", "amount": 12}],
+      //"outputLiquids": [{"liquid": "slag", "amount": 0.1}],
+     // "updateEffect": "plasticburn",
+      "craftTime": 50,
+      "allowOverdrive": true
+    },
+    //电解机配方-臭氧    
+            {    
+      "inputPower": 4.5,
+     "inputLiquid": {"liquid": "water", "amount": 0.6},
+      //"outputItems": [{"item": "pyratite", "amount": 1}],
+      "outputLiquids": [{"liquid": "ozone", "amount": 0.24}]
+     // "updateEffect": "plasticburn",
+      "craftTime": 10,
+      "allowOverdrive": true
+    },        
+    //电解机配方-氢气  
+            {    
+      "inputPower": 4.5,
+     "inputLiquid": {"liquid": "water", "amount": 0.6},
+      //"outputItems": [{"item": "pyratite", "amount": 1}],
+      "outputLiquids": [{"liquid": "hydrogen", "amount": 0.36}]
+     // "updateEffect": "plasticburn"
+      "craftTime": 10,
+      "allowOverdrive": true
+    },   
+    //大气收集器配方
+    {      
+    "inputPower": 6,
+      "inputHeat": 72,
+      "craftTime": 80,
+       "outputLiquids": [{"liquid": "nitrogen", "amount": 0.8}]  
+    "allowOverdrive": true
+    },
+    //氧化室配方
+    {
+      "inputItem": {"item": "beryllium", "amount": 3},
+      "inputLiquid": {"liquid": "ozone", "amount": 0.1},
+      "inputPower": 1.5,
+      "outputItem": {"item": "oxide", "amount": 3},
+      "outputHeat": 15,
+      "craftEffect": "none",
+      "craftTime": 120,
+      "allowOverdrive": true
+    },
+    //电制热机配方
+    {
+      "inputPower": 10,      
+
+      "outputHeat": 18,
+      "craftEffect": "none",
+      "craftTime": 120,
+      "allowOverdrive": false
+    },    
+    //矿渣制热机配方
+    {
+      "outputHeat": 24,
+      "inputLiquid": {"liquid": "slag", "amount": 2},
+      "craftEffect": "none",
+      "craftTime": 120,
+      "allowOverdrive": false
+    },    
+    //相位物制热机配方
+    {
+      "inputItem": {"item": "phase-fabric", "amount": 6},
+      "outputHeat": 90,
+      "craftEffect": "none",
+      "craftTime": 480,
+      "allowOverdrive": false
+    },
+    //碳化物坩埚配方
+        {
+      "inputItems": [
+        {"item": "tungsten", "amount": 6},
+        {"item": "graphite", "amount": 9}
+      ],
+       "inputPower": 6,
+      "inputHeat": 120,
+      "outputItem": {"item": "carbide", "amount": 3},
+      "craftTime": 67.5,
+    },
+    //合金坩埚配方
+    {
+      "inputItem": {"item": "silicon", "amount": 9},
+      "inputHeat": 120,
+      "inputLiquid": {"liquid": "slag", "amount": 4},
+      "outputItem": {"item": "surge-alloy", "amount": 3},
+      "craftTime": 45,
+       "inputPower": 4.5,
+    },
+    //氰合成机配方
+    {
+      "inputItem": {"item": "graphite", "amount": 3},
+      "inputHeat": 120,
+       "inputPower": 6,
+      "inputLiquid": {"liquid": "arkycite", "amount": 4},
+      "outputLiquids": [{"liquid": "cyanogen", "amount": 0.6}]
+      "craftTime": 20,
+    },
+    //相位物编织器配方
+ {
+      "inputItems": [
+        {"item": "thorium", "amount": 6},
+        {"item": "sand", "amount": 18}
+      ],
+       "inputPower": 24,
+      "inputHeat": 96,
+      "inputLiquid": {"liquid": "ozone", "amount": 0.4},
+            "outputItem": {"item": "phase-fabric", "amount": 3},
+      "craftTime": 30,
+    },    
+    //以下为模组添加的工厂配方
+    //矿渣冷却槽配方
+    {
+      "inputLiquid": {"liquid": "slag", "amount": 0.63},
+            "outputItem": {"item": "scrap", "amount": 18},
+      "craftTime": 60,
+      "outputHeat": 9,      
+      "allowOverdrive": true  
+    },    
+    //矿渣电解炉配方
+    {
+      "inputItem": {"item": "silicon", "amount": 3},
+       "inputPower": 9,
+      "inputLiquid": {"liquid": "slag", "amount": 1.2},
+      "craftTime": 120,
+      "outputItems": [{"item": "sand", "amount": 3},
+      {"item": "graphite", "amount": 6}]      
+      "outputLiquids": [{"liquid": "gallium", "amount": 0.6}]
+    },        
+    //芳化室配方
+    {
+      "inputItem": {"item": "beryllium", "amount": 9},
+       //"inputPower": 3,
+      "inputLiquids": [{"liquid": "oil", "amount": 2.4},
+      {"liquid": "water", "amount": 2.4}]
+      "craftTime": 150,
+      "outputLiquids": [{"liquid": "arkycite", "amount": 16.2}]
+    },    
+    //芳油混合器配方
+    {
+      "inputItem": {"item": "beryllium", "amount": 6},
+       //"inputPower": 3,
+      "inputLiquid": {"liquid": "oil", "amount": 2.4},
+      "craftTime": 60,
+      "outputLiquids": [{"liquid": "arkycite", "amount": 8.4}]
+    },        
+    //裂变热堆配方
+    {
+      "inputItem": {"item": "thorium", "amount": 3},
+       //"inputPower": 3,
+      "inputLiquid": {"liquid": "nitrogen", "amount": 0.05},
+      "craftTime": 180,
+      "outputItem": {"item": "fissile-matter", "amount": 3},
+      "outputHeat": 30,
+    },     
+    //钨聚变堆配方
+    {
+      "inputItem": {"item": "beryllium", "amount": 6},
+      "inputPower": 37.5,
+      "inputHeat": 90,
+      "inputLiquid": {"liquid": "hydrogen", "amount": 3.6},
+            "outputItem": {"item": "tungsten", "amount": 18},
+      "craftTime": 30,
+    },   
+    //铍聚变堆配方
+    {
+      "inputHeat": 40,
+      "inputLiquid": {"liquid": "hydrogen", "amount": 2.4},
+            "outputItem": {"item": "beryllium", "amount": 12},
+      "craftTime": 15,      
+      "outputPower": 15,
+    },    
+    //原版配方
+    //温差发电机配方
+        {
+      "inputItem": {"item": "pyratite", "amount": 3},
+      "inputLiquid": {"liquid": "cryofluid", "amount": 0.3},
+    "outputPower": 54,
+      "craftTime": 220,
+    },       
+    //大型太阳能板配方
+        {
+      "craftTime": 60,      
+      "outputPower": 4.75,
+    },    
+    //钍反应堆配方
+    {
+      "inputItem": {"item": "thorium", "amount": 3},
+      "inputLiquid": {"liquid": "cryofluid", "amount": 0.12},
+    "outputPower": 45,
+      "craftTime": 360,
+    },       
+    //化学燃烧室配方
+        {
+      "inputLiquids": [{"liquid": "ozone", "amount": 0.1},{"liquid": "arkycite", "amount":2}],
+      "craftTime": 60,
+    "outputPower": 27.5,
+    },    
+    //热解发生器配方
+            {
+      "inputLiquids": [{"liquid": "slag", "amount": 1},{"liquid": "arkycite", "amount":2}],
+      "outputLiquids": [{"liquid": "water", "amount": 1 }]
+      "craftTime": 60,
+    "outputPower": 70,
+    },        
+    //通量反应堆配方
+    {
+      "inputHeat": 120,
+      "inputLiquid": {"liquid": "cyanogen", "amount": 0.15},
+      "craftTime": 60,      
+      "outputPower": 300,
+    },    
+    //瘤变反应堆配方
+    {      
+    "inputItem": {"item": "phase-fabric", "amount": 1},
+      "inputLiquids": [{"liquid": "water", "amount": 0.1666666667},{"liquid": "arkycite","amount":1.3333333334}],
+      "outputLiquids": [{"liquid": "neoplasm", "amount": 0.3333333334 }]
+      "craftTime": 180,
+    "outputPower": 140,      
+    "outputHeat": 60,  
+    },       
+    
+    //模组配方
+    //重型温差发电机配方
+    {
+      "inputHeat": 90,
+      "inputLiquid": {"liquid": "cryofluid", "amount": 0.3},
+      "craftTime": 60,      
+      "outputPower": 180,
+    },    
+    //原版配方   
+    //抽水机配方，只有基础效率
+    {      
+      "outputLiquids": [{"liquid": "water", "amount":1 }]
+      "craftTime": 60,
+      "inputPower": 9,
+    },    
+    //培养机配方，只有基础效率
+    {
+      "inputLiquid": {"liquid": "water", "amount": 1.8},
+            "outputItem": {"item": "spore-pod", "amount": 6},
+      "inputPower": 8,
+      "craftTime": 100,      
+    },    
+    //石油钻井配方，只有基础效率
+    {      
+    "inputItem": {"item": "sand", "amount": 3},
+      "inputLiquids": [{"liquid": "water", "amount": 0.45}],
+      "outputLiquids": [{"liquid": "oil", "amount": 0.6 }]
+      "craftTime": 60,
+      "inputPower": 9,
+    },       
+    //模组配方
+    //矿渣泵，只有基础效率    
+    {      
+      "outputLiquids": [{"liquid": "slag", "amount": 0.3 }]
+      "craftTime": 60,
+      "inputPower": 12,
+    },        
+    //大型矿渣泵配方
+      {      
+    "inputItem": {"item": "graphite", "amount": 3},
+      "inputLiquids": [{"liquid": "water", "amount": 0.6}],
+      "outputLiquids": [{"liquid": "slag", "amount": 0.6 }]
+      "craftTime": 120,
+      "inputPower": 15,
+    },       
+    //铍采掘场配方
+    {
+      "outputItems": [{"item": "beryllium", "amount": 4},
+      {"item": "sand", "amount": 2}]   
+      "inputPower": 3.75,
+      "craftTime": 480,      
+    },    
+    //钨采掘场配方
+    {      
+    "inputLiquids": [{"liquid": "water", "amount": 0.15}],
+      "outputItems": [{"item": "tungsten", "amount": 4},
+      {"item": "scrap", "amount": 4}]   
+      "inputPower": 4.5,
+      "craftTime": 900,      
+    },    
+    /*
+    {
+      "inputLiquids": [
+        {"liquid": "slag", "amount": 0.33333},
+        {"liquid": "arkycite", "amount": 0.66667}
+      ],
+      "outputLiquid": {"liquid": "water", "amount": 0.33333},
+      "liquidOutputDirections": [0],
+      "outputPower": 23.33333,
+      "craftEffect": "none"
+    },
+    {
+      "inputItems": [
+        {"item": "lead", "amount": 10},
+        {"item": "silicon", "amount": 10}
+      ],
+      "inputPower": 1.2,
+      "outputPayloads": [{"item": "dagger", "amount": 1}],
+      "craftTime": 900
+    },
+    {
+      "inputPayloads": [{"item": "canvas", "amount": 3}],
+      "inputPower": 1.5,
+      "outputPayloads": [{"item": "stell", "amount": 1}],
+      "inputPayloadCapacity": 10,
+      "craftTime": 2100
+    },
+    {
+      "inputPayloads": [{"item": "conveyor", "amount": 2}],
+      "outputPayloads": [{"item": "junction", "amount": 1}],
+      "outputPower": 0.5,
+      "craftTime": 20,
+      "craftEffect": "formsmoke",
+      "updateEffect": "plasticburn"
+    }*/
+  ]    
+  "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		/*{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },*/
+		"DrawDefault"
+        {
+        "type": "DrawHeatOutput"
+        }
+		]
+    },
+}

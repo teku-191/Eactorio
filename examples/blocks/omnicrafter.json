@@ -1,0 +1,40 @@
+{
+  // OmniCrafter 单配方全能工厂（半成品）：继承原版 GenericCrafter 的 outputItems/craftTime/consumes 等字段。
+  "type": "OmniCrafter",
+  "size": 3,
+  "health": 400,
+  "requirements": [
+    {"item": "silicon", "amount": 80},
+    {"item": "beryllium", "amount": 60}
+  ],
+  "category": "crafting",
+  "craftTime": 120,
+  "consumes": {
+    "items": {"items": ["beryllium/1"]},
+    "liquids": {"liquids": ["ozone/0.03333"]},
+    "power": 0.5
+  },
+  "outputItems": [{"item": "oxide", "amount": 1}],
+
+  // ---- MomijiLib 额外字段 ----
+  "randomResults": [{"item": "scrap", "amount": 1}], // 随机产出物品池
+  "randomItemCapacity": 3,   // 随机产出容量上限（-1 = 用 itemCapacity）
+  "emptyWeight": 9,          // 随机池中“空”的权重（越大越容易不出）
+  "dumpExtraItem": false,    // 物品满时是否继续产出（排空多余）
+  "dumpRandomItem": false,   // 是否自动倾倒随机产出
+  "ignoreItemFullness": false,
+  "alternateRandomDump": true, // true：一次 dump 内固定产出/随机产出轮流优先（避免随机产出永远抢不到口）
+  "heatRequirement": 10,     // 输入热量需求
+  "heatOutput": 5,           // 输出热量
+  "maxEfficiency": 2,        // 热量效率上限
+  "overheatScale": 1,
+  "splitHeat": false,        // 热量是否分摊输出
+  "attribute": "heat",       // 属性加成类型（如水/热），不启用可删
+  "baseEfficiency": 1,
+  "boostScale": 1,
+  "maxBoost": 1,
+  "minEfficiency": -1,       // 最低效率（-1 = 不限制）
+  "displayEfficiency": true,
+  "displayEfficiencyScale": 1,
+  "scaleLiquidConsumption": false
+}

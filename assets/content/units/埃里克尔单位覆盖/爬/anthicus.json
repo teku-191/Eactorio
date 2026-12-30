@@ -1,0 +1,19 @@
+{
+"legSplashDamage":21
+"legSplashRange":26
+"speed":0.65,
+"immunities":["melting","burning"]
+"abilities":[
+{
+    "type": "EnemyStatusFieldAbility",
+    //新增的反向状态场，给敌人上buff
+    "effect": "slow",
+    "duration": 180,
+    "reload": 360,
+    "range": 80,
+    "onShoot": true
+    "color":"b7b7b7"
+    "boolean":true
+}
+]
+}

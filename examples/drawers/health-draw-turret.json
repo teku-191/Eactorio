@@ -1,0 +1,17 @@
+{
+  // 片段：赋给炮塔 JSON 的 "drawer" 字段，让炮塔的部件获得建筑血量上下文。
+  // 不换这个 drawer 的话，挂在炮塔上的 Health*Part 只能显示满血起始值。
+  "type": "HealthDrawTurret",
+  "parts": [
+    {
+      "type": "HealthRegionPart",
+      "suffix": "-barrel",
+      "useHealthProgress": false, // 位移/旋转交回 progress（这里跟后坐）
+      "progress": "recoil",
+      "moveY": -4,
+      "growX": -0.2, "growY": -0.2,
+      "color": "9ef0c0", "colorTo": "ff4040",
+      "minHealth": 0.3, "maxHealth": 1
+    }
+  ]
+}

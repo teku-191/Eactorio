@@ -1,0 +1,42 @@
+{
+	"type": "Fracker",
+	"health": 540,
+	"size": 3,
+	"floating": true,
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	"liquidCapacity": 360,	
+	"itemCapacity": 20,	
+	"itemUseTime":600
+	"envRequired":0
+	//环境限制
+	//"details":"",
+	"requirements": [
+		"thorium/90"	
+		"silicon/200",
+		"tungsten/120",	
+		"surge-alloy/20",
+		"oxide/50",
+	],
+	"consumes": {
+	"power": 5
+	"liquids":{
+	    "liquids":[
+	    "ozone/0.2"
+	]  
+	},
+	"items": {
+		"items": [
+        "blast-compound/1"
+	]
+	}
+	},
+	"pumpAmount": 2.666666667,
+	"rotateSpeed": 1.25,
+	"result": "arkycite",
+	"baseEfficiency": 0,
+	"attribute": "arkycite",
+	"category": "production",
+	"research": "chemical-combustion-chamber"
+}

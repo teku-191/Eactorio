@@ -1,0 +1,15 @@
+{  
+"tier": 5,
+"alwaysUnlocked": true,
+"drillMultipliers": {
+        "scrap": 1,        
+        "sand": 1,       
+        "copper": 2,
+        "lead": 1,        
+        "coal": 1,               
+        "beryllium": 0.5,
+        "titanium": 0.3,  
+        "thorium": 0.2,        
+        "tungsten": 0.1,  
+    },
+}

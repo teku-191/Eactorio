@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+  "health": 5,	
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 1,
+  
+  "alwaysUnlocked": true,
+  "requirements": [
+  "graphite/10"
+  ],
+  "category": "defense",
+}

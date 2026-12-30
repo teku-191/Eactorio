@@ -1,0 +1,8 @@
+"rotateSpeed":1.75
+"aimChangeSpeed":1.75
+"shootType":{
+  "type": "PointLaserBulletType",
+  "damage": 210,
+  "buildingDamageMultiplier": 0.5,
+  "hitColor": "FDA981"
+}

@@ -1,0 +1,7 @@
+{
+  //"自定义天空盒. enable=true 才会接管: 原版天空盒会被关闭(PlanetParams.drawSkybox=false), 改由本模组绘制. 省略 faces 时复用原版星空(cubemaps/stars/), 只改尺寸/自转/色调. faces 顺序为 +X -X +Y -Y +Z -Z, 路径相对于模组根目录.",
+  "enable": true,
+  "scale": 1000,
+  "rotationSpeed": 5,
+  //"tint": "ffffff"
+}

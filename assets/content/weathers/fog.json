@@ -1,0 +1,19 @@
+{
+"attrs": {
+    "water": 0.25,
+    "light": -0.25
+  },  
+  "color": "ffffff",
+  "noiseColor":"ffffff"  
+  "particleRegion": "particle",
+  "drawParticles":true
+  "drawNoise": true,
+  "useWindVector": true,
+  "sizeMax": 250,
+  "sizeMin": 50,
+  "minAlpha": 0,
+  "maxAlpha": 0.1,
+  "density": 500,
+  "baseSpeed": 0.1,  
+  "opacityMultiplier": 0.5,
+}

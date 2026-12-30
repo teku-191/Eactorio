@@ -1,0 +1,446 @@
+{
+  "health": 20000,
+  "speed": 0.65,
+  "drag": 0.17,
+  "hitSize": 58,
+  "armor": 16,
+  "accel": 0.2,
+  "rotateSpeed": 1.1,
+  "faceTarget": false,
+  "moveSoundVolume": 1.1,
+  "moveSound": "shipMoveBig",
+  "moveSoundPitchMin": 0.9,
+  "moveSoundPitchMax": 0.9,
+  "trailLength": 70,
+  "waveTrailX": 23,
+  "waveTrailY": -32,
+  "trailScl": 3.5,
+  "buildSpeed": 3.5,
+  "rotateToBuilding": false,
+  "weapons": [
+     {
+     "name": "emp-cannon-mount",
+      "rotate": true,
+      "x": 17.5,
+      "y": -6.5,
+      "reload": 65,
+      "shake": 3,
+      "rotateSpeed": 2,
+      "shadow": 30,
+      "shootY": 7,
+      "recoil": 4,      
+      "mirror": true,
+      "cooldownTime": 55,
+      "shootSound": "shootNavanax",
+      "bullet": {
+        "type": "EmpBulletType",
+        "scaleLife": true,
+        "lightOpacity": 0.7,
+        "unitDamageScl": 0.5,
+        "healPercent": 20,
+        "timeIncrease": 3,
+        "timeDuration": 180,
+        "powerDamageScl": 4,
+        "powerSclDecrease": 0.1,
+        "damage": 60,
+        "hitColor": "98ffa9",
+        "lightColor": "98ffa9",
+        "lightRadius": 70,
+        "clipSize": 250,
+        "shootEffect": "hitEmpSpark",
+        "smokeEffect": "shootBigSmoke2",
+        "lifetime": 75,
+        "sprite": "circle-bullet",
+        "backColor": "98ffa9",
+        "frontColor": "ffffff",
+        "width": 12,
+        "height": 12,
+        "shrinkY": 0,
+        "speed": 5,
+        "trailLength": 20,
+        "trailWidth": 6,
+        "trailColor": "98ffa9",
+        "trailInterval": 3,
+        "splashDamage": 190,
+        "splashDamageRadius": 100,
+        "hitShake": 4,
+        //"trailRotation": true,
+
+"trailLength": 20,
+"trailWidth": 6,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "none",  
+"hitColor":"98ffa9",
+      "status": "瘫痪",	
+      "statusDuration": 180,
+        "hitSound": "explosionNavanax",
+        "hitEffect":{	
+        "type": "ParticleEffect",
+	"particles": 1,  
+	"baseLength": 0,
+	"length":0,
+	"lifetime": 7,
+	"sizeFrom": 100,
+	"sizeTo": 100,
+	"colorFrom": "98ffa9",
+	"colorTo": "98ffa900",
+	"cone":0 
+	}     
+	 "fragBullets":1,
+"fragBullet":{
+"type":"ArtilleryBulletType"
+"speed":0
+"damage":0
+"despawnSound":"none",
+"hitEffect":"none"
+"despawnEffect":"none"
+"knockback":0,
+"lifetime":50,
+"width":0
+"height":0,
+"collidesTiles":false,
+"backColor":"00000000",
+"frontColor":"00000000",
+"smokeEffect":"none",
+"reflectable":false
+//是否可被反弹
+"absorbable":false
+//是否可被护盾吸收
+"hittable":false
+//是否能被点防御拦截  
+"parts":[
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":110,
+"color":"98ffa9",
+"stroke":3,
+"strokeTo":0,
+//"radiusTo":8,
+"radius":100
+},
+{
+"type":"shapePart",
+"hollow":false,
+"circle":true,
+"y":0,
+"layer":110,
+"color":"98ffa9",
+"stroke":1.7,
+"strokeTo":0,
+"radiusTo":0,
+"radius":10
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98ffa9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":5,
+"haloRadius":100,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":10,
+"triLengthTo":0,
+"triLength":60
+"radiusTo":0,
+"radius":15
+//"radiusTo":5
+"haloRotation":0
+},         
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98ffa9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":5,
+"haloRadius":10,
+"haloRadiusTo":0,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":0,
+"triLength":60
+"radiusTo":0,
+"radius":7
+//"radiusTo":5
+"haloRotation":0
+},         
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98ffa9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":-5,
+"haloRadius":10,
+"haloRadiusTo":0,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":0,
+"triLength":60
+"radiusTo":0,
+"radius":7
+//"radiusTo":5
+"haloRotation":90
+},         
+]
+}	
+"intervalBullets":1
+	"intervalAngle":0
+	//"intervalSpread":
+	"bulletInterval":4
+	//分裂间隔
+	"intervalRandomSpread":0
+    "hitSound":"none"
+	"intervalBullet":{
+"type":"ArtilleryBulletType"
+"speed":0
+"keepVelocity": false,
+"damage":0
+"despawnSound":"none",
+"hitEffect":"none",
+"knockback":0,
+"lifetime":8,
+"hitEffect":"none"
+"despawnEffect":"none"
+"despawnHit":false
+"width":0
+"height":0,
+"collidesTiles":false,
+"backColor":"00000000",
+"frontColor":"00000000",
+"smokeEffect":"none",
+"reflectable":false
+//是否可被反弹
+"absorbable":false
+//是否可被护盾吸收
+"hittable":false
+//是否能被点防御拦截  
+"parts":[
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98ffa9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":30,
+"triLength":0
+"radiusTo":10,
+"radius":0
+//"radiusTo":5
+"haloRotation":90
+},         
+]	
+ "fragBullets":1,
+ "fragRandomSpread": 0,
+"fragSpread": 0,
+"fragBullet":{
+"type":"ArtilleryBulletType"
+"speed":0
+"damage":0
+"despawnSound":"none",
+"hitEffect":"none",
+"knockback":0,
+"lifetime":8,
+"width":0
+"height":0,
+"collidesTiles":false,
+"backColor":"00000000",
+"frontColor":"00000000",
+"smokeEffect":"none",
+"reflectable":false
+//是否可被反弹
+"absorbable":false
+//是否可被护盾吸收
+"hittable":false
+//是否能被点防御拦截  
+"hitEffect":"none"
+"despawnEffect":"none"
+"parts":[
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98ffa9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":0,
+"triLength":30
+"radiusTo":0,
+"radius":10
+//"radiusTo":5
+"haloRotation":90
+},         
+]	
+}
+}	
+}
+}
+    {
+			"name": "plasma-laser-mount",
+			"reload": 300,
+			"alternate": false,
+			"x": 21,
+			"y": -29.25,
+			"shootY": 7,
+			"rotate": true,
+			//"top": false,
+			"recoil": 0,
+			//"cooldownTime": 60,
+			"inaccuracy": 0,
+			"rotateSpeed": 3.5,
+			"mirror": true,
+			"loopSound": "shootSublimate",
+			"alwaysContinuous": true,
+		
+			"bullet": {
+				"type": "ContinuousFlameBulletType",
+				"damage": 54,	
+				"incendChance": 0,
+				"status": "melting",
+				"statusDuration": 180,
+				"flareLength": 15
+"flareWidth": 5
+				"laserAbsorb": true,
+				"smokeEffect": "none"
+			"shootEffect": "none"
+				"lightColor": "98ffa988",
+				"flareColor": "98ffa9",
+				"healPercent": 0.5,
+				"hitColor": "98ffa9",
+				"colors": [
+				  "98FFA933",
+  "98FFA980",
+  "B6FFCBFF",
+  "FFFFFFFF"
+				],
+				"length": 120,
+				"width": 2
+			}
+		}   
+		{
+			"name": "plasma-laser-mount",
+			"reload": 300,
+			"alternate": false,
+			"x": 21,
+			"y": 12.5,
+			"shootY": 7,
+			"rotate": true,
+			//"top": false,
+			"recoil": 0,
+			//"cooldownTime": 60,
+			"inaccuracy": 0,
+			"rotateSpeed": 3.5,
+			"mirror": true,
+				"loopSound": "shootSublimate",
+			"alwaysContinuous": true,
+		
+			"bullet": {
+				"type": "ContinuousFlameBulletType",
+				"damage": 54,	
+				"incendChance": 0,
+				"status": "melting",
+				"statusDuration": 180,
+				"flareLength": 15
+"flareWidth": 5
+				"laserAbsorb": true,
+				"smokeEffect": "none"
+				"shootEffect": "none"
+				"lightColor": "98ffa988",
+				"flareColor": "98ffa9",
+				"healPercent": 0.5,
+				"hitColor": "98ffa9",
+				"colors": [
+				  "98FFA933",
+  "98FFA980",
+  "B6FFCBFF",
+  "FFFFFFFF"
+				],
+				"length": 120,
+				"width": 2
+			}
+		}
+  ],
+  "abilities": [
+    {
+      "type": "SuppressionFieldAbility",
+      "orbRadius": 5,
+      "particleSize": 3,
+      "y": -10,
+      "particles": 10,
+      "color": "98ffa9",
+      "particleColor": "98ffa9",
+      "effectColor": "98ffa9"
+      "reload":600
+"maxDelay":900
+"range":540
+    }
+    /*{
+"type": "StatusFieldAbility",
+"effect":"overclock"
+"duration":120, 
+"reload":240, 
+"range":120,
+}*/
+{
+    "type": "ShockwaveAbility"
+    //新增的震爆塔能力，让单位可以像震爆塔一样清理子弹
+    "x": 0,
+    "y": 10,
+    "offsetFollowsRotation": true,
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+    "range": 180,
+    //半径
+    "reload": 80,
+    //间隔
+    "bulletDamage": 320,
+    //伤害
+    "falloffCount": 20,
+    //目标数，最多将伤害分摊给此数量的子弹
+    "shapeSides": 4,
+    //绘制的形状的边数
+    "shapeRadius": 6,
+    //绘制的半径
+    "shapeRotateSpeed": 1,
+    //绘制的旋转速度
+    "drawHeat": false
+    "waveColor":"98ffa9"    
+    "shapeColor":"98ffa9"
+    "heatColor":"98ffa9"
+  }
+  ]
+}

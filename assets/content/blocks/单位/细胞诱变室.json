@@ -1,0 +1,77 @@
+{
+  "type": "MultiCrafter",
+  "category": "units",
+  "size": 5,
+  "health": 600,
+  "requirements": [  
+      "silicon/250"       
+      "tungsten/150"          
+      "surge-alloy/120"            
+      "phase-fabric/90"     
+  ],
+  "research": {
+"parent": "neoplasia-reactor"
+/*"objectives": [	
+            {
+			    "type": "OnSector",//着陆后解锁
+				//"type": "SectorComplete",//占领后解锁
+				"preset": "N10"//区块名称
+			}            
+        ]*/
+}
+ // "maxEfficiency": 3,
+  "overheatScale": 0.5,
+ // "itemCapacity": 200,
+  "liquidCapacity": 250,
+  "rotate": true,
+  "rotateDraw": false,
+ // "alwaysUnlocked" : true,
+
+  "recipes": [
+  //洪潮
+    {      
+    "inputLiquids": [
+      "neoplasm/0.08333333333"
+      "water/0.25"
+      ],     
+      "outputPayloads": [
+      "renale/1"
+      ],
+      "craftTime": 360,
+      "inputPower": 5, 
+      "allowOverdrive": true
+    }
+    //祸端
+    {    
+    "inputLiquids": [
+      "neoplasm/0.3333333333"
+      "water/1"
+      ],     
+      "outputPayloads": [
+      "latum/1"
+      ],
+      "craftTime": 2160,      
+      "inputPower": 15,
+      "allowOverdrive": true
+    }
+  ]
+      "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	     	
+        {
+		"type":"DrawDefault"
+		//"layer":30
+		}	        	
+		{
+        "type": "DrawHeatOutput"
+        //"layer":35
+        }   
+        {
+        "type": "DrawRegion",
+        "suffix": "-t"
+        "layer":35.1
+        },       	
+	
+		]
+    },
+}

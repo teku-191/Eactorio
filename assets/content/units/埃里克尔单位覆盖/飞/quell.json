@@ -1,0 +1,53 @@
+{
+"immunities":["melting","burning"]
+"buildSpeed":1.5
+"abilities":[
+{
+"type":"EnergyFieldAbility",
+"x":0
+"y":0
+"damage": 45,
+"reload": 60,
+"range": 120,
+"healPercent": 1,
+"effectRadius": 5,
+"sectors": 4,
+"sectorRad": 0.22,
+"sameTypeHealMult":0.25
+"top": true,
+"color":"bf92f9"
+"damageEffect": "chainLightning",
+"status": "sapped",
+"shootSound": "shootArc",
+"statusDuration": 300,
+"maxTargets": 5
+//"hitBuildings":false
+}
+{
+    "type": "ShockwaveAbility"
+    //新增的震爆塔能力，让单位可以像震爆塔一样清理子弹
+    "x": 0,
+    "y": 0,
+    "offsetFollowsRotation": true,
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+    "range": 120,
+    //半径
+    "reload": 40,
+    //间隔
+    "bulletDamage": 140,
+    //伤害
+    "falloffCount": 10,
+    //目标数，最多将伤害分摊给此数量的子弹
+    "shapeSides": 4,
+    //绘制的形状的边数
+    "shapeRadius": 6,
+    //绘制的半径
+    "shapeRotateSpeed": 2,
+    //绘制的旋转速度
+    "drawHeat": false
+    "waveColor":"bf92f9"    
+    "shapeColor":"bf92f9"
+    "heatColor":"bf92f9"
+  }
+]
+}

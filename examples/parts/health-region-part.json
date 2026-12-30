@@ -1,0 +1,13 @@
+{
+  // 片段：放进 parts 数组。HealthRegionPart：RegionPart 带生命值驱动；可混合控制。
+  "type": "HealthRegionPart",
+  "suffix": "-barrel",
+  "useHealthProgress": false,   // false：位移/旋转交回 progress；默认 true（跟血量）
+  "progress": "recoil",
+  "moveY": -4,
+  "growX": -0.2, "growY": -0.2,  // grow 是增量：满血 1.0 倍 -> 空血 0.8 倍（写 -0.3 = 缩到 70%）
+  "useHealthGrow": true,        // growX/growY 是否跟血量
+  "useHealthMoves": true,       // moves 列表中的 x/y/rot/gx/gy 是否跟血量
+  "color": "9ef0c0", "colorTo": "ff4040", // 颜色始终跟血量，不受上面开关影响
+  "minHealth": 0.3, "maxHealth": 1
+}

@@ -1,0 +1,9 @@
+{
+  // 自定义天空盒：放在模组根目录，enable=true 才接管（关闭原版天空盒改由本库绘制）。
+  "enable": false,             // 仓库示例默认关闭
+  "scale": 50,                 // 立方体半径，会被钳到 far × 0.6
+  "rotationSpeed": 0,          // 星空自转（度/秒）
+  "tint": "ffffff",            // 贴图色调
+  // faces：6 张面贴图，顺序 +X -X +Y -Y +Z -Z，路径相对模组根目录；省略则复用原版 cubemaps/stars/
+  "faces": ["sky/px.png", "sky/nx.png", "sky/py.png", "sky/ny.png", "sky/pz.png", "sky/nz.png"]
+}

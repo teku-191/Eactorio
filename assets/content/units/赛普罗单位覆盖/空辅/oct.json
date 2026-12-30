@@ -1,0 +1,553 @@
+{
+"envDisabled":0
+"envEnabled":-1
+"mineTier":10
+"mineSpeed":10
+"lowAltitude": false,
+"range":240
+"flyingLayer":99.9
+"faceTarget":true
+"engineSize":0
+"payloadCapacity": 3600
+"parts": [
+/*{
+	"type": "RegionPart",
+	"mirror": false,
+	"x": 0,
+	"y": 0,
+	"suffix": "-top",
+	"layer": 110.1,
+	//"layerOffset": 1,
+	//"outline":false
+	//"drawRegion":false
+}*/
+//遮盖层
+      {
+      "type": "HoverPart",
+      "x": 0,
+      "y": 30,
+      "sides": 6,
+      "radius": 30,
+      "phase": 120,
+      "stroke": 4,
+      "layerOffset": -10,
+      "color": "98ffa9",
+    },    
+      {
+      "type": "HoverPart",
+      "x": 0,
+      "y": -30,
+      "sides": 6,
+      "radius": 30,
+      "phase": 120,
+      "stroke": 4,
+      "layerOffset": -10,
+      "color": "98ffa9",
+    },      
+    {
+      "type": "HoverPart",
+      "x": 0,
+      "y": 0,
+      "sides": 6,
+      "radius": 20,
+      "phase": 120,
+      "stroke": 4,
+      "layerOffset": -10,
+      "color": "98ffa9",
+    },      
+     {
+      "type": "HoverPart",
+      "x": 30,
+      "y": -7,
+      "mirror": true,
+      "radius": 35,
+      "phase": 120,
+      "stroke": 4,
+      "layer": 90,
+      "color": "98ffa9",
+    },   
+     {
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":110,
+"color":"84f490",
+"stroke":0,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":240
+},
+    {
+"type":"HaloPart",
+"y":0,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":240,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":6,
+"triLengthTo":45,
+"triLength":0
+//"radiusTo":24,
+"radius":10
+"radiusTo":8
+"haloRotation":180
+},           
+ {
+"type":"HaloPart",
+"y":0,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":-240,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":6,
+"triLengthTo":25,
+"triLength":0
+//"radiusTo":24,
+"radius":10
+"radiusTo":8
+"haloRotation":180
+},      
+/*{
+"type":"HaloPart",
+"y":-7,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f9ca97",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":29,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+"triLengthTo":45,
+"triLength":30
+//"radiusTo":24,
+"radius":12
+"radiusTo":9
+"haloRotation":45
+"layer":99.8
+},      */
+    ]
+"abilities":[
+/*{
+"type":"EnergyFieldAbility",
+"x":0
+"y":0
+"damage": 35,
+"reload": 90,
+"range": 241,
+"healPercent": 0.5,
+"effectRadius": 5,
+"sectors": 6,
+"sectorRad": 0.22,
+"sameTypeHealMult":0.25
+"top": true,
+"color":"84f490"
+"damageEffect": "chainLightning",
+"status": "electrified",
+"shootSound": "shootArc",
+"statusDuration": 300,
+"maxTargets": 30
+}*/
+{
+    "type": "IndependentForceFieldAbility",
+    //新增的高级版力墙场，有很多小功能
+    //"x": 20,
+    //x坐标
+   // "y": 0,
+    //y坐标
+    "offsetFollowsRotation": false,
+    
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+   // "rotation": 30,
+    //角度偏移 填角度制数据
+    "followRotation": false,
+    //跟随单位旋转，不开和原版一样
+    "spinSpeed": 0,
+    //自旋速度，角度/每秒
+    "attackSpinMultiplier": 1,
+    //攻击时自旋速度
+    "radius": 80,
+    //半径
+    "sides": 6,
+    //边数
+    "max": 1357,
+    //护盾容量
+       "regen": 1.5,
+    //回盾速度
+    "cooldown": 360,
+    //破盾冷却
+    "pushUnits": false,
+    //推开单位
+    "chanceDeflect": 1,
+    //反弹概率，填-1不反弹
+    "reflectVel": 1,
+    //反弹后切向速度倍率，不建议动
+    "reflectTime": 0.5
+    //反弹后剩余寿命倍率  
+    //"color": "66ddff",
+    //护盾颜色
+ // "hitFlashStrength": 0.6,
+ //受击闪烁亮度
+ // "hitFlashDuration": 0.25
+//受击闪烁持续时间
+  }
+  {
+    "type": "IndependentForceFieldAbility",
+    //新增的高级版力墙场，有很多小功能
+    //"x": 20,
+    //x坐标
+    "y": 160,
+    //y坐标
+    "offsetFollowsRotation": false,
+    
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+   // "rotation": 30,
+    //角度偏移 填角度制数据
+    "followRotation": false,
+    //跟随单位旋转，不开和原版一样
+    "spinSpeed": 0,
+    //自旋速度，角度/每秒
+    "attackSpinMultiplier": 1,
+    //攻击时自旋速度
+    "radius": 80,
+    //半径
+    "sides": 6,
+    //边数
+    "max": 1357,
+    //护盾容量
+       "regen": 1.5,
+    //回盾速度
+    "cooldown": 360,
+    //破盾冷却
+    "pushUnits": false,
+    //推开单位
+    "chanceDeflect": 1,
+    //反弹概率，填-1不反弹
+    "reflectVel": 1,
+    //反弹后切向速度倍率，不建议动
+    "reflectTime": 0.5
+    //反弹后剩余寿命倍率  
+    //"color": "66ddff",
+    //护盾颜色
+ // "hitFlashStrength": 0.6,
+ //受击闪烁亮度
+ // "hitFlashDuration": 0.25
+//受击闪烁持续时间
+  }  
+  {
+    "type": "IndependentForceFieldAbility",
+    //新增的高级版力墙场，有很多小功能
+    //"x": 20,
+    //x坐标
+    "y": -160,
+    //y坐标
+    "offsetFollowsRotation": false,
+    
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+   // "rotation": 30,
+    //角度偏移 填角度制数据
+    "followRotation": false,
+    //跟随单位旋转，不开和原版一样
+    "spinSpeed": 0,
+    //自旋速度，角度/每秒
+    "attackSpinMultiplier": 1,
+    //攻击时自旋速度
+    "radius": 80,
+    //半径
+    "sides": 6,
+    //边数
+    "max": 1357,
+    //护盾容量
+       "regen": 1.5,
+    //回盾速度
+    "cooldown": 360,
+    //破盾冷却
+    "pushUnits": false,
+    //推开单位
+    "chanceDeflect": 1,
+    //反弹概率，填-1不反弹
+    "reflectVel": 1,
+    //反弹后切向速度倍率，不建议动
+    "reflectTime": 0.5
+    //反弹后剩余寿命倍率  
+    //"color": "66ddff",
+    //护盾颜色
+ // "hitFlashStrength": 0.6,
+ //受击闪烁亮度
+ // "hitFlashDuration": 0.25
+//受击闪烁持续时间
+  }  
+  {
+    "type": "IndependentForceFieldAbility",
+    "x": 138.56,
+    "y": 80,
+    "offsetFollowsRotation": false,
+    
+    "rotation": 120,
+    "followRotation": false,
+    "spinSpeed": 0,
+    "attackSpinMultiplier": 1,
+    "radius": 80,
+    "sides": 6,
+    "max": 1357,   
+       "regen": 1.5,   
+    "cooldown": 360,
+    "pushUnits": false,
+    "chanceDeflect": 1,
+    "reflectVel": 1,
+    "reflectTime": 0.5
+  }  
+  {
+    "type": "IndependentForceFieldAbility",
+    "x": 138.56,
+    "y": -80,
+    "offsetFollowsRotation": false,
+    
+    "rotation": 240,
+    "followRotation": false,
+    "spinSpeed": 0,
+    "attackSpinMultiplier": 1,
+    "radius": 80,
+    "sides": 6,
+    "max": 1357,   
+       "regen": 1.5,   
+    "cooldown": 360,
+    "pushUnits": false,
+    "chanceDeflect": 1,
+    "reflectVel": 1,
+    "reflectTime": 0.5
+  }
+    {
+    "type": "IndependentForceFieldAbility",
+    "x": -138.56,
+    "y": 80,
+    "offsetFollowsRotation": false,
+    
+    "rotation": 60,
+    "followRotation": false,
+    "spinSpeed": 0,
+    "attackSpinMultiplier": 1,
+    "radius": 80,
+    "sides": 6,
+    "max": 1357,   
+       "regen": 1.5,   
+    "cooldown": 360,
+    "pushUnits": false,
+    "chanceDeflect": 1,
+    "reflectVel": 1,
+    "reflectTime": 0.5
+  }
+    {
+    "type": "IndependentForceFieldAbility",
+    "x": -138.56,
+    "y": -80,
+    "offsetFollowsRotation": false,
+    
+    "rotation": -240,
+    "followRotation": false,
+    "spinSpeed": 0,
+    "attackSpinMultiplier": 1,
+    "radius": 80,
+    "sides": 6,
+    "max": 1357,   
+       "regen": 1.5,   
+    "cooldown": 360,
+    "pushUnits": false,
+    "chanceDeflect": 1,
+    "reflectVel": 1,
+    "reflectTime": 0.5
+  }
+/*{
+"type": "ForceFieldAbility",
+"sides": 6,
+"radius": 240,
+"max": 9500,
+"regen": 4,
+"cooldown": 360
+}*/
+{
+"type": "SuppressionFieldAbility"
+"orbRadius": 7
+"x": 0
+"y": 0
+"reload":500
+"maxDelay":600
+"range":240
+"effectColor":"98ffa9"
+"color":"98ffa9"
+"applyParticleChance":15
+"particleColor":"98ffa9"
+"layer":104.9
+}
+{
+"type": "StatusFieldAbility",
+"effect":"御守"
+"duration":600, 
+"reload":720, 
+"range":240,
+}
+] 
+ "weapons": [
+    {
+      "targetGround":false,
+      "name": "要塞1",
+      "layerOffset":-25,
+      //"top":false
+      "shootSound": "shootLaser",
+      "reload": 160,
+      "x": -32,
+      "y": -2,
+      "rotate": true,      
+      "rotateSpeed":1
+      "rotationLimit":210
+      "baseRotation":45
+      "shoot": {
+		"type": "ShootAlternate",
+		"shots": 9,
+		"barrels": 3,
+		"spread": 5,		
+		"shotDelay": 6
+	 }
+      "bullet":{
+    "type": "MissileBulletType",
+    "speed": 3.2,
+    "damage": 37,
+    "homingPower": 0.12,
+    "width": 8,
+    "height": 8,
+    "shrinkX": 0,
+    "shrinkY": 0,
+    "drag": -0.005,
+    "homingRange": 80,
+    "keepVelocity": false,
+    "splashDamageRadius": 35,
+    "splashDamage": 25,
+    "lifetime": 70,
+    "trailColor": "84f490",
+    "backColor": "84f490",
+    "frontColor": "98ffa9",
+    "hitEffect": "blastExplosion",
+  "despawnEffect": "blastExplosion",
+    "weaveScale": 12,
+    "weaveMag": 3
+    "healPercent": 7.5,
+    "collidesTeam": true,
+    //"layer":98
+       // "width": 2,
+       // "height": 6,     
+      },
+    },
+    {
+      "targetGround":false,
+      "name": "要塞2",
+      "layerOffset":0.01,
+      //"top":false
+      "shootSound": "shootLaser",
+      "reload": 240,
+      "x": 18,
+      "y": 12,
+      "rotate": true,      
+      "rotateSpeed":1.7
+      "rotationLimit":210
+      "baseRotation":-45
+      "recoil": 0,
+      "shoot": {
+		"type": "ShootAlternate",
+		"shots": 27,
+		"barrels": 3,
+		"spread": 3.5,		
+		"shotDelay": 3
+	 }
+      "bullet":{
+    "type": "MissileBulletType",
+    "speed": 4,
+    "damage": 14,
+    "homingPower": 0.12,
+    "width": 5,
+    "height": 7,
+    "shrinkX": 0,
+    "shrinkY": 0,
+    "drag": -0.003,
+    "homingRange": 80,
+    "keepVelocity": false,
+    "lifetime": 60,
+    "trailColor": "84f490",
+    "backColor": "84f490",
+    "frontColor": "ffffff",
+    "hitEffect": "blastExplosion",
+  "despawnEffect": "blastExplosion",
+    "weaveScale": 8,
+    "weaveMag": 2
+    "healPercent": 7.5,
+    "collidesTeam": true,
+    "layer":115.1
+       // "width": 2,
+       // "height": 6,     
+      },
+    },    
+    {
+      "targetGround":false,
+      "name": "要塞2",
+      "layerOffset":0.01,
+      //"top":false
+      "shootSound": "shootLaser",
+      "reload": 240,
+      "x": 18,
+      "y": -25,
+      "rotate": true,      
+      "rotateSpeed":1.7
+      "rotationLimit":210
+      "baseRotation":-135
+      "recoil": 0,
+      "shoot": {
+		"type": "ShootAlternate",
+		"shots": 27,
+		"barrels": 3,
+		"spread": 3.5,		
+		"shotDelay": 3
+	 }
+      "bullet":{
+    "type": "MissileBulletType",
+    "speed": 4,
+    "damage": 14,
+    "homingPower": 0.12,
+    "width": 5,
+    "height": 7,
+    "shrinkX": 0,
+    "shrinkY": 0,
+    "drag": -0.003,
+    "homingRange": 70,
+    "keepVelocity": false,
+    "lifetime": 60,
+    "trailColor": "84f490",
+    "backColor": "84f490",
+    "frontColor": "ffffff",
+    "hitEffect": "blastExplosion",
+  "despawnEffect": "blastExplosion",
+    "weaveScale": 8,
+    "weaveMag": 2
+    "healPercent": 7.5,
+    "collidesTeam": true,
+    "layer":115.1
+       // "width": 2,
+       // "height": 6,     
+      },
+    },
+    ]
+}

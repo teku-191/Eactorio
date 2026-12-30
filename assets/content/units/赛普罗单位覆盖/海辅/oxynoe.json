@@ -1,0 +1,65 @@
+"weapons":[
+{
+"name": "plasma-mount-weapon",
+"reload": 5,
+"x": 4.5,
+"y": 6.5,
+"rotate": true,
+"rotateSpeed": 5,
+"inaccuracy": 10,
+"ejectEffect": "casing1",
+"shootSound": "shootFlamePlasma",
+"shootSoundVolume": 0.9,
+"shootCone": 30,
+"bullet": {
+"type": "BulletType",
+"speed": 3.4,
+"damage": 23,
+"healPercent": 3,
+"collidesTeam": true,
+"ammoMultiplier": 3,
+"hitSize": 7,
+"lifetime": 18,
+"pierce": true,
+"collidesAir": false,
+"statusDuration": 240,
+"hitEffect": "hitFlamePlasma",
+"ejectEffect": "none",
+"despawnEffect": "none",
+"status": "burning",
+"keepVelocity": false,
+"hittable": false,
+"shootEffect": {
+				"type": "ParticleEffect",
+				"particles": 13,
+				"lifetime": 33,
+				"sizeFrom": 1.88,
+				"sizeTo": 0,
+				"interp": "pow5Out",
+				"sizeInterp": "pow10In",
+				"length": 62,
+				"baseLength": 0,
+				"colorFrom": "ffffff",
+				"colorTo": "84f491",
+				"cone": 12
+			},
+}
+},
+{
+"type": "PointDefenseWeapon",
+"name": "point-defense-mount",
+"mirror": false,
+"x": 0,
+"y": 1,
+"reload": 9,
+"targetInterval": 10,
+"targetSwitchInterval": 15,
+"bullet": {
+"type": "BulletType",
+"shootEffect": "sparkShoot",
+"hitEffect": "pointHit",
+"maxRange": 100,
+"damage": 17
+}
+}
+]

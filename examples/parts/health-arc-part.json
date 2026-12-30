@@ -1,0 +1,9 @@
+{
+  // 片段：放进 parts 数组。HealthArcPart = ArcPart + 进度/颜色跟随生命值。
+  // 单位本体需要 template: HealthUnitType；武器需要 StatefulWeapon；炮塔需要 HealthDrawTurret；子弹不需要注入。
+  "type": "HealthArcPart",
+  "invertHealth": true,        // true：满血扫满、空血为空；默认相反（受伤时逐渐长满）
+  "minHealth": 0.2, "maxHealth": 1,
+  "radius": 22, "hollow": true, "stroke": 2,
+  "color": "ffd37f", "colorTo": "ff3b3b"
+}

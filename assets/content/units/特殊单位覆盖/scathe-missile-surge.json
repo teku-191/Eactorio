@@ -1,0 +1,33 @@
+{
+"abilities":[/*
+{
+"type":"MoveEffectAbility"
+"effect": "missileTrailSmokeSmall",
+"rotation": 180,
+"y": -9,
+"color": "cccca5"
+"interval": 5
+}*/
+
+{
+			"type": "EnergyFieldAbility",
+			"damage": 40,
+			"reload": 15,  
+			"sameTypeHealMult":0.5
+			"top": true,
+			"range": 220,
+			"healPercent": 5,
+			"effectRadius": 2.5,
+			"sectors": 6,
+			"sectorRad": 0.11,
+			"color":"f7e97e"
+			"damageEffect": "chainLightning",
+			"status": "shocked",
+			"shootSound": "shootArc",
+			"statusDuration": 180,
+			"x": 0,
+			"y": 0,
+			"maxTargets": 30
+		},
+]
+} 

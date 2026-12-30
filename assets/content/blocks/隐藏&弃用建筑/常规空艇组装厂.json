@@ -1,0 +1,55 @@
+{
+"type": "UnitAssembler",
+"buildVisibility":"editorOnly"
+"category": "units",
+"requirements": [
+{ "item": "oxide", "amount": 800 },
+{ "item": "surge-alloy", "amount": 700 },
+{ "item": "metaglass", "amount": 500 },
+{ "item": "titanium", "amount": 2000 },
+{ "item": "silicon", "amount": 1200 },
+{ "item": "thorium", "amount": 800 }
+],
+"regionSuffix": "-dark",
+"size": 5,
+"research": {
+"parent": "常规机甲组装厂"
+"objectives": [	
+			"ship-assembler"
+        ]
+}
+"plans": [
+{
+"unit": "antumbra",
+"time": 3600,
+"requirements": [
+"horizon/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "eclipse",
+"time": 7200,
+"requirements": [
+"zenith/2",
+"flare/6",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-合金块/1",
+"ei-core-钛块/2"
+]
+}
+],
+"areaSize": 17,
+"consumes": {
+"power": 24,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1.4"
+	]  
+}
+}
+}

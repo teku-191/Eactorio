@@ -1,0 +1,50 @@
+"envDisabled":0
+"envEnabled":-1
+"range":180
+"boostMultiplier":2.5
+"mineTier":4
+"abilities": [
+{
+"type": "ForceFieldAbility",
+"sides": 6,
+"radius": 75,
+"max": 700,
+"regen": 0.4,
+"cooldown": 360
+}
+{
+"type": "StatusFieldAbility",
+"effect":"overclock"
+"duration":120, 
+"reload":240, 
+"range":32,
+}
+]
+"weapons":[
+{
+"name":"beam-weapon"
+"top": false,
+"shake": 2,
+"shootY": 4,
+"x": 6.5,
+"reload": 55,
+"recoil": 4,
+"shootSound": "shootLancer",
+"bullet": {
+"type":"LaserBulletType"
+"damage": 45,
+"recoil": 0,
+"sideAngle": 45,
+"sideWidth": 1,
+"sideLength": 100,
+"healPercent": 10,
+"collidesTeam": true,
+"length": 180,
+"colors": [
+"98ffa966"
+"98ffa9"
+"ffffff"
+]
+}
+}
+]

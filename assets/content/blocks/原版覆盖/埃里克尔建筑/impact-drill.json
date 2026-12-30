@@ -1,0 +1,12 @@
+{ 
+"liquidBoostIntensity":2.5
+"drillMultipliers": {
+        "scrap": 9,        
+        "sand": 0.5,       
+        "copper": 2,
+        "lead": 5,        
+        "coal": 2,       
+        "titanium": 2,  
+        "beryllium": 3,
+    },
+}

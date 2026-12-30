@@ -1,0 +1,24 @@
+{
+  // LeverBlock 逻辑拉杆：点击打开配置面板（上限/下限/精度/滑条），
+  // 数值可用模组逻辑指令 mjget "value" / mjset "value" v 读写。
+  "type": "LeverBlock",
+  "category": "logic",
+  "size": 1,
+  "health": 120,
+  "requirements": [{"item": "copper", "amount": 15}],
+  // ---- MomijiLib 字段 ----
+  "defaultMin": 0,             // 滑条下限
+  "defaultMax": 100,           // 滑条上限
+  "defaultStep": 1,            // 步进
+  "defaultValue": 50,          // 初始值
+  "handleSprite": "lever-handle", // 手柄贴图名
+  "handleVertical": false,     // 手柄方向：true = 垂直
+  "handleDistance": 0.5,       // 手柄距离
+  "handleSmooth": true,        // 手柄平滑移动
+  "discreteSlider": false,     // 是否离散滑条
+  "stepSound": "click",        // 步进音效
+  "centerSound": "click",      // 中点音效
+  "soundVolume": 0.4,
+  // privileged: 原版方块字段。true = “世界拉杆”，面板只留滑条和重置，范围由世界处理器用 mjset 设置
+  "privileged": false
+}

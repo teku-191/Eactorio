@@ -1,0 +1,18 @@
+{
+	"speedMultiplier": 1,
+	"attributes":{
+	"steam":0,
+	"heat":0,
+	"spores":0,
+	"water":-1,
+	"oil":0 
+	//以下为非原版属性
+	"scraps":0,
+	"slag":1.1,
+	"tungsten":0,
+	"beryllium":0.1875,
+	"tungsten1":0,
+	"beryllium1":0.12,
+	"arkycite":1.5,
+	},//地板属性 
+}

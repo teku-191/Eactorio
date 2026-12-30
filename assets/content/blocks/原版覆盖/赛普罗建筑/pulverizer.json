@@ -1,0 +1,37 @@
+{
+"consumes": {}
+  "recipes": [
+    {
+      "inputItems": ["scrap/1"],
+      "inputPower": 0.5,
+      "outputItems": ["sand/2"],
+      "craftTime": 30,
+      "craftEffect": "pulverize"
+    },
+    {
+      "inputItems": ["graphite/4"],
+      "inputPower": 1,
+      "outputItems": ["coal/3"],
+      "craftTime": 60
+      "craftEffect": "pulverize"
+    }
+  ]
+"drawer": {
+"type": "DrawMulti",
+"drawers": [
+{
+"type": "DrawDefault"
+},
+{
+"type": "DrawRegion",
+"suffix": "-rotator",
+"spinSprite": true,
+"rotateSpeed": 2
+},
+{
+"type": "DrawRegion",
+"suffix": "-top"
+}
+]
+}
+}

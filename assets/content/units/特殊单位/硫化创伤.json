@@ -1,0 +1,105 @@
+{
+"type":"missile"
+"template": "MissileUnitType",
+"controller": "MissileAI",
+"speed": 5,
+"maxRange": 5,
+"lifetime": 270,
+"outlineColor": "2d2f39",
+"engineColor": "f8ad42",
+"trailColor": "f8ad42",
+"engineLayer": 110,
+"engineSize": 2.2,
+"engineOffset": 8,
+"rotateSpeed": 1.5,
+"trailLength": 12,
+"lowAltitude": true,
+"loopSound": "missileTrail",
+"loopSoundVolume": 0.6,
+"deathSound": "largeExplosion",
+"targetAir": false,
+"targetUnderBlocks": false,
+"fogRadius": 6,
+"health": 50,
+"targetPriority":50
+//将攻击优先级设为大值来让敌方优先攻击它
+"weapons":[
+{
+"x":0
+"y":0
+"shootCone": 360,
+"mirror": false,
+"reload": 1,
+"deathExplosionEffect": "massiveExplosion",
+"shootOnDeath": true,
+"shake": 10,
+"bullet": {
+"type":"ExplosionBulletType",
+"speed":35,
+//"damage":95, 
+"splashDamage":95,
+"splashDamageRadius":48,
+//"lightning": 4,
+//"lightningDamage": 25,
+//"lightningLength": 6,
+
+"hitColor": "f8ad42",
+"collidesAir": false,
+"buildingDamageMultiplier": 0.05,
+"incendAmount": 10,
+"incendSpread": 20,
+"incendChance": 0.75,
+"status": "burning",
+"statusDuration": 600, 
+"shootEffect": {
+    "type":"MultiEffect"
+    "effects": [
+      "massiveExplosion",
+      "titanExplosionSmall",
+      //"titanSmokeSmall",
+      {
+      "type":"WaveEffect"
+      "lifetime": 10,
+      "strokeFrom": 4,
+      "sizeTo": 60,  
+      },
+    ],
+  },
+
+}
+
+
+}
+]
+
+/*"abilities":[
+{
+"type":"MoveEffectAbility"
+"effect": "missileTrailSmokeSmall",
+"rotation": 180,
+"y": -9,
+"color": "cccca5"
+"interval": 5
+}
+{
+			"type": "EnergyFieldAbility",
+			"damage": 20,
+			"reload": 15,  
+			"sameTypeHealMult":0.5
+			"top": true,
+			"range": 120,
+			"healPercent": 5,
+			"effectRadius": 2,
+			"sectors": 6,
+			"sectorRad": 0.11,
+			"color":"f7e97e"
+			"damageEffect": "chainLightning",
+			"status": "shocked",
+			"shootSound": "shootArc",
+			"statusDuration": 120,
+			"x": 0,
+			"y": 0,
+			"maxTargets": 15
+		},
+]*/
+} 

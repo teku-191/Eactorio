@@ -1,0 +1,14 @@
+{
+  // 片段：放进 abilities 数组。EnemyStatusFieldAbility：把状态施加给范围内的敌方单位（不是友军）；
+  // 范围内没有可作用敌人时不播放波特效。effect/duration/reload/range 等字段沿用原版 StatusFieldAbility。
+  "type": "EnemyStatusFieldAbility",
+  "effect": "wet",             // 要施加的状态效果
+  "duration": 300,             // 状态持续时间（帧）
+  "reload": 600,               // 触发间隔（帧）
+  "range": 60,                 // 生效半径
+  "targetAir": true,           // 是否影响空中单位
+  "targetGround": true,        // 是否影响地面/海军单位
+  "targetDerelict": false,     // 是否影响废墟阵营
+  "requireTargetable": true,   // 跳过无敌/隐匿单位
+  "retryInterval": 10          // 范围内没敌人时多久再检测一次（tick）
+}

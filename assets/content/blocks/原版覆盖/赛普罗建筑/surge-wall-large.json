@@ -1,0 +1,6 @@
+{
+//"allowRectanglePlacement":true,
+"requirements": [
+		"surge-alloy/12",
+	],
+}

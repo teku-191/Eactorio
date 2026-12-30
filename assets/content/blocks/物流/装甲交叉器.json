@@ -1,0 +1,18 @@
+{
+"type":"Junction",
+"health":320,
+"size":1,
+"armor":1
+    "placeableLiquid":true
+	"requirements": [
+		{ "item": "metaglass", "amount": 3 },
+		{ "item": "plastanium", "amount": 3 },	
+		{ "item": "thorium", "amount": 3 },
+	],
+"category":"distribution",
+"research":"armored-conveyor",
+"speed":2,
+"capacity":20,
+"speed":0.12
+"displayedSpeed":15
+}

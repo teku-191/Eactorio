@@ -1,0 +1,8 @@
+{
+"alwaysUnlocked": true,
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"	
+"requirements": [
+		"copper/3",
+	],
+}

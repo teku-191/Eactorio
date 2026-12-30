@@ -1,0 +1,16 @@
+{
+  // CapacitorPowerTurret：在原版 PowerTurret 基础上加了一块“电池”。
+  "type": "CapacitorPowerTurret",
+  "category": "turret",
+  "size": 3,
+  "health": 1600,
+  "requirements": [{"item": "titanium", "amount": 80}, {"item": "silicon", "amount": 60}],
+  "reload": 80,
+  "range": 320,
+  "rotateSpeed": 4,
+  "shootType": {"type": "BasicBulletType", "damage": 40, "speed": 6, "lifetime": 50},
+  // ---- MomijiLib 字段 ----
+  "powerCapacity": -1,         // 电容量；-1 = 自动 = 2 × 每秒耗电（usage × 60），0 = 无电池行为
+  "sharePowerToGrid": true,    // 历史兼容字段：现在储能统一进共享电网电池池，不再影响行为
+  "consumes": {"power": 2}     // usage = 2（每秒 120 电力）→ 自动容量 240
+}

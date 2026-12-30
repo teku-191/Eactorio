@@ -1,0 +1,30 @@
+{
+"speed":1.1,
+"legSplashDamage":96
+"legSplashRange":16
+"immunities":["melting","burning"]
+"abilities":[
+{
+"type":"EnergyFieldAbility",
+"x":0
+"y":0
+"damage": 65,
+"reload": 90,
+"range": 180,
+"healPercent": 1,
+"effectRadius": 3,
+"sectors": 3,
+"sectorRad": 0.22,
+"sameTypeHealMult":0.25
+"top": true,
+"color":"8ca9e8"
+//"damageEffect": "chainLightning",
+"status": "slow",
+"shootSound": "shootArc",
+"statusDuration": 600,
+"maxTargets": 30
+"hitBuildings":false
+"targetGround":true
+}
+]
+}

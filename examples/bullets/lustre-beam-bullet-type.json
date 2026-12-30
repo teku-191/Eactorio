@@ -1,0 +1,9 @@
+{
+  // LustreBeamBulletType：可调宽度的点激光子弹（继承原版 PointLaserBulletType）。
+  // 其余字段与写法同原版 PointLaserBulletType；新增的模组字段只有 beamWidth。
+  "type": "LustreBeamBulletType",
+  "beamWidth": 1.2,            // 光束宽度（原版写死，这里可调）
+  "damage": 30,
+  "speed": 0,
+  "lifetime": 40
+}

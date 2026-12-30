@@ -1,0 +1,157 @@
+{
+  "health": 12000,
+  "armor": 12,
+  "speed": 0.7,
+  "drag": 0.17,
+  "hitSize": 44,
+  "accel": 0.2,
+  "rotateSpeed": 1.4,
+  "faceTarget": false,
+  "moveSoundVolume": 1,
+  "moveSound": "shipMoveBig",
+  "moveSoundPitchMin": 0.95,
+  "moveSoundPitchMax": 0.95,
+  "clipSize": 250,
+  "trailLength": 50,
+  "waveTrailX": 18,
+  "waveTrailY": -17,
+  "trailScl": 3.2,
+  "buildSpeed": 3,
+  "rotateToBuilding": false,
+  "range": 180,
+  "maxRange": 180,
+  "abilities": [
+    {
+      "type": "EnergyFieldAbility",
+      "damage": 45,
+      "reload": 60,
+      "range": 200,
+      "statusDuration": 360,
+      "maxTargets": 50,
+      "healPercent": 3,
+      "sameTypeHealMult": 0.5
+    }
+    
+  ],
+  "weapons": [
+    {
+      "type": "PointDefenseWeapon",
+      "name": "point-defense-mount",
+      "x": 12.5,
+      "y": -18,
+      "reload": 4,
+      "targetInterval": 8,
+      "targetSwitchInterval": 8,
+      "bullet": {
+        "shootEffect": "sparkShoot",
+        "hitEffect": "pointHit",
+        "maxRange": 200,
+        "damage": 45
+      }
+    },
+    {
+      "type": "PointDefenseWeapon",
+      "name": "point-defense-mount",
+      "x": 12.5,
+      "y": 14,
+      "reload": 4,
+      "targetInterval": 8,
+      "targetSwitchInterval": 8,
+      "bullet": {
+        "shootEffect": "sparkShoot",
+        "hitEffect": "pointHit",
+        "maxRange": 200,
+        "damage": 45
+      }
+    }
+     {
+      "mirror": false,
+      "shake": 3,
+      "shootY": 3,
+      "rotate": true,
+      "x": 0,
+      "y": 0,
+      //"targetInterval": 20,
+      //"targetSwitchInterval": 35,
+      "rotateSpeed": 5,
+      "reload": 180,
+      "recoil": 1,
+      "shootSound": "beamPlasmaSmall",
+      "initialShootSound": "shootBeamPlasmaSmall",
+      "continuous": true,
+      "cooldownTime": 180,
+      //"immunities": ["burning"],
+      "parts":[
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98FFA9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.5,
+"haloRadius":8,
+//"haloRadiusTo":20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+"triLengthTo":20,
+"triLength":10
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},           
+{
+"type":"HaloPart",
+"y":-0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"98FFA9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.5,
+"haloRadius":-8,
+//"haloRadiusTo":-20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+"triLengthTo":10,
+"triLength":5
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":0
+},           
+]
+      "bullet": {
+        "type": "ContinuousLaserBulletType",
+        "maxRange": 90,
+        "damage": 27,
+        "length": 120,
+        "hitEffect": "hitMeltHeal",
+        "drawSize": 200,
+        "lifetime": 160,
+        "shake": 1,
+        "shootEffect": "shootHeal",
+        "smokeEffect": "none",
+        "width": 4,
+        "largeHit": false,
+        "incendChance": 0.03,
+        "incendSpread": 5,
+        "incendAmount": 1,
+        "healPercent": 0.5,
+        "collidesTeam": true,
+        "colors": [
+  "98FFA933",
+  "98FFA980",
+  "B6FFCBFF",
+  "FFFFFFFF"
+]
+      }
+    }
+  ]
+}

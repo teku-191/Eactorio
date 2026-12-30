@@ -1,0 +1,28 @@
+{
+  // MultiAssembler 多配方组装厂：每配方自带 moduleLevel，面板可手选，按装配模块等级解锁。
+  "type": "MultiAssembler",
+  "size": 5,
+  "health": 1400,
+  "requirements": [
+    {"item": "copper", "amount": 350},
+    {"item": "silicon", "amount": 250}
+  ],
+  "category": "units",
+  "consumes": {"power": 2},
+  "strictModuleLevel": true, // true：只显示等级等于当前装配等级的配方；false：显示 <= 当前等级
+  "recipeListHeight": 150,   // 选择面板最大高度（超出滚动）
+  "assemblerRecipes": [
+    {
+      "unit": "dagger",        // 产出的单位名
+      "time": 1200,            // 生产时间（帧）
+      "moduleLevel": 0,        // 需要的最低装配模块等级
+      "requirements": ["router/10", "conveyor/10"] // 载荷需求：方块名/数量 或 单位名/数量
+    },
+    {
+      "unit": "mace",
+      "time": 1800,
+      "moduleLevel": 1,
+      "requirements": ["junction/10", "battery/5"]
+    }
+  ]
+}

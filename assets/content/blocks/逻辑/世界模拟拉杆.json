@@ -1,0 +1,26 @@
+{
+  "type": "LeverBlock",
+  "category": "logic",
+  "size": 1,
+  "health": 120,
+  "privileged": true,
+  "buildVisibility": "worldProcessorOnly",
+  "targetable": false,
+  "forceDark": true,
+  "solid": true,
+  "defaultMin": 0,
+  "defaultMax": 100,
+  "defaultStep": 1,
+  "defaultValue": 0,
+
+  "handleSprite": "世界模拟拉杆-把手",
+  "handleVertical": true,
+  "handleDistance": 0.5,
+  "handleSmooth": false,
+  "discreteSlider": true,
+
+  "stepSound": "拉杆",
+  "centerSound": "拉杆回正",
+  "soundVolume": 0.4
+}
+

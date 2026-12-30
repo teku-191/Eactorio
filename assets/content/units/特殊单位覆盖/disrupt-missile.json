@@ -1,0 +1,23 @@
+{
+"abilities":[
+{
+  "type": "MoveLightningAbility",
+  "damage": 18,
+  "chance": 0.35,
+  "length": 10,
+  "minSpeed": 0.2,
+  "maxSpeed": 1.2,
+  "color": "bf92f9",
+  "x": 0,
+  "y": 0,
+  "alternate": true,
+ // "heatRegion": "error",
+  "bulletAngle": 30,
+  "bulletSpread": 3,
+  "parentizeEffects": false,
+  "shootEffect": "sparkShoot",
+  "shootSound": "shootArc",
+ // "bullet": null
+}
+]
+} 

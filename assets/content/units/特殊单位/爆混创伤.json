@@ -1,0 +1,100 @@
+{
+"type":"missile"
+"template": "MissileUnitType",
+"controller": "MissileAI",
+"speed": 2, 
+"maxRange": 5,
+"lifetime": 700,
+"outlineColor": "2d2f39",
+"engineColor": "ff795e",
+"trailColor": "ff795e",
+"engineLayer": 110,
+"engineSize": 2.2,
+"engineOffset": 8,
+"rotateSpeed": 1,
+"trailLength": 12,
+"lowAltitude": true,
+"loopSound": "missileTrail",
+"loopSoundVolume": 0.6,
+"deathSound": "explosionMissile",
+"targetAir": false,
+"targetUnderBlocks": false,
+"fogRadius": 6,
+"health": 300,
+"weapons":[ 
+{
+"x":0
+"y":0
+"shootCone": 360,
+"mirror": false,
+"reload": 1,
+"deathExplosionEffect": "massiveExplosion",
+"shootOnDeath": true,
+"shake": 10,
+"bullet": {
+"type":"ExplosionBulletType",
+"speed":35,
+//"damage":300, 
+"splashDamage":700,
+"splashDamageRadius":160,
+"status": "blasted",
+//"statusDuration": 600, 
+//"lightning": 4,
+//"lightningDamage": 25,
+//"lightningLength": 6,
+
+"hitColor": "ff795e",
+"collidesAir": false,
+"buildingDamageMultiplier": 1,
+"shootEffect": {
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      {
+      "type":"WaveEffect"
+      "lifetime": 10,
+      "strokeFrom": 4,
+      "sizeTo": 100,  
+      },
+    ],
+  },
+
+}
+
+
+}
+]
+
+/*"abilities":[
+{
+"type":"MoveEffectAbility"
+"effect": "missileTrailSmokeSmall",
+"rotation": 180,
+"y": -9,
+"color": "cccca5"
+"interval": 5
+}
+{
+			"type": "EnergyFieldAbility",
+			"damage": 20,
+			"reload": 15,  
+			"sameTypeHealMult":0.5
+			"top": true,
+			"range": 120,
+			"healPercent": 5,
+			"effectRadius": 2,
+			"sectors": 6,
+			"sectorRad": 0.11,
+			"color":"f7e97e"
+			"damageEffect": "chainLightning",
+			"status": "shocked",
+			"shootSound": "shootArc",
+			"statusDuration": 120,
+			"x": 0,
+			"y": 0,
+			"maxTargets": 15
+		},
+]*/
+} 

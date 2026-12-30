@@ -1,0 +1,175 @@
+{ 
+/*"coolant": {
+    "type": "ConsumeCoolant",
+    "amount":0.15
+    "optional": true
+}*/
+"coolantMultiplier":10
+
+"ammoTypes":{      
+   "copper":{
+      "type":"BasicBulletType",
+      "unitSort":"weakest"
+      //打生命值最低的
+      "speed": 6.4,
+      "lifetime":28,
+      "damage": 29.5,
+      "width":12,
+      "hitSize":7,
+      "height":20,
+      "rangeChange": -16,
+     // "shootEffect":"sfe",
+      "reloadMultiplier": 1.5,"smokeEffect":"shootBigSmoke",
+      "ammoMultiplier":2,
+      "pierceCap":3,
+      
+    //  "pierceBuilding": true,
+      "hitColor": "eac2a9",
+      "backColor":"eac2a9",
+      "trailColor": "eac2a9",
+      "frontColor": "ffffff",
+      "trailWidth": 2.1,
+      "trailLength": 6.5,
+      "hitEffect": "hitBulletColor",
+     "despawnEffect":"hitBulletColor",
+      "buildingDamageMultiplier": 0.3
+  }
+      "beryllium":{
+      "type":"BasicBulletType",
+      "unitSort":"weakest"
+      "speed": 7.5,
+      "lifetime":26.4,
+      "damage": 63.75,
+      "width":12,
+      "hitSize":7,
+      "height":20,
+     // "shootEffect":"sfe",
+      "smokeEffect":"shootBigSmoke",
+      "ammoMultiplier":1,
+      "pierceCap":3,
+      
+      "pierceBuilding": true,
+      "hitColor": "92dd7e",
+      "backColor":"92dd7e",
+      "trailColor": "92dd7e",
+      "frontColor": "ffffff",
+      "trailWidth": 2.1,
+      "trailLength": 10,
+      "hitEffect": "hitBulletColor",
+     "despawnEffect":"hitBulletColor",
+      "buildingDamageMultiplier": 0.3
+  }  
+   "titanium":{
+      "type":"BasicBulletType",
+      "speed": 8,
+      "lifetime":26.25,
+      "damage": 71,
+      "width":12,
+      "hitSize":7,
+      "height":20,
+      "rangeChange": 12,
+     // "shootEffect":"sfe",
+      "reloadMultiplier": 1,"smokeEffect":"shootBigSmoke",
+      "ammoMultiplier":1,
+      "pierceCap":4,
+      
+      "pierceBuilding": true,
+      "hitColor": "a4b8fa",
+      "backColor":"a4b8fa",
+      "trailColor": "a4b8fa",
+      "frontColor": "ffffff",
+      "trailWidth": 2.1,
+      "trailLength": 9,
+      "hitEffect": "hitBulletColor",
+     "despawnEffect":"hitBulletColor",
+      "buildingDamageMultiplier": 0.3
+  }
+      "tungsten":{
+      "type":"BasicBulletType"
+      "speed": 8,
+      "lifetime":29.75,
+      "damage": 91.78,
+      "width": 13,
+      "height": 19,
+      "hitSize": 7,
+      //"shootEffect": sfe,
+      "smokeEffect":"shootBigSmoke",
+      "ammoMultiplier": 5,
+      "reloadMultiplier": 1,
+      "pierceCap": 4,
+      "pierce": true,
+      "pierceBuilding": true,
+      "hitColor": "a0b0c8",
+      "backColor":"a0b0c8",
+      "trailColor": "a0b0c8",
+      "frontColor": "ffffff",
+      "trailWidth": 2.2,
+      "trailLength": 11,
+      "hitEffect":"hitBulletColor",
+     "despawnEffect":"hitBulletColor",
+      "rangeChange": 40,
+      "buildingDamageMultiplier": 0.3,
+  }
+  "carbide":{
+      "type":"BasicBulletType"
+      "unitSort":"mostArmor"
+      //打装甲最高的
+      "speed": 12,
+      "lifetime":21.5,
+      "damage": 405,
+      "width": 15,
+      "height": 21,
+      "hitSize": 7,
+      "pierceCap": 3,
+      "pierce": true,
+      "pierceBuilding": true,
+     // "shootEffect": sfe,
+     "pierceArmor":true
+    "smokeEffect":"shootBigSmoke",
+      "ammoMultiplier": 3,
+      "reloadMultiplier": 0.25,
+      "hitColor": "ab8ec5",
+      "backColor": "ab8ec5",
+      "trailColor": "ab8ec5",
+      "frontColor": "ffffff",
+      "trailWidth": 2.2,
+      "trailLength": 11,
+      "trailEffect": "disperseTrail",
+      "trailInterval": 2,
+      "hitEffect":"hitBulletColor",
+   "despawnEffect":"hitBulletColor",
+      "rangeChange": 56,
+      "buildingDamageMultiplier": 0.3,
+      "trailRotation": true,
+      "fragBullets": 5,
+      "fragRandomSpread": 0,
+      "fragSpread": 25,
+      "fragVelocityMin": 1,
+      "fragBullet":{
+      "type":"BasicBulletType"
+      "speed": 8.1,
+      "damage": 227,
+      "pierceArmor":true
+"lifetime": 8,
+"width": 11,
+"height": 14,
+"hitSize": 7,
+//"shootEffect": sfe,
+"ammoMultiplier": 1,
+"reloadMultiplier": 1,
+"pierceCap": 2,
+"pierce": true,
+"pierceBuilding": true,
+"hitColor": "ab8ec5",
+"backColor": "ab8ec5",
+"trailColor": "ab8ec5",
+"frontColor": "ffffff",
+"trailWidth": 1.8,
+"trailLength": 11,
+"hitEffect": "hitBulletColor"
+"despawnEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.2,
+}
+}
+}
+}

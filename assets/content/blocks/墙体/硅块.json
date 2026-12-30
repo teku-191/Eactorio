@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 1000,	
+  "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "silicon/500"
+  ],
+  "category": "defense",
+}

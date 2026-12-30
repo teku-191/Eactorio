@@ -1,0 +1,411 @@
+{
+  "type": "naval",
+  "health": 22000,
+  "speed": 0.62,
+  "drag": 0.18,
+  "hitSize": 58,
+  "armor": 25,
+  "accel": 0.19,
+  "rotateSpeed": 0.9,
+  "faceTarget": false,
+  "ammoType": {
+    "type": "power",
+    "range": 4000
+  },
+  "moveSoundVolume": 1.1,
+  "moveSound": "shipMoveBig",
+  "moveSoundPitchMin": 0.9,
+  "moveSoundPitchMax": 0.9,
+  "trailLength": 70,
+  "waveTrailX": 23,
+  "waveTrailY": -32,
+  "trailScl": 3.5,  
+  "abilities": [
+      {
+      "type": "HangarAbility",
+      //新增能力 舰载机库
+      "aircraftTypeName": "星",
+      //舰载机
+      "capacity": 8,
+      //舰载机容量
+      "buildTime": 600,
+      //舰载机构筑时间
+      "releaseInterval": 30,
+      //舰载机释放间隔
+      "engageRange": 520,
+      //机库索敌半径
+      "followDistance": 180,
+      //跟随模式下与母单位的距离
+      "attackDodgeDistance": 48,
+      //敌方接近时闪避
+      "maxAttackRadius": 500,
+      //距离母单位过后远接近母单位时的判定距离
+      "repairPerSecond": 40,
+      //机库维修速度，按秒计算
+      "repairReturnHealth": 0.35,
+      //返航上限，当舰载机生命值低于此值时返航
+      "repairLaunchHealth": 0.85,
+      //释放上限，当舰载机生命值高于此值时可被释放
+      "repairReturn": true,
+      //是否默认开启生命值过低返航
+      "spawnX": -19.25,
+      //x坐标
+      "spawnY": -31.75,
+      //Y坐标
+      "initialMode": "auto"
+      //默认状态下的机库状态
+    },
+    {
+      "type": "HangarAbility",
+      //新增能力 舰载机库
+      "aircraftTypeName": "星",
+      //舰载机
+      "capacity": 8,
+      //舰载机容量
+      "buildTime": 600,
+      //舰载机构筑时间
+      "releaseInterval": 30,
+      //舰载机释放间隔
+      "engageRange": 520,
+      //机库索敌半径
+      "followDistance": 180,
+      //跟随模式下与母单位的距离
+      "attackDodgeDistance": 48,
+      //敌方接近时闪避
+      "maxAttackRadius": 500,
+      //距离母单位过后远接近母单位时的判定距离
+      "repairPerSecond": 40,
+      //机库维修速度，按秒计算
+      "repairReturnHealth": 0.35,
+      //返航上限，当舰载机生命值低于此值时返航
+      "repairLaunchHealth": 0.85,
+      //释放上限，当舰载机生命值高于此值时可被释放
+      "repairReturn": true,
+      //是否默认开启生命值过低返航
+      "spawnX": 19.25,
+      //x坐标
+      "spawnY": -31.75,
+      //Y坐标
+      "initialMode": "auto"
+      //默认状态下的机库状态
+    },
+  ]
+  "weapons": [
+    {
+      "name": "omura-cannon",
+      "reload": 110,
+      "cooldownTime": 90,
+      "mirror": false,
+      "x": 0,
+      "y": -3.5,
+      "rotateSpeed": 1.4,
+      "rotate": true,
+      "shootY": 23,
+      "shake": 6,
+      "recoil": 10.5,
+      "shadow": 50,
+      "shootSound": "shootOmura",
+      "ejectEffect": "none",
+      "parts":[
+{
+"type":"HaloPart",
+"y":30,
+"x":-4
+//"radius":2,
+"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":525,
+"triLength":0
+"radiusTo":3,
+"radius":0
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":50
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":100
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":150
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":200
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":250
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":300
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":350
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":400
+//"radiusTo":5
+//"haloRotation":-135
+},          
+{
+"type":"HaloPart",
+"y":30,
+"x":0
+//"radius":2,
+//"mirror": true,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"moveY":450
+//"radiusTo":5
+//"haloRotation":-135
+},          
+]
+      "bullet": {
+        "type": "RailBulletType",
+        "shootEffect": "railShoot",
+        "length": 500,
+        "pointEffectSpace": 60,
+        "pierceEffect": "railHit",
+        "pointEffect": "railTrail",
+        "hitEffect": "massiveExplosion",
+        "smokeEffect": "shootBig2",
+        "damage": 1250,
+        "pierceDamageFactor": 0.5
+      }
+    }
+  /*  {
+  "name": "sei-launcher",
+  "x": 19.25,
+  "y": -31.75,
+  "rotate": true,
+  "rotateSpeed": 4,
+  "mirror": true,
+  "shadow": 20,
+  "shootY": 4.5,
+  "recoil": 4,
+  "reload": 45,
+  "velocityRnd": 0.4,
+  "inaccuracy": 7,
+  "ejectEffect": "none",
+  "shake": 1,
+  "shootSound": "shootMissileLong",
+  "shoot": {
+    "type": "ShootAlternate",
+    "shots": 6,
+    "shotDelay": 1.5,
+    "spread": 4,
+    "barrels": 3
+  },
+  "bullet": {
+    "type": "MissileBulletType",
+    "speed": 4.2,
+    "damage": 42,
+    "homingPower": 0.12,
+    "width": 8,
+    "height": 8,
+    "shrinkX": 0,
+    "shrinkY": 0,
+    "drag": -0.003,
+    "homingRange": 80,
+    "keepVelocity": false,
+    "splashDamageRadius": 35,
+    "splashDamage": 45,
+    "lifetime": 62,
+    "trailColor": "#FEB380",
+    "backColor": "#FEB380",
+    "frontColor": "#FFD37F",
+    "hitEffect": "blastExplosion",
+    "despawnEffect": "blastExplosion",
+    "weaveScale": 8,
+    "weaveMag": 2
+  }
+}*/
+  ]
+}

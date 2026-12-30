@@ -1,0 +1,8 @@
+{
+  // ShieldMultMassDriverBolt：写法同原版 MassDriverBolt。
+  // 注意：原版该类不走 hitEntity，shieldDamageMultiplier 对它不生效；这里仅保留类型对应，不要期待倍率生效。
+  "type": "ShieldMultMassDriverBolt",
+  "damage": 10,
+  "speed": 5,
+  "lifetime": 40
+}

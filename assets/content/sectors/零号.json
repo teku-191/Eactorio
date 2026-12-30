@@ -1,0 +1,17 @@
+{
+//引用地图的名称
+//游戏内显示的名称
+
+	//"details":"",
+	//小字介绍	
+	//"description": "",
+	//介绍
+    "planet":"serpulo"//母星名字 
+    "sector":170//区块坐标
+    "alwaysUnlocked": true,  
+    //始终解锁
+    "difficulty":1//难度  
+    "captureWave":15//胜利波次  
+    //"research":"先遣基地"
+    //科技树父级
+}

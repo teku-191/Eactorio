@@ -1,0 +1,36 @@
+"envDisabled":0
+"envEnabled":-1
+"mineTier":3
+"mineSpeed":1
+"boostMultiplier":3.2
+"abilities": [
+{
+"type": "RepairFieldAbility"
+"reload": 180
+"amount": 25
+"range": 60
+}
+]
+"weapons":[
+{
+"name":"heal-weapon"
+"top": false,
+"shootY": 2,
+"reload": 24,
+"x": 4.5,
+"alternate": false,
+"ejectEffect": "none",
+"recoil": 2,
+"shootSound": "shootLaser",
+"bullet": {
+"type":"LaserBoltBulletType"
+"speed":5.2
+"damage":18
+"lifetime": 30,
+"healPercent": 10,
+"collidesTeam": true,
+"backColor": "98ffa9",
+"frontColor": "ffffff",
+}
+}
+]

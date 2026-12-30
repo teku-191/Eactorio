@@ -1,0 +1,11 @@
+{
+  // 片段：放进 abilities 数组。IndependentForceFieldAbility：与 OffsetForceFieldAbility 相同，
+  // 但护盾容量存在能力自己的 data 里，不走单位共享 shield 池。
+  "type": "IndependentForceFieldAbility",
+  "x": 0, "y": 0,
+  "spinSpeed": 0, "attackSpinMultiplier": 1,
+  "pushUnits": false, "pushDiffLayer": true,
+  "chanceDeflect": -1,
+  "hitFlashStrength": 1, "hitFlashDuration": 0.1667,
+  "color": "ffffff"
+}

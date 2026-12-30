@@ -1,0 +1,18 @@
+{
+  // 片段：放进 abilities 数组。OffsetForceFieldAbility：可配置多边形力场。
+  "type": "OffsetForceFieldAbility",
+  "x": 0, "y": 0,              // 相对单位的位置偏移
+  "offsetFollowsRotation": true,
+  "followRotation": false,
+  "spinSpeed": 0,
+  "attackSpinMultiplier": 1,
+  "spinSmooth": 0.15,
+  "pushUnits": false,          // 是否推开接触单位
+  "pushDiffLayer": true,
+  "pushEffectChance": 0.3,
+  "chanceDeflect": -1,         // 弹开概率（-1 = 默认）
+  "reflectVel": 1, "reflectTime": 0.5,
+  "reflectBuildingDamage": 1,
+  "hitFlashStrength": 1, "hitFlashDuration": 0.1667,
+  "color": "ffffff"
+}

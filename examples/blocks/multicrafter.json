@@ -1,0 +1,60 @@
+{
+  // MultiCrafter 多配方工厂：一次只运行一个配方，点击方块可切换。
+  // 配方里没写的效果/音效/绘制器会回退到方块级；方块级 craftEffect/updateEffect/switchEffect 也是默认值。
+  "type": "MultiCrafter",
+  "size": 3,
+  "health": 400,
+  "itemCapacity": 40,
+  "liquidCapacity": 30,
+  "requirements": [
+    {"item": "copper", "amount": 60},
+    {"item": "lead", "amount": 40}
+  ],
+  "category": "crafting",
+  "rotate": true,
+
+  // ---- 方块级字段 ----
+  "maxEfficiency": 2,          // 热量效率上限（>1 的部分来自过热）
+  "overheatScale": 0.5,        // 过热倍率
+  "dumpExtraLiquid": true,     // 产出液体满时也允许生产（排空多余）
+  "ignoreLiquidFullness": false,
+  "craftEffect": "none",       // 配方未填时使用的默认制作完成特效
+  "updateEffect": "none",
+  "switchEffect": "rotateBlock", // 切换配方时的默认特效
+  "drawer": {                  // 方块级绘制器（也用于建造图标/放置预览）
+    "type": "DrawMulti",
+    "drawers": [
+      {"type": "DrawRegion", "suffix": "-bottom"},
+      {"type": "DrawLiquidRegion", "drawLiquid": "water"},
+      {"type": "DrawDefault"}
+    ]
+  },
+
+  "recipes": [
+    {
+      // 配方 1：物品 -> 物品
+      "inputItems": [{"item": "copper", "amount": 2}],
+      "outputItems": [{"item": "silicon", "amount": 1}],
+      "craftTime": 60,          // 单位帧，60 = 1 秒
+      // 配方自己的 drawer（teku191/deepseek-flash 增加）：切换到该配方时已建成建筑的外观。
+      // 写法与方块级 drawer 相同；不写则回退方块级。不影响建造图标/放置预览。
+      "drawer": [
+        {"type": "DrawRegion", "suffix": "-smelt-bottom"},
+        {"type": "DrawRegion", "suffix": "-smelt-spinner", "spinSprite": true, "rotateSpeed": 2},
+        {"type": "DrawDefault"}
+      ]
+    },
+    {
+      // 配方 2：物品 + 液体 + 电力 -> 物品 + 热量
+      // 也支持单值简写：inputItem / inputLiquid / outputItem / outputItem 等
+      "inputItems": [{"item": "lead", "amount": 2}, {"item": "sand", "amount": 1}],
+      "inputLiquids": [{"liquid": "water", "amount": 0.1}],
+      "inputPower": 0.5,        // 每秒耗电
+      "outputItems": [{"item": "metaglass", "amount": 2}],
+      "outputHeat": 5,
+      "craftTime": 90,
+      "allowOverdrive": true,
+      "switchEffect": "smeltsmoke"
+    }
+  ]
+}

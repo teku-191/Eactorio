@@ -1,0 +1,16 @@
+{
+  // BatchDumpBridge 批量倾倒版物品桥（来自 momiji）：继承原版 ItemBridge，一次可倾倒多个物品。
+  "type": "BatchDumpBridge",
+  "size": 1,
+  "health": 100,
+  "requirements": [{"item": "lead", "amount": 10}, {"item": "graphite", "amount": 8}],
+  "category": "distribution",
+  // 以下为原版 ItemBridge 字段
+  "range": 4,
+  "itemCapacity": 60,
+  // ---- MomijiLib 字段 ----
+  "speed": -1,                 // 传送速度；-1 = 自动（沿用原版）
+  "dumpBudget": 128,           // 单次倾倒预算（件）
+  "dumpPerSecond": 60,         // 每秒倾倒数量
+  "displayedSpeed": -1         // 仅显示用速度；-1 = 自动
+}

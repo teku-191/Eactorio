@@ -1,0 +1,43 @@
+{
+  "type": "Wall",
+  "health": 700,	
+  "buildVisibility":"menuSandboxOnly"
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "blast-compound/500"
+  ],
+  "category": "defense",
+  "destroyBullet":{
+   "type":"ArtilleryBulletType"
+   "speed": 0,
+   "lifetime":0,
+   "damage": 60,
+   "bulletSprite": "shell"
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosion",
+      "titanSmoke",
+      ],
+    },
+"despawnEffect": "none",
+"knockback": 2,
+"splashDamageRadius": 112,
+"splashDamage": 4050,
+//"scaledSplashDamage": true,
+"backColor": "e9665b",
+"hitColor": "e9665b",
+"trailColor": "e9665b",
+"frontColor": "ffffff",
+"hitSound": "titanExplosion",
+"status": "blasted",
+"despawnShake": 7,
+"makeFire": true,	
+"incendAmount": 64,
+"incendSpread": 56,
+"incendChance": 1,
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+},
+}

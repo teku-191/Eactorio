@@ -1,0 +1,404 @@
+{
+"coolantMultiplier":2
+"ammoTypes":{    
+/* "pyratite":{
+   "type":"ArtilleryBulletType"
+   "speed": 2.5,
+   "lifetime":168,
+   "damage": 30,
+   "bulletSprite": "shell"
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      ],
+    },
+"reloadMultiplier": 0.8,	
+//"makeFire": true,	
+//"incendAmount": 64,
+//"incendSpread": 80,
+//"incendChance": 0.8,
+//"rangeChange": 16,
+"status": "burning",
+"statusDuration": 600, 
+"despawnEffect": "none",
+"knockback": 1.2,
+"height": 19,
+"width": 17,
+"splashDamageRadius": 125,
+"splashDamage": 125,
+"scaledSplashDamage": true,
+"backColor": "f8ad42",
+"hitColor": "f8ad42",
+"trailColor": "f8ad42",
+"frontColor": "ffffff",
+"ammoMultiplier": 3,
+"hitSound": "titanExplosion",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "none",
+"despawnShake": 7,
+
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.3,
+"fragBullets": 15,
+"fragBullet": {
+"type":"ArtilleryBulletType"
+"speed": 0.5,
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionFrag",
+      "titanLightSmall",
+      {
+      "type":"WaveEffect"
+      "lifetime": 8,
+      "strokeFrom": 1,
+      "sizeTo": 8,  
+      },
+    ],
+  },
+"despawnEffect": "hitBulletColor",
+"width": 8,
+"height": 12,
+"lifetime": 50,
+"knockback": 0.5,
+"splashDamageRadius": 22,
+"splashDamage": 12,
+"scaledSplashDamage": true,
+"pierceArmor": true,
+"backColor": "f8ad42",
+"frontColor": "f8ad42",
+"hitColor":"f8ad42",
+"frontColor": "ffffff",
+"buildingDamageMultiplier": 0.25,
+"shrinkY": 0.3,
+"lifeScaleRandMax": 5,
+"lifeScaleRandMin": 0.9
+"status": "burning",
+"statusDuration": 600, 
+},
+},   */
+
+"plastanium":{
+"damage": 60,
+"type":"ArtilleryBulletType"
+"speed": 2.5,
+"lifetime":185, 
+"ammoMultiplier": 2,
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionSmall",
+      "titanSmokeSmall",
+      ],
+    },
+"despawnEffect": "none",
+"knockback": 1.8,
+"lifetime": 170,
+"height": 28,
+"width": 15,
+"reloadMultiplier": 1.5,	
+"splashDamageRadius": 62.4,
+"splashDamage": 550,
+"rangeChange": 24,
+//"reloadMultiplier": 0.8,
+"scaledSplashDamage": true,
+"backColor": "d8d97f",
+"hitColor": "d8d97f",
+"trailColor": "d8d97f",
+"frontColor": "ffffff",
+"ammoMultiplier": 1,
+"hitSound": "titanExplosion",
+"status": "blasted",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "disperseTrail",
+"trailInterval": 2,
+"despawnShake": 7,
+
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+"trailRotation": true,
+
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.2,
+"fragLifeMin": 1.5,
+
+"fragBullets": 18,
+"fragBullet": {
+"type":"ArtilleryBulletType"
+"speed": 1,
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionFrag",
+      "titanLightSmall",
+      {
+      "type":"WaveEffect"
+      "lifetime": 8,
+      "strokeFrom": 1,
+      "sizeTo": 8,  
+      },
+    ],
+  },
+"despawnEffect": "hitBulletColor",
+"width": 8,
+"height": 18,
+"lifetime": 50,
+"knockback": 0.5,
+"splashDamageRadius": 30,
+"splashDamage": 75,
+"scaledSplashDamage": true,
+//"pierceArmor": true,
+"backColor": "d8d97f",
+"frontColor": "d8d97f",
+"hitColor":"d8d97f",
+"frontColor": "ffffff",
+"buildingDamageMultiplier": 0.25,
+"shrinkY": 0.3,
+},
+},
+   "thorium":{
+   "damage": 30,
+   "type":"ArtilleryBulletType"
+   "speed": 2.5,
+   "lifetime":160,
+   "bulletSprite": "shell"
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosion",
+      "titanSmoke",
+      ],
+    },
+"despawnEffect": "none",
+"knockback": 2,
+"height": 19,
+"width": 17,
+"splashDamageRadius": 65,
+"splashDamage": 350,
+"scaledSplashDamage": true,
+"backColor": "f595be",
+"hitColor": "f595be",
+"trailColor": "f595be",
+"frontColor": "ffffff",
+"ammoMultiplier": 1,
+"hitSound": "titanExplosion",
+"status": "blasted",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "none",
+"despawnShake": 7,
+
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.3,
+},
+"carbide":{
+"damage": 120,
+"type":"ArtilleryBulletType"
+"speed": 4,
+"lifetime":120.625, 
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionSmall",
+      "titanSmokeSmall",
+      ],
+    },
+"despawnEffect": "none",
+"knockback": 3,
+"lifetime": 140,
+"height": 28,
+"width": 15,
+"splashDamageRadius": 36,
+"splashDamage": 830,
+"rangeChange": 100,
+"reloadMultiplier": 0.7,
+"scaledSplashDamage": true,
+"backColor": "ab8ec5",
+"hitColor": "ab8ec5",
+"trailColor": "ab8ec5",
+"frontColor": "ffffff",
+"ammoMultiplier": 1,
+"hitSound": "titanExplosion",
+"status": "blasted",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "disperseTrail",
+"trailInterval": 2,
+"despawnShake": 7,
+"pierceArmor":true
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+"trailRotation": true,
+
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.2,
+"fragLifeMin": 1.5,
+
+"fragBullets": 30,
+"fragBullet": {
+"type":"ArtilleryBulletType"
+"speed": 0.5,
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionFrag",
+      "titanLightSmall",
+      {
+      "type":"WaveEffect"
+      "lifetime": 8,
+      "strokeFrom": 1,
+      "sizeTo": 8,  
+      },
+    ],
+  },
+"despawnEffect": "hitBulletColor",
+"width": 8,
+"height": 12,
+"lifetime": 50,
+"knockback": 0.5,
+"splashDamageRadius": 22,
+"splashDamage": 50,
+"scaledSplashDamage": true,
+"pierceArmor": true,
+"backColor": "ab8ec5",
+"frontColor": "ab8ec5",
+"hitColor":"ab8ec5",
+"frontColor": "ffffff",
+"buildingDamageMultiplier": 0.25,
+"shrinkY": 0.3,
+"lifeScaleRandMax": 2.5,
+"lifeScaleRandMin": 0.9
+},
+},
+"oxide":{
+"damage": 90,
+"type":"ArtilleryBulletType",
+"speed": 2.5,
+"lifetime":164, 
+"bulletSprite": "shell"
+"hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      ],
+    },
+"despawnEffect": "none",
+"knockback": 2,
+"lifetime": 190,
+"height": 19,
+"width": 17,
+"reloadMultiplier": 0.65,
+"splashDamageRadius": 160,
+"rangeChange": 56,
+"splashDamage": 150,
+"scaledSplashDamage": true,
+"hitColor": "a0b380",
+"backColor": "a0b380",
+"trailColor": "a0b380",
+"frontColor": "e4ffd6",
+"ammoMultiplier": 1,
+"hitSound": "titanExplosion",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "vapor",
+"trailInterval": 3,
+"despawnShake": 7,
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.25,
+"status": "corroded",
+"statusDuration": 900, 
+}, 
+"spore-pod":{
+   "type":"ArtilleryBulletType"
+   "speed": 2.5,
+   "lifetime":168,
+   "damage": 6,
+   "bulletSprite": "shell"
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      ],
+    },
+//"reloadMultiplier": 0.8,	
+//"makeFire": true,	
+//"incendAmount": 64,
+//"incendSpread": 80,
+//"incendChance": 0.8,
+//"rangeChange": 16,
+"status": "tarred",
+"statusDuration": 600, 
+"despawnEffect": "none",
+"knockback": 1.2,
+"height": 19,
+"width": 17,
+"splashDamageRadius": 125,
+"splashDamage": 6.5,
+"scaledSplashDamage": true,
+"backColor": "9e78dc",
+"hitColor": "9e78dc",
+"trailColor": "9e78dc",
+"frontColor": "7457ce",
+"ammoMultiplier": 3,
+"hitSound": "titanExplosion",
+"trailLength": 32,
+"trailWidth": 3.35,
+"trailSinScl": 2.5,
+"trailSinMag": 0.5,
+"trailEffect": "none",
+//"despawnShake": 7,
+
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+
+//"trailInterp": v -> Math.max(Mathf.slope(v), 0.8),
+"shrinkX": 0.2,
+"shrinkY": 0.1,
+"buildingDamageMultiplier": 0.3,
+//"reloadMultiplier": 5,
+//"ammoMultiplier": 4,
+}
+}
+}

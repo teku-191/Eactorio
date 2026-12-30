@@ -1,0 +1,6 @@
+{
+//"allowRectanglePlacement":true,
+"requirements": [
+		"thorium/12",
+	],
+}

@@ -1,0 +1,63 @@
+{
+	"type": "AttributeCrafter",
+	"health": 840,
+	"attribute": "tungsten",
+    //"minEfficiency": 8,
+    "baseEfficiency": 0.15,
+    "displayEfficiency": true,
+	"maxBoost":50
+		"outputScale":0.25
+    "outputItems": ["tungsten/4","scrap/4"]
+	"itemCapacity": 24,
+	"size": 4,
+	"craftEffect": "smeltsmoke",
+  "drawer": { 
+    "type": "DrawMulti",
+    "drawers": [
+      "DrawDefault"
+      /*{
+        "type": "DrawBlurSpin",
+        "suffix": "-r",
+        "rotateSpeed": 1
+      },*/
+      {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 0.75
+	  },
+      {
+        "type": "DrawRegion",
+        "suffix": "-t"
+      },
+    ]
+  },
+	"hasItems": true,
+	"hasLiquids": false,
+	"outputsLiquid": true,
+	"hasPower": true,  
+	//"craftEffect": "turbinegenerate",
+	//"craftEffect": "generatespark",
+	"updateEffect": "pulverizeSmall",
+	"craftTime": 150,
+	"consumes": {
+		"power": 3,	 
+		"liquids":{
+	        "liquids":[
+	        "water/0.1"
+	]  
+	},
+	}
+	    
+
+	"requirements": [
+    "lead/100",  
+    "thorium/35",    
+    "plastanium/40",
+    "beryllium/65",   
+    "tungsten/35",
+
+	],
+	"category": "production",
+	"research": "铍矿采掘场"
+}

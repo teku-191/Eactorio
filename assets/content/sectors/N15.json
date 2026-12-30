@@ -1,0 +1,10 @@
+{
+//零号下面的奖励关
+"planet":"serpulo"//母星名字
+"sector":15//区块坐标
+//"alwaysUnlocked": true,  
+//始终解锁
+"difficulty":1//难度  
+"requireUnlock":false
+"captureWave":18//胜利波次  
+}

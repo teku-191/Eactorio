@@ -1,0 +1,8 @@
+{
+  // 片段：放进 parts 数组。WorldRegionPart：朝向不随母体（单位/炮台/子弹）旋转的 RegionPart，
+  // 其余字段同原版 RegionPart。
+  "type": "WorldRegionPart",
+  "suffix": "-glow",
+  "rotateSpeed": 0,
+  "mirror": false
+}

@@ -1,0 +1,7 @@
+{
+	"pumpAmount": 0.4,
+	"baseEfficiency": 0.5,
+	"research": {
+		"parent": "water-extractor",
+	}
+}

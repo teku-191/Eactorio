@@ -1,0 +1,7 @@
+"abilities": [
+{
+    "type": "ArmorPlateAbility"
+    "healthMultiplier": 0.25
+    "shineSpeed":2
+}
+]

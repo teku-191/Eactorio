@@ -1,0 +1,11 @@
+{
+  // 片段：放进部件数组。TubePart（来自 momiji）：可展开为多根旋转炮管的 StatefulRegionPart。
+  "type": "TubePart",
+  "suffix": "-tube",
+  "tubeCount": 3,              // 旋转炮管数量；<=0 时退化为普通 StatefulRegionPart
+  "spinTime": -1,              // 每圈耗时；-1 = 自动按 tubeCount × 每发间隔 推导
+  "spinUpSpeed": 0.15,         // 转速上升速度
+  "spinDownSpeed": 0.05,       // 转速下降速度
+  "depthFactor": 0.0005,       // 深度偏移系数
+  "shadeAmount": 0.5           // 炮管明暗程度
+}

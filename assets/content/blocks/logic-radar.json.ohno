@@ -1,0 +1,19 @@
+{
+  "type": "LogicRadar",
+  "category": "effect",
+  "size": 1,
+  "health": 160,
+  "requirements": [
+    {"item": "silicon", "amount": 60},
+    {"item": "graphite", "amount": 50},
+    {"item": "beryllium", "amount": 10}
+  ],
+  "consumes": {
+    "power": 0.6
+  },
+  "fogRadius": 34,
+  "rotateSpeed": 2,
+  "discoveryTime": 600,
+  "linkRadius": 10,
+  "outlineColor": "4a4b53"
+}

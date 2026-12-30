@@ -1,0 +1,16 @@
+{
+  // ItemLiquidJunction 物品+液体交叉器（来自 momiji）：物品逻辑等价 Junction，液体等价 LiquidJunction。
+  "type": "ItemLiquidJunction",
+  "category": "distribution",
+  "size": 1,
+  "health": 30,
+  "requirements": [
+    {"item": "copper", "amount": 3},
+    {"item": "metaglass", "amount": 8},
+    {"item": "graphite", "amount": 4}
+  ],
+  // ---- MomijiLib 字段 ----
+  "speed": 26,                 // 物品移动速度（同原版 Junction）
+  "capacity": 6,               // 四向缓冲的容量
+  "displayedSpeed": 13         // 仅显示用速度
+}

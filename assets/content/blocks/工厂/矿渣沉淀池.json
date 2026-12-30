@@ -1,0 +1,44 @@
+{
+	"type": "Separator",
+	"health": 240,
+	"envRequired":16
+	//仅限e星
+	"results": [
+	{"item": "copper", "amount": 50},
+	{"item": "lead", "amount": 40},
+	{"item": "titanium", "amount": 10},
+	],	
+	"itemCapacity": 10,	
+	"liquidCapacity": 24,
+	"size": 1,
+	"hasLiquids": true,
+	"hasItems": true,
+	"craftTime": 45,
+	"consumes": {
+	"liquids":{
+	    "liquids":[
+	    "slag/0.05"
+	]  
+	}
+	}, 
+	"drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },	
+        "DrawDefault"
+		]
+    },
+	"requirements": [
+	{ "item": "graphite", "amount": 30 },
+	{ "item": "beryllium", "amount": 30 },
+	],
+	"category": "crafting",
+	"research": "silicon-arc-furnace"
+}

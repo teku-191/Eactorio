@@ -1,0 +1,37 @@
+
+{
+"envDisabled":0
+"envEnabled":-1
+"armor":6
+"weapons":[
+{
+"name":"flamethrower"
+"top": false,
+"shootSound": "shootFlame",
+"shootY": 2,
+"reload": 5.5,
+"recoil": 1,
+"ejectEffect": "none",
+"rotate": true,
+"rotationLimit":60,
+"rotateSpeed":1,
+"bullet": {
+"type":"BulletType"
+"speed":4.2
+"damage":20
+"hitSize": 7,
+"lifetime": 13,
+"pierce": true,
+"pierceBuilding": true,
+"pierceCap": 2,
+"statusDuration": 300,
+"shootEffect": "shootSmallFlame",
+"hitEffect": "hitFlameSmall",
+"despawnEffect": "none",
+"status": "burning",
+"keepVelocity": false,
+"hittable": false,
+}
+}
+]
+}

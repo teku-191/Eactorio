@@ -1,0 +1,10 @@
+{
+"conductivePower":true
+"drillMultipliers": {
+        "scrap": 2.5,        
+        "beryllium": 1,
+        "graphite": 1,    
+        "tungsten": 2,
+        "thorium": 1,  
+    },
+}

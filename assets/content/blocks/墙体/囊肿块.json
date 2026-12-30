@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 400,	
+  "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "dormant-cyst/500"
+  ],
+  "category": "defense",
+}

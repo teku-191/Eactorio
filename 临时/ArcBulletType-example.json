@@ -1,0 +1,85 @@
+{
+  "type": "ItemTurret",
+  "name": "arc-turret-example",
+  "category": "turret",
+  "buildVisibility": "shown",
+  "alwaysUnlocked": true,
+  "size": 2,
+  "health": 900,
+  "range": 200,
+  "reload": 30,
+  "maxAmmo": 30,
+  "targetAir": true,
+  "targetGround": true,
+  "shootCone": 10,
+  "ammoTypes": {
+    "surge-alloy": {
+      "type": "ArcBulletType",
+
+      "damage": 30,
+      "maxRange": 200,
+      "arcDamage": 9,
+      "arcDamageRadius": 9,
+
+      "segmentLength": 14,
+      "arcJitter": 7,
+
+      "chains": 3,
+      "distributeTargets": true,
+      "targetSearchRadius": 72,
+      "avoidPrimaryTarget": true,
+      "targetBuildings": true,
+
+      "damageBuildings": true,
+      "blockable": true,
+      "damageBlockers": false,
+
+      "collidesTeam": true,
+      "healPercent": 2,
+      "healAmount": 0,
+
+      "visualLifetime": 14,
+
+      "width": 2.5,
+      "color": "f3e979",
+
+      "boltNum": 2,
+      "boltRangeRand": 5,
+      "boltLengthScaleMin": 1,
+      "boltLengthScaleMax": 7,
+      "boltSparkEffect": "hitBulletSmall",
+      "boltSparkChance": 0.0855,
+
+      "arcHitEffect": "hitLancer",
+      "arcHitColor": "f3e979",
+      "arcEffectChance": 0.35,
+      "arcEffectOnHitOnly": true,
+
+      "hitEffect": "hitLancer",
+      "hitColor": "f3e979",
+      "hitEffectChance": 1,
+      "hitEffectOnHitOnly": true,
+      "hitEffectRotation": 12,
+      "hitShake": 2,
+
+      "status": "shocked",
+      "statusDuration": 120,
+      "collidesAir": true,
+      "collidesGround": true,
+      "buildingDamageMultiplier": 1,
+      "shieldDamageMultiplier": 1,
+      "ammoMultiplier": 2,
+      "reloadMultiplier": 1,
+      "inaccuracy": 0,
+      "lightColor": "f3e979",
+      "lightRadius": 40,
+      "lightOpacity": 0.5
+    }
+  },
+  "requirements": [
+    {"item": "copper", "amount": 120},
+    {"item": "lead", "amount": 80},
+    {"item": "silicon", "amount": 60},
+    {"item": "surge-alloy", "amount": 40}
+  ]
+}

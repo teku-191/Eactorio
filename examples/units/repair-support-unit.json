@@ -1,0 +1,21 @@
+{
+  // 非飞行维修单位示例。RepairSupportAI 是给非飞行单位用的建筑维修 AI；带治疗武器的单位
+  // 还会由 RepairCommandSupport 自动补上维修指令。
+  "type": "legs",
+  "health": 900,
+  "armor": 6,
+  "speed": 1.1,
+  "accel": 0.06,
+  "drag": 0.05,
+  "hitSize": 14,
+  "flying": false,
+  "controller": "RepairSupportAI", // 用 controller 设置 aiController；不要写 "aiController"（160.7 解析有问题）
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "reload": 60, "x": 0, "y": 0, "mirror": false, "shootSound": "none",
+      "bullet": {"type": "HealBulletType", "damage": 0, "healPercent": 2, "speed": 4, "lifetime": 40, "collidesTeam": true}
+    }
+  ]
+}

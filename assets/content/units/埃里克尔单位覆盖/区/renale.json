@@ -1,0 +1,20 @@
+{
+"template": "NeoplasmUnitType",
+"research":"细胞诱变室"
+"health": 350,
+"armor": 35,
+"hitSize": 9,
+"omniMovement": false,
+"rotateSpeed": 3,
+"drownTimeMultiplier": 2.25,
+"segments": 3,
+"drawBody": false,
+"hidden": false,
+"crushDamage": 1,
+"controller": "CrawlOrbitAI",
+"targetAir": false,
+"segmentScl": 3,
+"segmentPhase": 5,
+"segmentMag": 0.5,
+"speed": 1.2
+}

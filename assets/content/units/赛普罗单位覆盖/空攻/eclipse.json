@@ -1,0 +1,229 @@
+"envDisabled":0
+"envEnabled":-1
+"health":18000,
+"parts": [
+{
+"type": "HoverPart",
+"x": 18,
+"y": 20,
+"sides": 6,
+"radius": 15,
+"phase": 60,
+"stroke": 3,
+"layerOffset": -0.01,
+"color": "f3a871",
+"mirror": true,
+},    
+{
+"type": "HoverPart",
+"x": 30,
+"y": -5,
+"sides": 6,
+"radius": 18,
+"phase": 60,
+"stroke": 3,
+"layerOffset": -0.01,
+"color": "f3a871",
+"mirror": true,
+},    
+{
+"type": "HoverPart",
+"x": 25,
+"y": -25,
+"sides": 6,
+"radius": 15,
+"phase": 60,
+"stroke": 3,
+"layerOffset": -0.01,
+"color": "f3a871",
+"mirror": true,
+},    
+]
+"targetFlags":[
+"reactor",//反应堆
+"battery",//电池
+"shield",//力墙投影
+"turret",//炮塔
+"core",//核心
+"storage",//仓库&容器
+"generator",//发电建筑
+"blockRepair"//修复器
+"drill",//钻头
+"unitAssembler"//单位组装厂
+"factory",//工厂
+"unitCargoUnloadPoint",//单位物流卸载点
+"repair",//维修点
+"launchPad",//发射台&着陆台
+"extinguisher",//能够熄灭火焰的方块，例如波浪
+]
+"weapons":[
+{
+"name":"large-laser-mount"
+"shake": 4,
+"shootY": 9,
+"x": 18,
+"y": 5,
+"rotateSpeed": 2,
+"reload": 60,
+"recoil": 4,
+"shootSound": "shootEclipse",
+"shadow": 20,
+"rotate": true,
+"shoot":{
+"shots": 4,
+"shotDelay": 5,
+}
+"bullet": {
+"type":"LaserBulletType"
+"damage": 195,
+"sideAngle": 20,
+"sideWidth": 1.5,
+"sideLength": 80,
+"width": 25,
+"length": 230,
+"shootEffect": "shockwave",
+"colors": [
+"ec7458aa",
+"ff9c5a",
+"ffffff"
+]
+}
+}
+{
+"name":"large-artillery"
+"x": 11,
+"y": 27,
+"rotateSpeed": 2,
+"reload": 15,
+"shootSound": "shootCyclone[],
+"shadow": 7,
+"rotate": true,
+"recoil": 0.5,
+"shootY": 7.25,
+"shoot":{
+"shots": 3,
+"shotDelay": 4,
+}
+"parts": [
+{
+"type":"HaloPart",
+"y":7,
+"x":2
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":280,
+"triLength":0
+//"radiusTo":24,
+"radius":1
+//"radiusTo":5
+//"haloRotation":-135
+"mirror": true,
+},           
+]
+"bullet": {
+"type":"FlakBulletType"
+"speed":4
+"damage":15
+"shootEffect": "shootBig",
+"ammoMultiplier": 4,
+"splashDamage": 95,
+"splashDamageRadius": 32,
+"collidesGround": true,
+"lifetime": 47,
+"status": "blasted",
+"statusDuration": 60,
+}
+}
+{
+"name":"large-artillery"
+"x": 11,
+"y": 27,
+"rotateSpeed": 2,
+"reload": 15,
+"shootSound": "shootCyclone[],
+"shadow": 7,
+"rotate": true,
+"recoil": 0.5,
+"shootY": 7.25,
+"shoot":{
+"shots": 3,
+"shotDelay": 4,
+}
+"bullet": {
+"type":"FlakBulletType"
+"speed":4
+"damage":15
+"shootEffect": "shootBig",
+"ammoMultiplier": 4,
+"splashDamage": 75,
+"splashDamageRadius": 32,
+"collidesGround": true,
+"lifetime": 47,
+"status": "blasted",
+"statusDuration": 60,
+}
+}
+{
+"name":"large-artillery"
+"x": 20,
+"y": -13,
+"rotateSpeed": 2,
+"reload": 15,
+"shootSound": "shootCyclone[],
+"shadow": 7,
+"rotate": true,
+"recoil": 0.5,
+"shootY": 7.25,
+"shoot":{
+"shots": 3,
+"shotDelay": 4,
+}
+"parts": [
+{
+"type":"HaloPart",
+"y":7,
+"x":2
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":280,
+"triLength":0
+//"radiusTo":24,
+"radius":1
+//"radiusTo":5
+//"haloRotation":-135
+"mirror": true,
+},           
+]
+"bullet": {
+"type":"FlakBulletType"
+"speed":4
+"damage":15
+"shootEffect": "shootBig",
+"ammoMultiplier": 4,
+"splashDamage": 75,
+"splashDamageRadius": 32,
+"collidesGround": true,
+"lifetime": 47,
+"status": "blasted",
+"statusDuration": 60,
+}
+}
+]

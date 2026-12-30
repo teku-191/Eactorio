@@ -1,0 +1,44 @@
+{
+  "type": "VariableReactor",
+  "health": 960,
+  "size": 3,
+  "heating":0,
+  "maxHeat": 8,
+  "unstableSpeed":0.001
+  "powerProduction": 20,
+  "effectChance" : 0,
+  "explosionDamage":650
+  "explosionRadius":3
+  "research" : "oxidation-chamber",
+  "category" : "power",
+  "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "cryofluid"
+        },	
+		"DrawDefault"
+		{
+        "type": "DrawHeatInput"
+        },
+		]
+    },
+  "consumes": {		
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "cryofluid", "amount": 0.1}  
+	]  
+	},
+	},
+  "requirements" : [
+    "beryllium/90",
+    "graphite/70"
+    "oxide/10"
+    "tungsten/20"
+  ]
+}

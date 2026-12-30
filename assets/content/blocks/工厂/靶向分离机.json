@@ -1,0 +1,86 @@
+{
+	"type": "MultiCrafter",
+	"health": 220,
+	"itemCapacity": 10,	
+	"liquidCapacity": 12,
+	"size": 2,
+	"hasLiquids": true,
+	"hasItems": true,
+	"recipes": [    	
+	//铜
+	{      
+      "inputLiquid": {"liquid": "slag", "amount": 0.1},
+      "outputItems": [{"item": "copper", "amount": 2}],      
+      "inputPower": 1.5,
+      "craftTime": 45,
+      "allowOverdrive": true
+    },
+    //铅
+    	{      
+      "inputLiquid": {"liquid": "slag", "amount": 0.1},
+      "outputItems": [{"item": "lead", "amount": 2}],     
+       "inputPower": 1.5,
+      "craftTime": 30,
+      "allowOverdrive": true
+    },
+    //石墨
+    	{      
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "outputItems": [{"item": "graphite", "amount": 2}],
+            "inputPower": 1.5,
+      "craftTime": 45,
+      "allowOverdrive": true
+    },
+    //钛
+	{      
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "outputItems": [{"item": "titanium", "amount": 1}],
+      "inputPower": 1.5,
+      "craftTime": 30,
+      "allowOverdrive": true
+    },	
+    //铍
+    {      
+      "inputLiquid": {"liquid": "slag", "amount": 0.1},
+      "outputItems": [{"item": "beryllium", "amount": 1}],
+      "inputPower": 1.5,
+      "craftTime": 45,
+      "allowOverdrive": true
+    },
+    //钨
+    	{      
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "outputItems": [{"item": "tungsten", "amount": 1}],
+      "inputPower": 1.5,
+      "craftTime": 45,
+      "allowOverdrive": true
+    },
+    ]
+	"drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },		
+        {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 2
+		},
+        "DrawDefault"
+		]
+    },
+	"requirements": [
+		"graphite/30",
+		"titanium/25",	
+		"beryllium/35",
+	],
+	"category": "crafting",
+	"research": "separator"
+}

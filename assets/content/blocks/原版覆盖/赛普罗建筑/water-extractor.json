@@ -1,0 +1,11 @@
+{
+"research": {
+		"parent": "机械抽水机",
+		"objectives": [
+			{
+				"type": "OnSector",
+				"preset": "saltFlats"
+			},
+		]
+}
+}

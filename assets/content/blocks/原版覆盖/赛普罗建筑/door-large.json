@@ -1,0 +1,8 @@
+{
+//"allowRectanglePlacement":true,
+"health": 2000,
+"requirements": [
+		"titanium/12",
+		"silicon/8",
+	],
+}

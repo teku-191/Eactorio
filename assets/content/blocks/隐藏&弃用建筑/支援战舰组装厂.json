@@ -1,0 +1,56 @@
+{
+"type": "UnitAssembler",
+"category": "units","buildVisibility":"editorOnly"
+"requirements": [
+{ "item": "carbide", "amount": 300 },
+{ "item": "plastanium", "amount": 500 },
+{ "item": "metaglass", "amount": 1000 },
+{ "item": "tungsten", "amount": 750 },
+{ "item": "silicon", "amount": 1500 },
+{ "item": "thorium", "amount": 800 }
+],
+"regionSuffix": "-dark",
+"research": {
+"parent": "常规战舰组装厂"
+"objectives": [	
+				"mech-assembler"	
+				"tank-assembler"	
+				"ship-assembler"
+        ]
+}
+"size": 5,
+"plans": [
+{
+"unit": "aegires",
+"time": 3600,
+"requirements": [
+"oxynoe/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "navanax",
+"time": 7200,
+"requirements": [
+"cyerce/2",
+"retusa/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 15,
+"consumes": {
+"power": 20,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1"
+	]  
+}
+}
+}

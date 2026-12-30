@@ -1,0 +1,184 @@
+{
+  "type": "MultiCrafter",
+  "category": "units",
+  "size": 3,
+  "health": 300,
+  "requirements": [
+      "titanium/200",          
+      "silicon/300"       
+      "plastanium/150"     
+      "thorium/120"           
+      "oxide/30"     
+  ],
+  "research": {
+"parent": "常数级单位组装厂"
+"objectives": [	
+            {
+			    "type": "OnSector",//着陆后解锁
+				//"type": "SectorComplete",//占领后解锁
+				"preset": "N146"//区块名称
+			}            
+        ]
+}
+  "maxEfficiency": 3,
+  "overheatScale": 0.5,
+  "itemCapacity": 200,
+  "liquidCapacity": 200,
+  "rotate": true,
+  "rotateDraw": false,
+ // "alwaysUnlocked" : true,
+
+  "recipes": [
+  //战锤
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/5",     
+     "ei-core-小铅块/1",     
+     "ei-core-小石墨块/4"
+      ],      
+      "outputPayloads": [
+      "mace/1"
+      ],
+      "craftTime": 750,
+      "inputPower": 12,
+    }
+    //恒星
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/7",     
+     "ei-core-小铅块/2",     
+     "ei-core-小石墨块/4",     
+     "titanium-wall/8"
+      ],      
+      "outputPayloads": [
+      "pulsar/1"
+      ],
+      "craftTime": 1500,      
+      "inputPower": 12,
+    }
+    //毒蛛
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/5",     
+     "ei-core-小石墨块/4",     
+     "copper-wall/6"
+      ],      
+      "outputPayloads": [
+      "atrax/1"
+      ],
+      "craftTime": 600,      
+      "inputPower": 12,
+    }
+    //天垠
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/6",        
+     "ei-core-小石墨块/4",     
+     "copper-wall/6"
+      ],      
+      "outputPayloads": [
+      "horizon/1"
+      ],
+      "craftTime": 750,      
+      "inputPower": 12,
+    }
+    //幻形
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/7",     
+     "ei-core-小铅块/2",     
+     "ei-core-小石墨块/4"
+      ],      
+      "outputPayloads": [
+      "poly/1"
+      ],
+      "craftTime": 1200,      
+      "inputPower": 12,
+    }
+    //飞鲨
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/6",     
+     "ei-core-小玻璃块/4",     
+     "ei-core-小石墨块/4"    
+     
+      ],      
+      "outputPayloads": [
+      "minke/1"
+      ],
+      "craftTime": 1350,      
+      "inputPower": 12,
+    }    
+    //电鳗
+    {
+      "inputPayloads": [
+     "ei-core-小硅块/6",         
+     "ei-core-小石墨块/4",     
+     "titanium-wall/8"
+      ],      
+      "outputPayloads": [
+      "oxynoe/1"
+      ],
+      "craftTime": 1200,      
+      "inputPower": 12,
+    }    
+    //循迹
+    {
+      "inputPayloads": [
+     "beryllium-wall/8",
+     "tungsten-wall/6",     
+     "ei-core-小硅块/9"
+      ],      
+      "outputPayloads": [
+      "locus/1"
+      ],
+      "craftTime": 1920,      
+      "inputPower": 16,
+    }
+    //遮蔽
+    {
+      "inputPayloads": [
+     "tungsten-wall/8",     
+     "ei-core-小硅块/13",     
+     "ei-core-小石墨块/5"
+      ],      
+      "outputPayloads": [
+      "avert/1"
+      ],
+      "craftTime": 1800,      
+      "inputPower": 16,
+    }    
+    //天赐
+    {
+      "inputPayloads": [
+     "beryllium-wall/10",         
+     "ei-core-小硅块/12",  
+     "tungsten-wall/8"
+      ],      
+      "outputPayloads": [
+      "cleroi/1"
+      ],
+      "craftTime": 1680,      
+      "inputPower": 16,
+    }
+  ]
+      "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	     	
+        {
+		"type":"DrawDefault"
+		//"layer":30
+		}	        	
+		{
+        "type": "DrawHeatOutput"
+        //"layer":35
+        }   
+        {
+        "type": "DrawRegion",
+        "suffix": "-t"
+        "layer":35.1
+        },       	
+	
+		]
+    },
+}

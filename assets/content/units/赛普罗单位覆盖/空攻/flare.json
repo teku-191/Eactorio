@@ -1,0 +1,64 @@
+"envDisabled":0
+"envEnabled":-1
+"omniMovement":true
+"faceTarget":true
+"parts": [
+{
+"type": "HoverPart",
+"x": 0,
+"y": -1,
+"sides": 3,
+"radius": 10,
+"phase": 60,
+"stroke": 2,
+"layerOffset": -0.01,
+"color": "f3a871",
+},    
+]
+"targetFlags":[
+//"hasFogRadius"//能够拨开迷雾的建筑，不建议使用
+//"steamVent"//喷口，不要使用
+//"synced"//不清楚，不要使用
+"generator",//发电建筑
+"battery",//电池
+"reactor",//反应堆
+"factory",//工厂
+"drill",//钻头
+"blockRepair"//修复器
+"storage",//仓库&容器
+"unitAssembler"//单位组装厂
+"unitCargoUnloadPoint",//单位物流卸载点
+"extinguisher",//能够熄灭火焰的方块，例如波浪
+"repair",//维修点
+"core",//核心
+"shield",//力墙投影
+"turret",//炮塔
+"launchPad",//发射台
+]
+"weapons":[
+{
+"y": 1,
+"x": 0,
+//"minShootVelocity": 1,
+"shootCone": 10,
+"reload": 90,
+"shoot":{
+"shots": 5,
+"shotDelay": 3,
+}
+"ejectEffect": "casing1",
+"mirror": false,
+"bullet": {
+"type":"BasicBulletType"
+"speed":4
+"damage":10
+"inaccuracy": 0,
+"width": 7,
+"height": 9,
+"lifetime": 20,
+"shootEffect": "shootSmall",
+"smokeEffect": "shootSmallSmoke",
+"ammoMultiplier": 2,
+}
+}
+]

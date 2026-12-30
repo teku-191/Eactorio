@@ -1,0 +1,19 @@
+{
+    "type":"LiquidRouter",
+    "size":1,
+    "armor":1
+    "health":480
+    "liquidCapacity":100,
+    "insulated":false,
+    "placeableLiquid":true,
+	//可放置在液体上
+	"underBullets":true
+	"solid":false
+    "requirements": [
+	    "thorium/2",
+		"plastanium/2"
+		"metaglass/4"
+	],
+	"category": "liquid",
+    "research":"装甲流体交叉器"
+    }

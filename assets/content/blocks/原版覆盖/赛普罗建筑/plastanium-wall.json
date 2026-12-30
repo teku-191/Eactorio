@@ -1,0 +1,8 @@
+{
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"	
+"requirements": [
+		"plastanium/2",
+		"metaglass/1",
+	],
+}

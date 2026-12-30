@@ -1,0 +1,109 @@
+{
+"immunities":["melting","burning"]
+"buildSpeed":3.5
+"abilities":[
+/*{
+"type": "ForceFieldAbility",
+"sides": 4,
+"radius": 120,
+"max": 18,
+"regen": 3,
+"cooldown": 30
+"regen":6
+}*/
+{
+    "type": "SegmentedShieldArcAbility",
+    //新增的多段弧形护盾
+    "segments": 6,
+    //段数
+    "arc": 360,
+    //弧度
+    "gap": 30 ,
+    //护盾之间的间隔，填角度制数值
+    "radius": 64,
+    //半径
+    "width": 10,
+    //厚度
+    "max": 500,
+    //护盾上限
+    "regen": 0.5,
+    //恢复速度
+    "cooldown": 300,
+    //破盾冷却
+    "spinSpeed": 60,
+    //自转速度，角度/每秒，负数反转
+    "attackSpinMultiplier": -1,
+    //攻击时速度倍率
+    //"color": "66ccff"
+    //护盾颜色
+  }
+ /* {
+    "type": "SegmentedShieldArcAbility",
+    //新增的多段弧形护盾
+    "segments": 6,
+    //段数
+    "arc": 360,
+    //弧度
+    "gap": 30 ,
+    //护盾之间的间隔，填角度制数值
+    "radius": 54,
+    //半径
+    "width": 10,
+    //厚度
+    "max": 18,
+    //护盾上限
+    "regen": 10,
+    //恢复速度
+    "cooldown": 60,
+    //破盾冷却
+    "spinSpeed": -90,
+    //自转速度，角度/每秒，负数反转
+    "attackSpinMultiplier": -1,
+    //攻击时速度倍率
+    //"color": "66ccff"
+    //护盾颜色
+  }*/
+{
+"type": "SuppressionFieldAbility"
+"orbRadius": 5
+"x": 0
+"y": 10
+"reload":120
+"maxDelay":600
+"range":320
+"effectColor":"bf92f9"
+"color":"bf92f9"
+"applyParticleChance":15
+"particleColor":"bf92f9"
+"layer":104.9
+}
+{
+"type": "SuppressionFieldAbility"
+"orbRadius": 5
+"x": 10.75
+"y": -8
+"reload":120
+"maxDelay":600
+"range":320
+"effectColor":"bf92f9"
+"color":"bf92f9"
+"applyParticleChance":15
+"particleColor":"bf92f9"
+"layer":104.9
+}
+{
+"type": "SuppressionFieldAbility"
+"orbRadius": 5
+"x": -10.75
+"y": -8
+"reload":120
+"maxDelay":600
+"range":320
+"effectColor":"bf92f9"
+"color":"bf92f9"
+"applyParticleChance":15
+"particleColor":"bf92f9"
+"layer":104.9
+}
+]
+}

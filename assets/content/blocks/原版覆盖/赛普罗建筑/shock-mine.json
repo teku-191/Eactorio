@@ -1,0 +1,42 @@
+"placeableLiquid":true
+//"floating":true"
+"allowRectanglePlacement":true,	
+"requirements": [
+    	"copper/7",
+		"lead/5",
+		"silicon/3"
+	],
+"destroyBullet": {
+		"type": "BasicBulletType",
+		"damage": 0,
+		"status": "瘫痪",
+		"statusDuration": 300,
+		"splashDamageRadius": 24,
+		"splashDamage": 0,
+		"sprite": "circle-bullet",
+		//"frontColor": "FFFFFF",
+		//"backColor": "BFFFDB",
+		"width": 4,
+		"height": 4,
+		"hitSound": "plasmaboom",
+		"despawnEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "blastExplosion",
+      "greenCloud",
+      ],
+      },
+		"hitEffect": {
+    "type":"MultiEffect"
+    "effects": [
+      "blastExplosion",
+      "greenCloud",
+      ],
+      },
+		"collidesAir": false,
+		"collides": false,
+		"hittable": false,
+		"absorbable": false,
+		"instantDisappear": true,
+		"speed": 0
+	},

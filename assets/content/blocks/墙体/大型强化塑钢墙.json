@@ -1,0 +1,18 @@
+{
+  "type": "Wall",
+  "armor": 5,
+  "health": 3500,	  
+  "placeableLiquid":true
+ // "alwaysUnlocked": true,  
+  "insulated": true,
+  "absorbLasers": true,
+  //"buildVisibility":"campaignOnly"	
+  "size": 2,
+  "requirements": [
+  "tungsten/12",    
+  "metaglass/12",  
+  "plastanium/24"
+  ],
+  "category": "defense",
+  "research": "强化塑钢墙"
+}

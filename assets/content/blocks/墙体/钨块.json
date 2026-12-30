@@ -1,0 +1,12 @@
+{
+    "armor": 8,
+  "type": "Wall",
+  "health": 6000,	  
+  "alwaysUnlocked": true,
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "requirements": [
+  "tungsten/500"
+  ],
+  "category": "defense",
+}

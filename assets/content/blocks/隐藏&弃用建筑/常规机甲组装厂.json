@@ -1,0 +1,60 @@
+{
+"type": "UnitAssembler",
+"buildVisibility":"editorOnly"
+"category": "units",
+"requirements": [
+{ "item": "oxide", "amount": 800 },
+{ "item": "surge-alloy", "amount": 700 },
+{ "item": "phase-fabric", "amount": 500 },
+{ "item": "beryllium", "amount": 1750 },
+{ "item": "silicon", "amount": 1200 },
+{ "item": "thorium", "amount": 800 }
+],
+"regionSuffix": "-dark",
+/*"research": {
+"parent": "tetrative-reconstructor"
+"objectives": [	
+            {
+				//"type": "OnSector",//着陆后解锁
+				"type": "SectorComplete",//占领后解锁
+				"preset": "N83"//区块名称
+			}
+			"tank-assembler"
+        ]
+}*/
+"size": 5,
+"plans": [
+{
+"unit": "scepter",
+"time": 3600,
+"requirements": [
+"mace/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "reign",
+"time": 7200,
+"requirements": [
+"fortress/2",
+"dagger/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4"
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 15,
+"consumes": {
+"power": 30,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1.6"
+	]  
+}
+}
+}

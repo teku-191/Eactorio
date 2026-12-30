@@ -1,0 +1,67 @@
+{
+	"type": "AttributeCrafter",
+	"health": 1650,
+	"attribute": "beryllium1",
+	"hidden":true
+    //"minEfficiency": 8,
+    "baseEfficiency": 0.5,
+    "hidden": true,
+    "displayEfficiency": true,
+	"buildVisibility":"editorOnly"	
+	"maxBoost":50
+    "outputItems": ["beryllium/3","sand/2","tungsten/1"]
+	"itemCapacity": 60,
+	"size": 5,
+	"craftEffect": "smeltsmoke",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      "DrawDefault"
+      /*{
+        "type": "DrawBlurSpin",
+        "suffix": "-r",
+        "rotateSpeed": 1
+      },*/
+      {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 2
+	  },
+      {
+        "type": "DrawRegion",
+        "suffix": "-t"
+      },
+    ]
+  },
+	"hasItems": true,
+	"hasLiquids": false,
+	"outputsLiquid": true,
+	"hasPower": true,  
+	//"craftEffect": "turbinegenerate",
+	//"craftEffect": "generatespark",
+	"updateEffect": "pulverizeSmall",
+	"craftTime": 60,
+	"consumes": {
+		"power": 4.5,	
+		"liquids":{
+	        "liquids":[
+	        "water/0.2"
+	]  
+	},
+	}
+	    
+
+	"requirements": [
+    "lead/250", 
+    "graphite/200",  
+    "thorium/135",    
+    "plastanium/90",
+    "surge-alloy/60",   
+    "tungsten/145", 
+    "carbide/100",   
+
+	],
+	"category": "production",
+	//"research": "铍矿采掘场"
+}

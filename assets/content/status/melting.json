@@ -1,0 +1,12 @@
+{
+	"transitionDamage": 18,
+	//反应伤害
+	"affinities": [
+	    //亲和
+		"tarred"
+	],
+	//"effect":"steam"
+	//粒子效果	
+	//"effectChance":0.2,
+	//效果产生概率
+}

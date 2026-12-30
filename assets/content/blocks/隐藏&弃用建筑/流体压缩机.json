@@ -1,0 +1,249 @@
+{
+	"type": "MultiCrafter",
+	"health": 220,
+	"buildVisibility":"editorOnly"
+	"itemCapacity": 10,	
+	"liquidCapacity": 2000,
+	"size": 2,
+	"hasLiquids": true,
+	"hasItems": true,
+	"recipes": [    	
+	//臭氧
+	{      
+      "inputLiquid": {"liquid": "ozone", "amount": 12.5},
+      "inputItems": [{"item": "titanium", "amount": 1}],    
+       "outputItems": [{"item": "液氧储罐", "amount": 1}],       
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+      "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "ozone"
+        },		
+        "DrawDefault"
+      ]
+    },
+    //氢气
+    {      
+      "inputLiquid": {"liquid": "hydrogen", "amount": 14},      
+      "inputItems": [{"item": "lead", "amount": 1}],    
+      "outputItems": [{"item": "液氢储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true      
+      "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "hydrogen"
+        },		
+        "DrawDefault"
+      ]
+    },	
+    //氮气
+	{      
+      "inputLiquid": {"liquid": "nitrogen", "amount": 11.6},
+      "inputItems": [{"item": "copper", "amount": 1}],    
+       "outputItems": [{"item": "液氮储罐", "amount": 1}],       
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "nitrogen"
+        },		
+        "DrawDefault"
+      ]
+    },
+    //氰气
+    {      
+      "inputLiquid": {"liquid": "cyanogen", "amount": 10.16666667},      
+      "inputItems": [{"item": "silicon", "amount": 1}],    
+      "outputItems": [{"item": "液氰储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "cyanogen"
+        },		
+        "DrawDefault"
+      ]
+    },
+    //水
+    {      
+      "inputLiquid": {"liquid": "water", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位水储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "water"
+        },		
+        "DrawDefault"
+      ]
+    },    
+    //矿渣
+    {      
+      "inputLiquid": {"liquid": "slag", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位矿渣储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },		
+        "DrawDefault"
+      ]
+    },
+        //石油
+    {      
+      "inputLiquid": {"liquid": "oil", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位石油储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "oil"
+        },		
+        "DrawDefault"
+      ]
+    },
+        //冷冻液
+    {      
+      "inputLiquid": {"liquid": "cryofluid", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位冷冻液储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "cryofluid"
+        },		
+        "DrawDefault"
+      ]
+    },
+        //芳油
+    {      
+      "inputLiquid": {"liquid": "arkycite", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位芳油储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "arkycite"
+        },		
+        "DrawDefault"
+      ]
+    },
+        //瘤液
+    {      
+      "inputLiquid": {"liquid": "neoplasm", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位瘤液储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "neoplasm"
+        },		
+        "DrawDefault"
+      ]
+    },
+        //镓
+    {      
+      "inputLiquid": {"liquid": "gallium", "amount": 6},      
+      "inputItems": [{"item": "phase-fabric", "amount": 1}],    
+      "outputItems": [{"item": "相位镓液储罐", "amount": 1}],      
+      "inputPower": 1,
+      "craftTime": 60,
+      "allowOverdrive": true
+            "drawer": [
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "gallium"
+        },		
+        "DrawDefault"
+      ]
+    },
+    ]
+	"drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+        "DrawDefault"
+		]
+    },
+	"requirements": [
+		"metaglass/30",
+		"copper/60",	
+		"silicon/50",
+	],
+	"category": "crafting",
+	//"research": "bridge-conduit"
+}

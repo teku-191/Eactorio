@@ -1,0 +1,268 @@
+{
+"ammoTypes":{
+"graphite": {
+"type": "ArtilleryBulletType",
+"speed": 3,
+"damage": 40,
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwaveSmaller",
+],
+},
+"knockback": 0.8,
+"lifetime": 80,
+"width": 12,
+"height": 14,
+"collidesTiles": false,
+"splashDamageRadius": 22.5,
+"splashDamage": 70,
+"backColor": "7d89d8",
+"hitColor": "7d89d8",
+"trailColor": "7d89d8",
+"frontColor": "dae1ee",
+"despawnEffect": "hitBulletColor",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+},
+"silicon": {
+"type": "ArtilleryBulletType",
+"speed": 3,
+"damage": 40,
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwaveSmaller",
+],
+},
+"knockback": 0.8,
+"lifetime": 80,
+"width": 12.0,
+"height": 14.0,
+"collidesTiles": false,
+"splashDamageRadius": 22.5,
+"splashDamage": 70.0,
+"reloadMultiplier": 1.2,
+"ammoMultiplier": 3.0,
+"homingPower": 0.08,
+"homingRange": 50.0,
+"trailLength": 9,
+"trailWidth": 3.1,
+"despawnEffect": "hitBulletColor",
+"backColor": "707594",
+"hitColor": "707594",
+"trailColor": "707594",
+"frontColor": "999ba0",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+},
+"pyratite": {
+"type": "ArtilleryBulletType",
+"speed": 3,
+"damage": 48,
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwave",
+],
+},
+"knockback": 0.8,
+"lifetime": 80.0,
+"width": 13.0,
+"height": 15.0,
+"collidesTiles": false,
+"splashDamageRadius": 22.5,
+"splashDamage": 95.0,
+"status": "burning",
+"statusDuration": 1440,
+"frontColor": "f8ad42",
+"backColor": "f6e096",
+"hitColor": "f6e096",
+"makeFire": true,
+"trailEffect": "incendTrail",
+"ammoMultiplier": 5,
+"despawnEffect": "hitBulletColor",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+},
+"blast-compound": {
+"type": "ArtilleryBulletType",
+"speed": 2,
+"damage": 40,
+"buildingDamageMultiplier": 1.5,
+"hitEffect": {
+"type":"MultiEffect"
+"effects": [
+"titanExplosionSmall",
+"titanSmokeSmall",
+],
+},
+"knockback": 0.8,
+"lifetime": 80.0,
+"width": 14.0,
+"height": 16.0,
+"collidesTiles": false,
+"ammoMultiplier": 5,
+"splashDamageRadius": 37.5,
+"splashDamage": 110.0,
+"status": "blasted",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95,
+"despawnEffect": "hitBulletColor",
+"backColor": "e9665b",
+"hitColor": "e9665b",
+"trailColor": "e9665b",
+"frontColor": "eeab89"
+},
+"plastanium": {
+"type": "ArtilleryBulletType",
+"speed": 3.4,
+"damage": 40,
+"hitEffect": {
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwave",
+],
+},
+"knockback": 1.0,
+"lifetime": 80.0,
+"width": 13.0,
+"height": 15.0,
+"collidesTiles": false,
+"splashDamageRadius": 30.0,
+"splashDamage": 90.0,
+"fragBullets": 15,
+"backColor": "d8d97f",
+"frontColor": "fffac6",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+"fragBullet": {
+"speed": 2.5,
+"damage": 14,
+"width": 10.0,
+"height": 12.0,
+"shrinkY": 1.0,
+"lifetime": 15.0,
+"backColor": "d8d97f",
+"frontColor": "fffac6",
+"despawnEffect": "none",
+"collidesAir": false
+},
+}
+"carbide": {
+"type": "ArtilleryBulletType",
+"unitSort":"mostArmor"
+"speed": 3,
+"buildingDamageMultiplier": 0.4,
+"damage": 40,
+"reloadMultiplier": 0.5,
+"rangeChange": 40,
+"pierceArmor":true
+"ammoMultiplier": 1,
+"hitEffect": {
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwave",
+],
+},
+"knockback": 1.5,
+"lifetime": 114,
+"width": 13.0,
+"height": 15.0,
+"collidesTiles": false,
+"splashDamageRadius": 20,
+"splashDamage": 320,
+"fragBullets": 20,
+"backColor": "ab8ec5",
+"frontColor": "ffffff",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+"fragBullet": {
+"type":"BasicBulletType"
+"buildingDamageMultiplier": 0.25,
+"speed": 2.5,
+"damage": 45,
+"width": 10.0,
+"height": 12.0,
+"shrinkY": 1.0,
+"lifetime": 15.0,
+"backColor": "ab8ec5",
+"frontColor": "ffffff",
+"despawnEffect": "none",
+"collidesAir": false
+"pierceArmor":true
+},
+}
+/*"oxide": {
+"type": "ArtilleryBulletType",
+"speed": 4,
+"damage": 50,
+"reloadMultiplier": 0.8,
+"buildingDamageMultiplier": 0.65,
+"rangeChange": 44,
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"titanExplosionSmall",
+"titanSmokeSmall",
+],
+},
+"knockback": 0.8,
+"lifetime": 83.5,
+"width": 13.0,
+"height": 15.0,
+"collidesTiles": false,
+"splashDamageRadius": 56,
+"splashDamage": 85.0,
+"status": "corroded",
+"statusDuration": 720,
+"frontColor": "a0b380",
+"backColor": "a0b380",
+"hitColor": "a0b380",
+"frontColor": "e4ffd6"
+"makeFire": true,
+//"trailEffect": "incendTrail",
+"ammoMultiplier": 4.0,
+"despawnEffect": "hitBulletColor",
+"lifeScaleRandMax": 1.15,
+"lifeScaleRandMin": 0.85
+},*/
+"spore-pod": {
+"type": "ArtilleryBulletType",
+"speed": 1.5,
+"damage": 2.5,
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"flakExplosion",
+"shockwave",
+],
+},
+"knockback": 3,
+"lifetime": 160,
+"width": 13.0,
+"height": 15.0,
+"collidesTiles": false,
+"splashDamageRadius": 22.5,
+"splashDamage": 3,
+"status": "tarred",
+"statusDuration": 720,
+"frontColor": "9e78dc",
+"backColor": "9e78dc",
+"hitColor": "7457ce",
+"makeFire": true,
+//"trailEffect": "incendTrail",
+"ammoMultiplier": 4.0,
+"despawnEffect": "hitBulletColor",
+"lifeScaleRandMax": 1.08,
+"lifeScaleRandMin": 0.95
+"reloadMultiplier": 5,
+"ammoMultiplier": 10,
+},
+}
+}

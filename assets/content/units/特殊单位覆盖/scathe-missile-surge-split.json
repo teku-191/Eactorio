@@ -1,0 +1,98 @@
+{
+"type":"MissileUnitType"
+//"rotateSpeed":15
+"speed": 8,
+"maxRange": 5,
+"lifetime": 126,
+"outlineColor": "2d2f39",
+"engineColor": "f7e97e",
+"trailColor": "f7e97e",
+"engineLayer": 110,
+"engineSize": 2.2,
+"engineOffset": 8,
+"rotateSpeed": 8,
+"trailLength": 12,
+"lowAltitude": true,
+"loopSound": "missileTrail",
+"loopSoundVolume": 0.6,
+"deathSound": "largeExplosion",
+"targetAir": false,
+"targetUnderBlocks": false,
+"fogRadius": 6,
+"health": 70,
+"weapons":[
+{
+"x":0
+"y":0
+"shootCone": 360,
+"mirror": false,
+"reload": 1,
+"deathExplosionEffect": "massiveExplosion",
+"shootOnDeath": true,
+"shake": 10,
+"bullet": {
+"type":"EmpBulletType",
+"speed":35,
+"damage":300,
+"lightning": 4,
+"lightningDamage": 25,
+"lightningLength": 6,
+"splashDamage":150
+"splashDamageRadius":60
+"keepVelocity": false,
+"powerDamageScl": 2,
+"powerSclDecrease": 0.4,
+"unitDamageScl": 0.25,
+"radius":60
+"timeIncrease":1.5,
+"timeDuration":480
+"hitColor": "f7e97e",
+"instantDisappear":true,
+"hitPowerColor":"f7e97e",
+"killShooter":true,
+"collidesAir": false,
+"buildingDamageMultiplier": 0.05,
+"shootEffect": {
+    "type":"MultiEffect"
+    "effects": [
+      "massiveExplosion",
+      "scatheExplosionSmall",   
+      "scatheLightSmall",
+      {
+      "type":"WaveEffect"
+      "lifetime": 10,
+      "strokeFrom": 4,
+      "sizeTo": 100,  
+      },
+    ],
+  },
+
+}
+
+}
+]
+
+"abilities":[
+{
+"type": "EnergyFieldAbility",
+"damage": 10,
+"reload": 15,  
+"sameTypeHealMult":0.125
+"top": true,
+"range": 120,
+"healPercent": 10,
+"effectRadius": 2,
+"sectors": 6,
+"sectorRad": 0.11,
+"color":"f7e97e"
+"damageEffect": "chainLightning",
+"status": "shocked",
+"shootSound": "shootArc",
+"statusDuration": 120,
+"x": 0,
+"y": 0,
+"maxTargets": 15
+"hitBuildings":false
+},
+]
+} 

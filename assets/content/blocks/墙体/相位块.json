@@ -1,0 +1,14 @@
+{
+  "type": "ShieldWall",
+    "armor": 3,
+  "health": 1500,	
+ "buildVisibility":"menuSandboxOnly"
+  "size": 3,
+  "alwaysUnlocked": true,
+  "shieldHealth":7500
+  "requirements": [
+  "phase-fabric/500"
+  ],
+  "category": "defense",
+  "chanceDeflect":100
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Wall",
+  "health": 11000,	
+"buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "thorium/500"
+  ],
+  "category": "defense",  
+  "destroyBullet":{
+        "collidesTiles": false,
+        "collides": false,
+        "hitEffect": "reactorExplosion",
+        "smokeEffect": "reactorExplosion"
+        "rangeOverride": 30,
+        "shootEffect": "none",
+        "speed": 0,
+        "splashDamageRadius": 160,
+        "instantDisappear": true,
+        "splashDamage": 80000,
+        //"killShooter": true,
+        "hittable": false,
+        "collidesAir": true,
+        "scaledSplashDamage": false
+},
+
+}

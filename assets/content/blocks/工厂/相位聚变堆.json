@@ -1,0 +1,235 @@
+{
+	"type": "MultiCrafter",
+	"health": 1280,	
+	//"outputItem": "tungsten/3",
+	"itemCapacity": 50,  
+	"size": 4,
+"recipes": [
+  //氢聚变发电
+  /*{
+    "inputHeat": 10,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.3},
+    "craftTime": 60,
+    "outputPower": 75
+  },*/
+  //氢变铍
+  {
+    "inputHeat": 10,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.4},
+    "outputItem": {"item": "beryllium", "amount": 4},
+    "craftTime": 15,
+    "outputPower": 15
+  },
+  //氢铍变碳
+  {
+    "inputItem": {"item": "beryllium", "amount": 1},
+    "inputHeat": 15,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.2},
+    "outputItem": {"item": "coal", "amount": 8},
+    "craftTime": 30,
+    "outputPower": 8
+  },
+  //氢变氮
+  {
+    "inputHeat": 10,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.4},
+    "outputLiquids": [{"liquid": "nitrogen", "amount": 0.6}],
+    "craftTime": 30,
+    "outputPower": 12
+  },
+  //铍氢变氮
+  {
+    "inputItem": {"item": "beryllium", "amount": 1},
+    "inputHeat": 10,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.2},
+    "outputLiquids": [{"liquid": "nitrogen", "amount": 1.6}],
+    "craftTime": 60,
+    "outputPower": 10
+  },
+  //氢变氧
+  {
+    "inputHeat": 12,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.4},
+    "outputLiquids": [{"liquid": "ozone", "amount": 0.4}],
+    "craftTime": 30,
+    "outputPower": 10
+  },
+  //铍变臭氧
+  {
+    "inputItem": {"item": "beryllium", "amount": 2},
+    "inputHeat": 15,
+    "outputLiquids": [{"liquid": "ozone", "amount": 1.2}],
+    "craftTime": 60,
+    "outputPower": 6
+  },
+  //氢氮变臭氧
+  {
+    "inputHeat": 12,
+    "inputLiquids": [
+      {"liquid": "hydrogen", "amount": 0.1},
+      {"liquid": "nitrogen", "amount": 0.1}
+    ],
+    "outputLiquids": [{"liquid": "ozone", "amount": 0.8}],
+    "craftTime": 30,
+    "outputPower": 10
+  },
+  //氮变硅
+  {
+    "inputHeat": 15,
+    "inputLiquid": {"liquid": "nitrogen", "amount": 0.3},
+    "outputItem": {"item": "silicon", "amount": 6},
+    "craftTime": 30,
+    "outputPower": 5
+  },
+  //臭氧硅变钛
+  {
+    "inputItem": {"item": "silicon", "amount": 1},
+    "inputPower": 20,
+    "inputHeat": 20,
+    "inputLiquid": {"liquid": "ozone", "amount": 0.2},
+    "outputItem": {"item": "titanium", "amount": 8},
+    "craftTime": 30
+  },
+  //氢氮变铜
+  {
+    "inputPower": 18,
+    "inputHeat": 15,
+    "inputLiquids": [
+      {"liquid": "hydrogen", "amount": 0.1},
+      {"liquid": "nitrogen", "amount": 0.4}
+    ],
+    "outputItem": {"item": "copper", "amount": 8},
+    "craftTime": 45
+  },
+  //铜氢变镓
+  {
+    "inputItem": {"item": "copper", "amount": 1},
+    "inputPower": 25,
+    "inputHeat": 18,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.2},
+    "outputLiquids": [{"liquid": "gallium", "amount": 0.4}],
+    "craftTime": 60
+  },
+  //铍氢变钨
+  {
+    "inputItem": {"item": "beryllium", "amount": 1},
+    "inputPower": 35,
+    "inputHeat": 20,
+    "inputLiquid": {"liquid": "hydrogen", "amount": 0.6},
+    "outputItem": {"item": "tungsten", "amount": 6},
+    "craftTime": 30
+  },
+  //臭氧铜变铅
+  {
+    "inputItem": {"item": "copper", "amount": 2},
+    "inputPower": 40,
+    "inputHeat": 25,
+    "inputLiquid": {"liquid": "ozone", "amount": 0.3},
+    "outputItem": {"item": "lead", "amount": 8},
+    "craftTime": 60
+  },
+  //臭氧铅变钍
+  {
+    "inputItem": {"item": "lead", "amount": 1},
+    "inputPower": 50,
+    "inputHeat": 30,
+    "inputLiquid": {"liquid": "ozone", "amount": 0.1},
+    "outputItem": {"item": "thorium", "amount": 4},
+    "craftTime": 30
+  }
+]
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "hydrogen"
+        },	
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.5", 
+        "glowScale":5, 
+        "glowIntensity":0.5,
+        "rotateSpeed":6,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.4", 
+        "glowScale":4, 
+        "glowIntensity":0.45,
+        "rotateSpeed":4,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },        
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.3", 
+        "glowScale":3, 
+        "glowIntensity":0.4,
+        "rotateSpeed":2,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.2", 
+        "glowScale":2, 
+        "glowIntensity":0.35,
+        "rotateSpeed":1,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+		"DrawDefault"
+		{
+        "type": "DrawHeatInput"
+        },
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "none"	
+	"ambientSound": "loopPulse",
+    "ambientSoundVolume": 0.08,
+    "maxEfficiency":4    
+    "heatRequirement": 15,
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 240,
+	"craftTime": 30,
+	/*"consumes": {			
+	"power": 25,
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "hydrogen", "amount": 0.6 }   
+	]  
+	},	
+	"items": {
+		"items": [
+        "beryllium/1"
+	]
+	}
+	},*/
+	"requirements": [		
+	{ "item": "silicon", "amount": 450},
+	{ "item": "phase-fabric", "amount": 200},	
+	{ "item": "beryllium", "amount": 600},	
+	{ "item": "carbide", "amount": 150},
+	],
+	"category": "crafting",
+	"research": "impact-reactor"
+}

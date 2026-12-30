@@ -1,0 +1,72 @@
+{
+	"type": "HeatProducer",
+	"hidden": true,
+	"health": 840,
+	"heatOutput": 5,
+	"outputItem": "scrap/12",
+	"itemCapacity": 60, 
+	"regionRotated1": 2,
+	"buildVisibility":"editorOnly"	
+	"size": 4,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },	
+        "DrawDefault"
+		{
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 1.5
+		},
+		{
+		"type": "DrawRegion",
+		"suffix": "-t"
+		},	
+		{
+	    "type": "DrawLiquidRegion",
+		"drawLiquid": "water"
+		"suffix": "-l",
+		},      
+        {
+        "type": "DrawHeatOutput"
+        }
+		]
+    },
+	"craftEffect": "none",
+	"updateEffect": "none",
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": true,
+	"liquidCapacity": 60,
+	"craftTime": 120,
+	"consumes": {
+	"power": 2,
+	"liquids":{
+	    "liquids":[
+	{ "liquid": "water", "amount": 0.2 }
+	{ "liquid": "slag", "amount": 0.4 }     
+	]  
+	},
+	},
+	"requirements": [	
+	{ "item": "copper", "amount": 160},	
+	{ "item": "graphite", "amount": 80 },
+	{ "item": "titanium", "amount": 95 }
+	{ "item": "silicon", "amount": 50 },
+	{ "item": "beryllium", "amount": 100 },
+	{"item": "tungsten","amount":80},
+    {"item": "oxide","amount":60},
+
+	],
+	"category": "crafting",
+	//"research": "矿渣冷却槽"
+}

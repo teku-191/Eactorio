@@ -1,0 +1,38 @@
+{
+  "type": "StackConveyorJunction",
+  "category": "distribution",
+  "size": 1,
+  "health": 200,
+  "itemCapacity": 10,
+  "buildVisibility": "shown",
+  //"alwaysUnlocked": true,
+"replaces": "plastanium-conveyor"
+  //此字段仅用于修改原版打包传送带的交叉器选择
+  "forwardDelay": 0,
+  //延迟
+  "idleSend": 30,
+  
+  "slotPackages": 2,
+  "unpackToOthers": true,
+  //拆包到非打包带
+  "allowSingleInput": true,
+  //接受非打包带输入
+  "timeoutUnpack": 0,
+  //超时拆包
+  "bounceWhenFull": true,
+  //前方堵塞时返回
+  "unpackInterval": 1,
+  //拆包间隔
+  "fallbackRegion": "junction",
+  //当出现问题时行为退回至常规交叉器
+  //"debug": true,
+
+  "requirements": [
+    {"item": "plastanium", "amount": 4},
+    {"item": "silicon", "amount": 4},
+    {"item": "graphite", "amount": 2}
+  ],
+  //"buildCostMultiplier": 6
+  "research":"plastanium-conveyor"
+  "placeableLiquid":true
+}

@@ -1,0 +1,44 @@
+{
+  "type": "Wall",
+  "health": 500,	
+  "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "pyratite/500"
+  ],
+  "category": "defense",  
+  "destroyBullet":{
+    "type":"ArtilleryBulletType"   
+    "speed": 0,
+   "lifetime":0,
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      ],
+    },
+"makeFire": true,	
+"incendAmount": 640,
+"incendSpread": 250,
+"incendChance": 1,
+"status": "burning",
+"statusDuration": 600, 
+"despawnEffect": "none",
+"knockback": 1.2,
+"splashDamageRadius": 125,
+"splashDamage": 1125,
+"scaledSplashDamage": true,
+"backColor": "f8ad42",
+"hitColor": "f8ad42",
+"trailColor": "f8ad42",
+"frontColor": "ffffff",
+"hitSound": "titanExplosion",
+"despawnShake": 7,
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+},
+
+}

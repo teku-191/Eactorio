@@ -1,0 +1,28 @@
+{
+  "placeableLiquid":true
+  "type": "Wall",
+  "armor": 5,
+  "health": 875,	  
+ // "alwaysUnlocked": true,  
+ "placeableLiquid":true
+  "insulated": true,
+  "absorbLasers": true,
+  //"buildVisibility":"campaignOnly"	
+  "size": 1,
+  "requirements": [
+  "tungsten/3",  
+  "metaglass/3",  
+  "plastanium/6"
+  ],
+  "category": "defense",
+  "research": {
+"parent": "plastanium-wall"
+"objectives": [	
+            {
+		
+				"type": "SectorComplete",//占领后解锁
+				"preset": "N40"//区块名称
+			}       
+			]     
+			}
+}

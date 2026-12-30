@@ -1,0 +1,7 @@
+{
+"alwaysUnlocked": true,
+//"allowRectanglePlacement":true,
+"requirements": [
+		"copper/12",
+	],
+}

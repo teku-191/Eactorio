@@ -1,0 +1,181 @@
+package momijiLib.content;
+
+import arc.Core;
+import arc.Events;
+import arc.math.Mathf;
+import arc.scene.ui.layout.Scl;
+import arc.util.Log;
+import arc.util.Time;
+import mindustry.Vars;
+import mindustry.game.EventType.Trigger;
+import momijiLib.logic.MomijiCamera;
+
+/**
+ * 相机看门狗: 只做"体检 + 兜底", 不改变任何正常行为.
+ *
+ * <p>背景: 160 的渲染链路是</p>
+ * <pre>
+ * Renderer.update():  dest = Mathf.clamp(targetscale, minScale(), maxScale());
+ *                     camerascale = Mathf.lerpDelta(camerascale, dest, 0.1f);
+ *                     camera.width  = graphics.getWidth()  / camerascale;
+ *                     camera.height = graphics.getHeight() / camerascale;
+ * Renderer.draw():    if(Float.isNaN(camera.position.x) || ...) camera.position.set(player);
+ * </pre>
+ *
+ * <p>{@code Mathf.clamp} / {@code Mathf.lerpDelta} 都不处理 NaN / ∞, 而 {@code draw()}
+ * 只兜底 position. 于是一旦 {@code targetscale} 变成 NaN 或 ∞:</p>
+ * <ul>
+ *   <li>{@code camerascale} 永久 NaN / ∞, {@code camera.width/height} 也是;</li>
+ *   <li>世界层投影全坏 &rarr; 地图黑屏, 而 UI 用独立投影、小地图是独立纹理, 都正常;</li>
+ *   <li>{@code camera.bounds()} 是 NaN &rarr; 小地图上的视野黄框不画;</li>
+ *   <li>捏合/滚轮缩放走 {@code clampScale()}, NaN 进 NaN 出 &rarr; 再也缩放不动;</li>
+ *   <li>{@code screenToWorld} 之类的换算也全 NaN &rarr; 看起来像"所有单位挤在屏幕中央".</li>
+ * </ul>
+ *
+ * <p>已知的两个入口: Android 捏合手势 {@code distance / initialDistance} 在双指重合时除零,
+ * 以及 {@code minzoomingamemultiplier} / {@code maxzoomingamemultiplier} 被写成 0.</p>
+ *
+ * <p>本类每帧检查这些值; 一旦异常就:</p>
+ * <ol>
+ *   <li>把现场(target / current / 视图尺寸 / 相机坐标 / 画布尺寸 / 输入处理器)写进日志;</li>
+ *   <li>把缩放复位到"最近一次正常值", 让画面当场恢复, 不用重启游戏.</li>
+ * </ol>
+ *
+ * <p>另外在画布尺寸变化时(Android 从后台恢复会重建 GL 表面)额外记一条现场,
+ * 用于区分"相机坏了"和"相机没坏但 GL 表面坏了".</p>
+ */
+public final class CameraGuard{
+    /** 连续健康多少帧后, 才把当前缩放记为"最近一次正常值" */
+    private static final int GOOD_FRAMES = 30;
+    /** 异常日志的最小间隔(毫秒), 避免每帧刷屏 */
+    private static final long WARN_INTERVAL_MS = 2000L;
+
+    private static boolean installed;
+    private static float lastGood = -1f;
+    private static int goodFrames, badFrames;
+    private static long lastWarn;
+    private static int lastCanvasW = -1, lastCanvasH = -1;
+
+    private CameraGuard(){
+    }
+
+    public static void install(){
+        if(installed) return;
+        installed = true;
+
+        Events.run(Trigger.update, CameraGuard::check);
+        Log.info("[MomijiLib] 相机看门狗已挂载: 每帧校验 camerascale / camera.width,height / position.");
+    }
+
+    private static void check(){
+        if(Vars.headless || Vars.renderer == null || Core.camera == null) return;
+
+        int canvasW = Core.graphics.getWidth(), canvasH = Core.graphics.getHeight();
+
+        // 画布尺寸变化: Android 从后台恢复(重建 GL 表面)时会触发, 顺手记一份现场.
+        if(canvasW != lastCanvasW || canvasH != lastCanvasH){
+            lastCanvasW = canvasW;
+            lastCanvasH = canvasH;
+            Log.info("[MomijiLib] 画布尺寸 @x@ -> target=@ current=@ 视图=@x@ pos=(@,@) mjcam=@",
+            canvasW, canvasH, Vars.renderer.getScale(), currentScale(),
+            Core.camera.width, Core.camera.height,
+            Core.camera.position.x, Core.camera.position.y, MomijiCamera.active);
+        }
+
+        if(!Vars.state.isGame() || Vars.control == null) return;
+
+        // 模组自己的视角控制: 目标坐标非有限值时, preDraw 会把 NaN 每帧写回相机, 必须及时退出.
+        if(MomijiCamera.active && (!Float.isFinite(MomijiCamera.x) || !Float.isFinite(MomijiCamera.y))){
+            Log.warn("[MomijiLib] mjcamera 目标坐标非有限值 (x=@ y=@), 强制停止视角控制.",
+            MomijiCamera.x, MomijiCamera.y);
+            MomijiCamera.stop();
+        }
+
+        float target = Vars.renderer.getScale();
+        float current = currentScale();
+        float viewW = Core.camera.width, viewH = Core.camera.height;
+        float posX = Core.camera.position.x, posY = Core.camera.position.y;
+
+        boolean badScale = !positive(target) || !positive(current) || !positive(viewW) || !positive(viewH);
+        boolean badPos = !Float.isFinite(posX) || !Float.isFinite(posY);
+
+        if(!badScale && !badPos){
+            goodFrames++;
+            if(goodFrames >= GOOD_FRAMES && positive(target)) lastGood = target;
+
+            if(badFrames > 0){
+                Log.info("[MomijiLib] 相机已恢复: target=@ current=@ 视图=@x@ (此前连续异常 @ 帧)",
+                target, current, viewW, viewH, badFrames);
+                badFrames = 0;
+            }
+            return;
+        }
+
+        goodFrames = 0;
+        badFrames++;
+
+        long now = Time.millis();
+        if(now - lastWarn >= WARN_INTERVAL_MS){
+            lastWarn = now;
+            Log.warn("[MomijiLib] 相机异常 #@: target=@ current=@ 视图=@x@ pos=(@,@) 画布=@x@ mjcam=@ input=@",
+            badFrames, target, current, viewW, viewH, posX, posY, canvasW, canvasH,
+            MomijiCamera.active, inputName());
+        }
+
+        // 复位: targetscale 决定下一帧的 dest, camerascale 决定本帧的投影, 两个都要写.
+        float fixed = fallbackScale();
+        try{
+            Vars.renderer.setScale(fixed);
+        }catch(Throwable ignored){
+            // 极老版本缺 API 时不能把 update 循环带崩
+        }
+        setCurrentScale(fixed);
+        lastGood = fixed;
+
+        if(badPos){
+            float cx = Vars.world.width() * Vars.tilesize / 2f;
+            float cy = Vars.world.height() * Vars.tilesize / 2f;
+            Core.camera.position.set(cx, cy);
+            Log.warn("[MomijiLib] 相机坐标非有限值, 已移到地图中心 (@,@).", cx, cy);
+        }
+    }
+
+    private static boolean positive(float v){
+        return Float.isFinite(v) && v > 0f;
+    }
+
+    /** 读当前插值缩放; 旧版本没有这个字段时退回 targetscale, 避免误判. */
+    private static float currentScale(){
+        try{
+            return Vars.renderer.camerascale;
+        }catch(Throwable ignored){
+            return Vars.renderer.getScale();
+        }
+    }
+
+    private static void setCurrentScale(float value){
+        try{
+            Vars.renderer.camerascale = value;
+        }catch(Throwable ignored){
+            // 同上: 只有 targetscale 也能在下一帧自愈
+        }
+    }
+
+    private static float fallbackScale(){
+        float value = positive(lastGood) ? lastGood : Scl.scl(4f);
+        try{
+            return Mathf.clamp(value, Vars.renderer.minScale(), Vars.renderer.maxScale());
+        }catch(Throwable ignored){
+            // 菜单/初始化阶段 minScale() 依赖 control.input, 拿不到就用默认值
+            return value;
+        }
+    }
+
+    private static String inputName(){
+        try{
+            return Vars.control.input == null ? "null" : Vars.control.input.getClass().getSimpleName();
+        }catch(Throwable ignored){
+            return "?";
+        }
+    }
+}

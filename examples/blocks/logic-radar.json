@@ -1,0 +1,24 @@
+{
+  // LogicRadar 逻辑雷达：原版 Radar 的模组版本，额外提供逻辑可读的扫描结果，
+  // 以及“连接炮台 -> 优先攻击选定单位类型”的功能。
+  // 逻辑用法：
+  //   mjget group radar "targets"
+  //   sensor count group @size
+  //   read obj group 0
+  "type": "LogicRadar",
+  "category": "effect",
+  "size": 1,
+  "health": 160,
+  "requirements": [
+    {"item": "silicon", "amount": 60},
+    {"item": "graphite", "amount": 50},
+    {"item": "beryllium", "amount": 10}
+  ],
+  "consumes": {"power": 0.6},
+  "fogRadius": 34,
+  "rotateSpeed": 2,
+  "discoveryTime": 600,
+  // ---- MomijiLib 字段 ----
+  "linkRadius": 8,             // 可连接炮台/差扰炮台的最大距离（格）
+  "outlineColor": "4a4b53"
+}

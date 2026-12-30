@@ -1,0 +1,13 @@
+{
+  // 片段：放进单位 weapons 数组。单位用光辉武器（持续光束）。
+  "type": "LustreWeapon",
+  "beamRange": 250,
+  "damage": 210,
+  "buildingDamageMultiplier": 0.3,
+  "damageInterval": 5,          // 伤害结算间隔（帧）
+  "beamWidth": 1,
+  "aimDst": -1,                 // 瞄准距离（-1 = 自动）
+  "targetAir": true, "targetGround": true, "targetBuildings": true,
+  "applyBulletStats": true,
+  "relativeAim": true
+}

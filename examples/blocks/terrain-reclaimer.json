@@ -1,0 +1,25 @@
+{
+  // TerrainReclaimer 地形回收器。不写 floor 时是“清墙模式”（只拆环境方块）；
+  // 写了 floor（必须是地板类方块）则是“铺地板模式”。
+  "type": "TerrainReclaimer",
+  "size": 3,
+  "health": 800,
+  "requirements": [{"item": "copper", "amount": 120}, {"item": "silicon", "amount": 80}],
+  "category": "effect",
+  "floor": "stone",
+  "skipLiquidFloors": true,   // 液体地板（浅滩/矿渣/水等）作为被挡住处理
+  "minAreaSize": 3,           // 工作区边长范围，强制奇数
+  "maxAreaSize": 21,
+  "defaultAreaSize": 5,       // 放置时初始边长
+  // 每处理一格消耗的物品/液体：支持 "物品/数量" 简写，数量可小数；也支持 {"item":"copper","amount":0.5}
+  "itemCosts": ["copper/0.5", "silicon/0.25"],
+  "liquidCosts": ["water/0.1"],
+  "startDelay": 120,          // 资源满足后到开始处理（帧）
+  "rowDelay": 30,             // 两排之间的停顿（帧）
+  "refundPercent": 1,         // 完成后回收返还建造资源的比例（1 = 100%）
+  "clearEffect": "breakBlock",
+  "clearSound": "blockBreak1",
+  "placeEffect": "placeBlock",
+  "placeSound": "blockPlace1",
+  "finishEffect": "breakBlock" // 回收时在方块中央播放
+}

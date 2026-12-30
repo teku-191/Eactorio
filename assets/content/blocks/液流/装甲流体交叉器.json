@@ -1,0 +1,16 @@
+{
+	"type": "LiquidJunction",
+	"health":480,
+	"size":1,
+	"armor":1,
+	"placeableLiquid":true,
+	//可放置在液体上
+	"requirements": [
+		"thorium/4",
+		"plastanium/2"
+		"metaglass/2"
+		],
+	"category": "liquid",
+	//"displayedSpeed":20
+	"research":"plated-conduit"
+}

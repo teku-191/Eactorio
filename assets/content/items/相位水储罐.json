@@ -1,0 +1,12 @@
+{
+	"cost":1,
+	"color": "7090ea",
+	//"alwaysUnlocked":true,   
+	"hardness":1,	
+	"hidden":true  
+	"healthScaling": 1,
+	"radioactivity": 0,
+	"explosiveness": 0,
+	"flammability": 0, 
+	"research": "water"
+}

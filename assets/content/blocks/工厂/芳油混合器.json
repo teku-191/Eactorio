@@ -1,0 +1,53 @@
+{
+	"type": "GenericCrafter",
+	"health": 220,
+	"outputLiquid": {"liquid": "arkycite", "amount": 1.4}	
+	"itemCapacity": 10,  
+	"size": 2,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{ 
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "oil"
+        },	
+        {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "arkycite"
+        },	
+		"DrawDefault"
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "none"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 60,
+	"craftTime": 60,
+	"consumes": {		
+	//"power": 2,
+	"items": {
+		"items": [
+        "beryllium/1"
+	]
+	}
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "oil", "amount": 0.4}  
+	]  
+	},
+	},
+	"requirements": [		
+	{"item": "lead","amount":60},
+	{ "item": "silicon", "amount": 40},
+	{ "item": "beryllium", "amount": 40 },	
+	],
+	"category": "crafting",
+	"research": "melter"
+}

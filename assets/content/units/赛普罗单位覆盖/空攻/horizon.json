@@ -1,0 +1,36 @@
+"itemCapacity":30
+"envDisabled":0
+"envEnabled":-1
+"parts": [
+{
+"type": "HoverPart",
+"x": 0,
+"y": -1,
+"sides": 4,
+"radius": 14,
+"phase": 90,
+"stroke": 2,
+"layerOffset": -0.01,
+"color": "f3a871",
+},    
+]
+"targetFlags":[
+//"hasFogRadius"//能够拨开迷雾的建筑，不建议使用
+//"steamVent"//喷口，不要使用
+//"synced"//不清楚，不要使用
+"factory",//工厂
+"drill",//钻头
+"storage",//仓库&容器
+"unitAssembler"//单位组装厂
+"unitCargoUnloadPoint",//单位物流卸载点
+"extinguisher",//能够熄灭火焰的方块，例如波浪
+"battery",//电池
+"generator",//发电建筑
+"reactor",//反应堆
+"blockRepair"//修复器
+"repair",//维修点
+"core",//核心
+"shield",//力墙投影
+"turret",//炮塔
+"launchPad",//发射台
+]

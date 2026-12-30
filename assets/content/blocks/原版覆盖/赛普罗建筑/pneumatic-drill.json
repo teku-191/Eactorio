@@ -1,0 +1,14 @@
+{
+"tier": 5
+"drillMultipliers": {
+        "scrap": 1,        
+        "sand": 1,       
+        "copper": 1,
+        "lead": 1,        
+        "coal": 2,       
+        "titanium": 1,  
+        "beryllium": 1,        
+        "thorium": 0.35,        
+        "tungsten": 0.15,  
+    },
+}

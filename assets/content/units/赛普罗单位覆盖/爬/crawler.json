@@ -1,0 +1,143 @@
+{
+"envDisabled":0
+"envEnabled":-1
+//"name": "爬虫",
+//"type": "legs",	
+"template":"ErekirUnitType"
+"immunities":["spore-slowed"]
+//"aiController": "SuicideAI",
+//"description":"冲向敌人并自毁，造成大范围爆炸。\n\n[accent]为模组新增单位，制图时请使用此单位替换原版爬虫(crawler)[]",
+"speed": 0.7,
+"hitSize": 8,
+"health": 230,
+"range": 40,
+"legSplashDamage":5
+"legSplashRange":12
+"legContinuousMove": true,
+"legStraightness": -0.1,
+"stepShake": 0,
+"stepSound": "walkerStepTiny",
+"stepSoundVolume": 0.3,
+"legCount": 4,
+"legLength": 7,
+"lockLegBase": true,
+"legExtension": -2,
+"legBaseOffset": 2,
+"legMaxLength": 1.1,
+"legMinLength": 0.2,
+"legLengthScl": 0.96,
+"legForwardScl": 1.1,
+"legGroupSize": 2,
+"rippleScale": 0.2,
+"legMoveSpace": 1.2,
+"allowLegStep": true,
+"hovering": true,
+"legPhysicsLayer": false
+
+"weapons":[
+{
+"shootOnDeath":true,
+//开火后自杀
+"reload":60,
+//开火间隔（感觉没用）
+"shootCone":180,
+//射击锥（雾）
+"ejectEffect":"none",
+//开火喷射效果无
+"shootSound":"explosion",
+//开火音效 爆炸
+"x":0,
+"y":0,
+"mirror":false,
+//镜像对称
+"bullet":{
+"type":"BasicBulletType"
+//弹药类型 基础项目符号类型
+"collidesTiles":false,
+//碰撞瓷砖（雾）
+"collides":false,
+//碰撞
+"hitSound":"explosion",
+//打击音效 爆炸
+"rangeOverride":30,
+//范围覆盖
+"hitEffect":"pulverize",
+//打击效果 粉碎
+"speed":0,
+//飞行速度
+"splashDamageRadius":40,
+//范围伤害半径
+"instantDisappear":true,
+//瞬间消失
+"splashDamage":80,
+//范围伤害
+"killShooter":true,
+//杀死母单位（大概）
+"hittable":false,
+//可以被裂解
+"collidesAir":true,
+//碰撞空中单位
+"buildingDamageMultiplier": 2
+},
+"parts": [
+{
+"type": "ShapePart",
+"circle": true,
+"hollow": true,
+"radius": 40,
+"color": "bf92f9",
+"colorTo": "f83e22",
+"stroke": 0,
+"strokeTo": 1,
+"radiusTo": 40,
+"progress": "warmup",
+"layer": 0.01
+},
+
+{
+"type":"HaloPart",
+//"y":-4,
+//"radius":2,
+"tri":true,
+"layer":0.01,
+"color":"bf92f9aa",
+"colorTo": "f83e22aa"
+"haloRadius":0,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+"triLengthTo":80,
+"triLength":0
+//"radiusTo":24,
+"radius":0
+"radiusTo":24
+"progress": "warmup",
+//"haloRotation":180
+},
+]
+"minWarmup": 0.5,
+"shootWarmupSpeed": 0.05,
+},
+{
+"name":"1爬裂解"
+"x":3.5
+"y":1
+"type": "PointDefenseWeapon",
+"mirror": true,
+"rotate": true,
+"recoil": 0,
+"rotateSpeed": 18,
+"reload": 30,
+"targetInterval": 10,
+"targetSwitchInterval": 10,
+"bullet": {
+"shootEffect": "sparkShoot",
+"hitEffect": "pointHit",
+"maxRange": 20,
+"damage": 10
+}
+}
+], 
+
+
+}

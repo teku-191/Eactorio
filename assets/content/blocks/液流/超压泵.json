@@ -1,0 +1,32 @@
+{
+	"type": "Pump",
+	"placeableLiquid":true
+	"size": 3,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+	"DrawDefault"	
+	"DrawPumpLiquid",
+	]},
+	"squareSprite": false,
+	"health": 840,
+	"liquidCapacity": 1080,
+	"hasLiquids": true,
+	"pumpAmount": 0.6666666667,
+	"consumes": {
+	"liquids":{
+	    "liquids":[
+	    "nitrogen/0.26666667"
+	]  
+	}
+	},
+	"requirements": [
+		"tungsten/75",
+		"silicon/125",
+		"carbide/50",
+		"beryllium/150",
+
+	],
+	"category": "liquid",
+	"research": "reinforced-pump"
+}

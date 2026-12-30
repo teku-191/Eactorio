@@ -1,0 +1,417 @@
+{
+"envDisabled":0
+"envEnabled":-1
+"immunities":["freezing","blasted","spore-slowed"]
+"legSplashDamage":25
+"legSplashRange":26
+"parts":[
+{
+"type":"ShapePart",
+"hollow":true,
+"sides":4,
+"x":0,"y":-8,
+"radius":6,
+//"radiusTo":23,
+"stroke":1,
+"strokeTo":1.5,
+"color":"bf92f9",
+//"colorTo":"ff4d51",
+//"rotateSpeed":0.5,
+"layer":110,
+},
+{
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":6,
+//"haloRadiusTo":20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":20,
+"triLength":10
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":110
+"mirror":true,
+},           
+{
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":-6,
+//"haloRadiusTo":-20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":10,
+"triLength":5
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":30
+"mirror":true,
+},          
+
+ {
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":6,
+//"haloRadiusTo":20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":20,
+"triLength":10
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":130
+"mirror":true,
+},           
+{
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":-6,
+//"haloRadiusTo":-20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":10,
+"triLength":5
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":50
+"mirror":true,
+},           
+
+{
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":6,
+//"haloRadiusTo":20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":20,
+"triLength":10
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":150
+"mirror":true,
+},           
+{
+"type":"HaloPart",
+"x":0,"y":-8,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":-6,
+//"haloRadiusTo":-20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":10,
+"triLength":5
+//"radiusTo":24,
+"radius":3
+//"radiusTo":5
+"haloRotation":70
+"mirror":true,
+},           
+
+//环状警戒线
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":59.9,
+"color":"bf92f9",
+"stroke":0.5,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":55.2
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.25,
+"haloRadius":55.2,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+//"triLengthTo":1,
+"triLength":15
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},          
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.25,
+"haloRadius":-55.2,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+//"triLengthTo":1,
+"triLength":5
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+
+},           
+]
+"weapons":[
+{
+"name":"天蝎激光"
+"reload": 9,
+"x": 4,
+"y": 8,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 0.75,
+"length": 55.2,
+"damage": 24,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.6,
+"lifetime": 30,
+"knockback": -5,
+"armorMultiplier": 0.5,
+"status":"sapped",
+"statusDuration":60,
+}
+}
+{
+"name":"天蝎激光"
+"reload": 9,
+"x": 9,
+"y": 6,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 0.75,
+"length": 55.2,
+"damage": 24,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.6,
+"lifetime": 30,
+"knockback": -5,
+"armorMultiplier": 0.5,
+"status":"sapped",
+"statusDuration":60,
+}
+}
+{
+"name":"天蝎激光"
+"reload": 9,
+"x": 14,
+"y": 0,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 0.75,
+"length": 55.2,
+"damage": 24,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.6,
+"lifetime": 30,
+"knockback": -5,
+"armorMultiplier": 0.5,
+"status":"sapped",
+"statusDuration":60,
+}
+}
+{
+"name":"large-purple-mount"
+"y": -7,
+"x": 9,
+"shootY": 7,
+"reload": 55,
+"shake": 3,
+"rotateSpeed": 2,
+"ejectEffect": "casing1",
+"shootSound": "shootArtillerySap",
+"rotate": true,
+"shadow": 8,
+"recoil": 3,
+"shoot":{
+"type":"ShootSpread",
+"shots":3
+"spread":6
+}
+"parts":[
+{
+"type":"HaloPart",
+"y":-6.5,
+"x":2.5
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":25,
+"triLength":0
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":-135
+},           
+]
+"bullet": {
+"type":"ArtilleryBulletType"
+"hitEffect": "sapExplosion",
+"speed":2
+"damage":24
+"despawnSound": "explosionArtilleryShock",
+"knockback": 0.8,
+"lifetime": 70,
+"width": 19
+"height": 19,
+"collidesTiles": true,
+"ammoMultiplier": 4,
+"splashDamageRadius": 70,
+"splashDamage": 35,
+"backColor":"6d56bf",
+"frontColor":"bf92f9",
+"lightningColor":"bf92f9",
+"lightning": 3,
+"lightningLength": 10,
+"smokeEffect": "shootBigSmoke2",
+"shake": 5,
+"status": "sapped",
+"statusDuration": 600,
+}
+}/*
+{
+"name":"large-purple-mount"
+"y":-7,
+"x":9,
+"shootY":7,
+"reload":2.5,
+"shake":4,
+"rotateSpeed":2,
+"ejectEffect":"casing1",
+"shootSound":"shootToxopidShotgun",
+"shootSoundVolume":0.8,
+"rotate":true,
+"shadow":12,
+"recoil":3,
+"parts":[
+{
+"type":"HaloPart",
+"y":-6.5,
+"x":2.5
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":25,
+"triLength":0
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":-135
+},           
+]
+"shoot":{
+"type":"ShootSpread",
+"shots":3
+"spread":20
+}
+"bullet":{
+"type":"ShrapnelBulletType"
+"length":55,
+"damage":10,
+"width":20,
+"serrationLenScl":4,
+"serrationSpaceOffset":20,
+"serrationFadeOffset":0,
+"serrations":3,
+"serrationWidth":6,
+"fromColor":"bf92f9",
+"toColor":"6d56bf",
+"shootEffect":"sparkShoot",
+"smokeEffect":"sparkShoot",
+"status":"slow",
+"statusDuration":60,
+}
+}*/
+]
+}

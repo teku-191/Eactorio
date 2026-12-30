@@ -1,0 +1,15 @@
+{
+	"type": "Sorter",
+	"health": 320,
+	"size": 1,
+	"armor":1
+	"placeableLiquid":true
+	"requirements": [
+		{ "item": "titanium", "amount": 2 },
+		{ "item": "plastanium", "amount": 2 },	
+		{ "item": "thorium", "amount": 2 },
+	],
+	"category": "distribution",
+	"research": "装甲路由器"
+	"canOverdrive": false,
+}

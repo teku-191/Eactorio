@@ -1,0 +1,50 @@
+{
+  "type": "HeatProducer",
+  "category": "crafting",
+  "itemCapacity": 20,  
+  "canOverdrive":true
+  "size": 3,
+  "hasLiquids": true,
+  //"rotateDraw": true,
+  "research": "slag-heater",
+  "requirements": [
+    "graphite/30",
+    "oxide/70",
+    "carbide/15"
+    "thorium/80"
+  ],
+  "outputItem": "fissile-matter/1",
+  "consumes": {
+    "liquid": "nitrogen/0.01666666667",
+    "items": {
+      "items": [
+        "thorium/1"
+      ]
+    }
+  },
+  "craftTime": 180,
+  "regionRotated1": 2,
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-b"
+      },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "nitrogen"
+      },
+      {
+        "type": "DrawDefault" 
+      },
+      {
+        "type": "DrawHeatOutput"
+      }
+    ]
+  },
+  "ambientSound": "extractLoop",
+  "ambientSoundVolume": 0.1,
+  "liquidCapacity": 40,
+  "heatOutput": 10
+}

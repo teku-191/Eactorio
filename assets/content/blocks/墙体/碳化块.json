@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 27000,	
+  "alwaysUnlocked": true,
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "requirements": [
+  "carbide/500"
+  ],
+  "category": "defense",
+}

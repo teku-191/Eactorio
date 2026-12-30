@@ -1,0 +1,7 @@
+{
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"	
+"requirements": [
+		"thorium/3",
+	],
+}

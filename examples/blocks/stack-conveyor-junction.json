@@ -1,0 +1,28 @@
+{
+  // StackConveyorJunction 打包传送带专用直行交叉器（四向独立入口槽）。
+  // 与 PackedConveyor / 原版打包带（经补丁）配合，交接“整包”。
+  "type": "StackConveyorJunction",
+  "category": "distribution",
+  "size": 1,
+  "health": 90,
+  "itemCapacity": 10,
+  "alwaysUnlocked": true,
+  // ---- MomijiLib 字段 ----
+  "forwardDelay": 0,           // 入口转发的额外延迟
+  "idleSend": 30,              // 空闲多久后尝试发送
+  "slotPackages": 2,           // 每个入口槽可缓存几包
+  "unpackToOthers": true,      // 是否允许拆包给其它方向
+  "allowSingleInput": true,    // 是否允许单入口输入
+  "timeoutUnpack": 0,          // 超时拆包（0 = 不超时）
+  "bounceWhenFull": true,      // 满时反弹
+  "unpackInterval": 1,         // 拆包间隔
+  "fallbackRegion": "junction", // 贴图找不到时的回退区域名
+  "replaces": "",              // 兼容层声明：替换原版交叉器，只对非 PackedConveyor 生效
+  "outputSlide": false,
+  "debug": false,
+  "requirements": [
+    {"item": "plastanium", "amount": 2},
+    {"item": "silicon", "amount": 2},
+    {"item": "graphite", "amount": 2}
+  ]
+}

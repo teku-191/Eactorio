@@ -1,0 +1,28 @@
+{
+	"type": "SolidPump",
+	"health": 220,
+	"size": 2, 
+	"floating": true,
+	"hasPower": true,
+	"hasLiquids": true,
+	"liquidCapacity": 20,
+	//"craftTime": 60,
+	//"details":"",
+	"requirements": [
+	    "copper/60",    
+		"titanium/25",
+		"graphite/40",
+		"silicon/30",
+		"beryllium/40"	
+	],
+	"consumes": {
+		"power": 2
+	},
+	"pumpAmount": 0.2,
+	"rotateSpeed": 0.75,
+	"result": "slag",
+	"baseEfficiency": 0.25,
+	"attribute": "slag",
+	"category": "production",
+	"research": "water-extractor"
+}

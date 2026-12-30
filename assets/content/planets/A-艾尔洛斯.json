@@ -1,0 +1,265 @@
+{
+    "mesh": [
+    {
+      "bloom": false,
+      "type": "NoiseMesh",
+      "divisions": 5,
+      "radius": 4.9,
+      // 主颜色
+      "color1": "7369c1",
+      // 辅颜色
+      "color2": "7369c1",
+      "color3": "7369c1",
+      "octaves": 2.8,
+      "persistence": 2,
+      // 噪声比例
+      "scale": 0.1,
+      "mag": 0.1,
+      // 颜色噪声八度数
+      "coct": 5,
+      // 颜色噪声持久性
+      "cper": 2,
+      // 颜色噪声缩放
+      "cscl": 3,
+      // 颜色噪声阈值
+      "cthresh": 0.5
+    }
+  ],
+	"generator": {
+		"min": 0, //小行星数量
+		"max": 0,
+		"octaves": 2, //噪音特性
+		"persistence": 0.4,
+		"scale": 30,
+		"mag": 0.4,
+		"thresh": 1,
+		"foct": 3,
+		"fmag": 0.5,
+		"fscl": 50,
+		"fper": 0.6,
+		"radMin": 0 //小行星半径
+		"radMax": 0,
+		"stoneChance": 1, //石头地板概率
+		"iceChance": 1, //地形生成几率，顺序为：冰>碳>绿柱石>铁
+		"carbonChance": 1,
+		"berylChance": 1,
+		"ferricChance": 1
+	}, 
+	// 云层网格配置
+  "cloudMesh": [
+  {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 42,
+    // 云的移动速度
+    "speed": 4,
+    // 云球半径
+    "radius": 0.04,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#c5caffd1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  } 
+   {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 41,
+    // 云的移动速度
+    "speed": 2,
+    // 云球半径
+    "radius": 0.035,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#8c94fda1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  }  {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 39,
+    // 云的移动速度
+    "speed": 4.5,
+    // 云球半径
+    "radius": 0.03,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#9d9be5d1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  } 
+   {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 40,
+    // 云的移动速度
+    "speed": 3.2,
+    // 云球半径
+    "radius": 0.025,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#848cefa1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  }  
+  {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 21,
+    // 云的移动速度
+    "speed": -0.11,
+    // 云球半径
+    "radius": 0.02,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#dbcaffd1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  } 
+   {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 11,
+    // 云的移动速度
+    "speed": 1.1,
+    // 云球半径
+    "radius": 0.015,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#9264bea1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  }  
+  {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 38,
+    // 云的移动速度
+    "speed": -0.8,
+    // 云球半径
+    "radius": 0.01,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#7d74cad1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  } 
+   {
+    // 用于云的网格
+    "type": "HexSkyMesh",
+    // 用于云生成的种子
+    "seed": 30,
+    // 云的移动速度
+    "speed": -0.1,
+    // 云球半径
+    "radius": 0.05,
+    // 云的规模，越大六边形越多
+    "divisions": 6,
+    // 云的颜色
+    "color": "#ad8defa1",
+    // 噪声属性（八度数）
+    "octaves": 3,
+    // 噪声属性（持久性）
+    "persistence": 0.6,
+    // 噪声尺度
+    "scl": 1,
+    // 噪声的最大数量阈值
+    "thresh": 0.4
+  }
+  ]
+  
+  
+	"orbitSpacing": 10, //父（this）和卫星之间的间距
+	"radius": 5, //星球半径
+	"sectorSize": 0,//区块大小
+	"minZoom": 1, //最小缩放
+	"drawOrbit": true, //是否绘制轨道
+	"atmosphereRadIn": 4.9, //基本大气层偏移
+	"atmosphereRadOut": 5.2,
+	"accessible": false, //是否可以登陆
+	"tidalLock": false,
+	"allowLaunchSchematics": false,//允许核心蓝图
+	"alwaysUnlocked": false,
+    "allowSectorInvasion": false,//存在区块入侵
+	"updateLighting": false, //昼夜循环
+	"sectorSeed": 1, //生成器的种子。 如果-1，则为小行星
+	"bloom": true, //是否开启bloom渲染
+	"visible": true, //是否显示
+	"hasAtmosphere": true, //是否有大气层
+	"atmosphereColor": "B8B5B566", //大气层颜色
+	"iconColor": "7369c1", ///左上角显示的行星图标的颜色
+    "startSector": 0,//开始区块的序号
+	"allowWaveSimulation": true, //在后台时是否模拟波次
+    "allowLaunchLoadout": true,//允许选择落地资源
+    "launchCapacityMultiplier": 1,//选择核心蓝图时核心能容纳的物品数量关于其实际数量的倍数。例：初代核心是4k容量，此值为1则发射时可以塞4k物品，如果为0.5只能塞2k。想一想，为2会发生什么？
+	"clearSectorOnLose": true, //区块丢失时是否重置区块
+	"allowWaves": true, //区块丢失时是否重置波次
+	
+	"allowLaunchToNumbered":false
+	
+	"defaultCore": "core-shard", //星球默认核心
+	//"parent": "戎戈", //星球绕什么公转
+	"parent": "sun", 
+	//"solarSystem": "澜千五", //星系系统
+	"orbitRadius":140
+	"orbitOffset":110
+	"launchCandidates": [], //可以从这个星球前往的行星。 可能没用，因为行星际加速器仍然不工作
+	"hiddenItems": [ //这个星球上没有的物品
+]
+}

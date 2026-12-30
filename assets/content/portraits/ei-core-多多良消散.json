@@ -1,0 +1,9 @@
+{
+  "lowHealthPercent": 15,
+  "idleSeconds": 5,
+  "attackHoldSeconds": 1,
+  "idleMoveThreshold": 0.25,
+  "lowHealthSuffix": "hurt",
+  "idleSuffix": "idle",
+  "attackSuffix": "attack"
+}

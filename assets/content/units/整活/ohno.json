@@ -1,0 +1,379 @@
+{
+  "type": "hover", 
+ "template": "HealthUnitType",
+  "hovering": true,
+  "canDrown": false,
+  "shadowElevation": 0.1,
+  "drag": 0.07,
+  "speed": 1.8,
+  "rotateSpeed": 5,
+  "accel": 0.09,
+  "health": 600,
+  "armor": 1,
+  "hitSize": 11,
+  "engineOffset": 7,
+  "engineSize": 2,
+  "itemCapacity": 0,
+  "useEngineElevation": false,
+  "researchCostMultiplier": 0,
+  "moveSound": "loopExtract",
+  "moveSoundVolume": 0.25,
+  "moveSoundPitchMin": 0.7,
+  "moveSoundPitchMax": 1.5,
+  "abilities": [
+    {
+      "type": "MoveEffectAbility",
+      "x": 0,
+      "y": -7,
+      "color": "665C9F",
+      "effect": "missileTrailShort",
+      "radius": 4,
+      "teamColor": true
+    }
+/*  {
+    "type": "EnemyStatusFieldAbility",
+    //新增的反向状态场，给敌人上buff
+    "effect": "slow",
+    "duration": 300,
+    "reload": 120,
+    "range": 160,
+    "onShoot": false
+    "color":"b7b7b7"
+    "boolean":true
+  }*/  
+ /* {
+    "type": "SegmentedShieldArcAbility",
+    //新增的多段弧形护盾
+    "segments": 3,
+    //段数
+    "arc": 360,
+    //弧度
+    "gap": 60,
+    //护盾之间的间隔，填角度制数值
+    "radius": 48,
+    //半径
+    "width": 5,
+    //厚度
+    "max": 600,
+    //护盾上限
+    "regen": 0.5,
+    //恢复速度
+    "cooldown": 180,
+    //破盾冷却
+    "spinSpeed": 30,
+    //自转速度，角度/每秒，负数反转
+    "attackSpinMultiplier": 2.5,
+    //攻击时速度倍率
+    "color": "66ccff"
+    //护盾颜色
+  }*/
+
+ /* {
+    "type": "OffsetForceFieldAbility",
+    //新增的高级版力墙场，有很多小功能
+    "x": 20,
+    //x坐标
+    "y": 0,
+    //y坐标
+    "offsetFollowsRotation": true,
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+    "rotation": 30,
+    //角度偏移 填角度制数据
+    "followRotation": false,
+    //跟随单位旋转，不开和原版一样
+    "spinSpeed": 45,
+    //自旋速度，角度/每秒
+    "attackSpinMultiplier": 2,
+    //攻击时自旋速度
+    "radius": 40,
+    //半径
+    "sides": 6,
+    //边数
+    "max": 1500,
+    //护盾容量
+    "regen": 1.5,
+    //回盾速度
+    "cooldown": 300,
+    //破盾冷却
+    "pushUnits": true,
+    //推开单位
+    "chanceDeflect": 0.3,
+    //反弹概率，填-1不反弹
+    "reflectVel": 1,
+    //反弹后切向速度倍率，不建议动
+    "reflectTime": 0.5
+    //反弹后剩余寿命倍率
+  }*/
+ /* {
+    "type": "SegmentedShieldArcAbility",
+    //新增的多段弧形护盾
+    "segments": 3,
+    //段数
+    "arc": 360,
+    //弧度
+    "gap": 60,
+    //护盾之间的间隔，填角度制数值
+    "radius": 48,
+    //半径
+    "width": 5,
+    //厚度
+    "max": 600,
+    //护盾上限
+    "regen": 0.5,
+    //恢复速度
+    "cooldown": 180,
+    //破盾冷却
+    "spinSpeed": -30,
+    //自转速度，角度/每秒，负数反转
+    "attackSpinMultiplier": 2.5,
+    //攻击时速度倍率
+    "color": "66ccff"
+    //护盾颜色
+  }*/
+    {
+    "type": "ShockwaveAbility"
+    //新增的震爆塔能力，让单位可以像震爆塔一样清理子弹
+    "x": 0,
+    "y": 0,
+    "offsetFollowsRotation": true,
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+    "range": 170,
+    //半径
+    "reload": 80,
+    //间隔
+    "bulletDamage": 160,
+    //伤害
+    "falloffCount": 20,
+    //目标数，最多将伤害分摊给此数量的子弹
+    "shapeSides": 4,
+    //绘制的形状的边数
+    "shapeRadius": 6,
+    //绘制的半径
+    "shapeRotateSpeed": 1,
+    //绘制的旋转速度
+    "drawHeat": false
+    
+  }
+
+  ],
+  "parts": [
+    {
+      "type": "HoverPart",
+      "x": 3.9,
+      "y": -3,
+      "mirror": true,
+      "radius": 6,
+      "phase": 90,
+      "stroke": 2,
+      "layerOffset": -0.001,
+      "color": "BF92F9"
+    },
+    {
+      "type": "HoverPart",
+      "x": 3.9,
+      "y": 3,
+      "mirror": true,
+      "radius": 6,
+      "phase": 90,
+      "stroke": 2,
+      "layerOffset": -0.001,
+      "color": "BF92F9"
+    }
+    {
+      "type": "HealthArcPart",
+
+      "invertHealth": true,
+      "minHealth": 0.25,
+      "maxHealth": 1,
+      "followRotation": false,
+
+      "radius": 18,
+      "hollow": true,
+      "stroke": 3,
+
+      "startAngle": 0,
+      "endAngle": 360,
+
+      "color": "7fd7ff",
+      "colorTo": "ff3b3b"  
+      "layer":110,  
+    }
+    /*
+    {
+  "type": "WorldRegionPart",
+  //新增的不跟随单位旋转的RegionPart，其余功能与RegionPart一致
+  "suffix": "-marker",
+  "rotation": 0,
+  "x": 0,
+  "y": 8,
+  "color": "ffd37f"
+}*/
+  ],
+  "weapons": [
+  //差扰累武器
+ /* {
+  "type": "SignedTractorBeamWeapon",
+  "x": 8,
+  "y": 0,
+  "beamRange": 200,
+  "force": -16,
+  "scaledForce": -9,
+  "targetAir": true,
+  "targetGround": true,
+  "shootCone": 8,
+  "damage": 0,
+  "display": true
+}*/
+//光辉类武器
+{
+  "type": "LustreWeapon",
+  "x": 8,
+  "y": 0,
+  "beamRange": 250,
+  "damage": 210,
+  "buildingDamageMultiplier": 0.3,
+  "damageInterval": 5,
+  "targetAir": true,
+  "targetGround": true,
+  "controllable": true,
+  "autoTarget": false,
+  "shootCone": 15,
+  "display": true
+}
+    {
+      "name": "elude-weapon",
+      "shootSound": "shootElude",
+      "y": -2,
+      "x": 4,
+      "top": true,
+      "mirror": true,
+      "reload": 40,
+      "baseRotation": -35,
+      "shootCone": 360,
+      "shoot": {
+        "type": "ShootSpread",
+        "shots": 2,
+        "spread": 11
+      },  
+
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 5,
+        "damage": 16,
+        "homingPower": 0.19,
+        "homingDelay": 4,
+        "width": 7,
+        "height": 12,
+        "lifetime": 30,
+        "shootEffect": "sparkShoot",
+        "smokeEffect": "shootBigSmoke",
+        "hitColor": "E5AEFF",
+        "backColor": "E5AEFF",
+        "trailColor": "E5AEFF",
+        "frontColor": "FFFFFF",
+        "trailWidth": 1.5,
+        "trailLength": 5,
+        "hitEffect": "hitBulletColor",
+        "despawnEffect": "hitBulletColor"
+      }
+    }
+    /*{
+  "type": "StatefulWeapon",
+  "name": "test-gun",
+  "reload": 30,
+  "x": 6, "y": 2,
+  "bullet": {
+  "type": "BasicBulletType", 
+  "speed": 4, 
+  "damage": 6, 
+  "lifetime": 20
+  },
+ /* "parts": [
+/*{
+  "type": "HealthShapePart",
+  //新增的随生命值变化的part，普通ShapePart有的它也有，同时也可以调整其相应区间
+  "circle": true,
+  "radius": 8, 
+  "radiusTo": 3,
+  "stroke": 2, 
+  "strokeTo": 0.5,
+  "moveX": 5, 
+  "moveRot": 40,
+  "color": "00ff88", 
+  "colorTo": "ff2200",
+  "minHealth": 0.2, 
+  //生命值低于此值时将各项数值设定为目标值
+  "maxHealth": 1
+  //生命值高于此值时将各项数值设定为初始值
+}*//*
+{
+  "type": "HealthHaloPart",  
+  //新增的随生命值变化的part，普通HaloPart有的它也有，同时也可以调整其相应区间
+  "shapes": 6,
+  "sides": 4,
+  "haloRadius": 14, 
+  "haloRadiusTo": 6,
+  "radius": 3.5, 
+  "radiusTo": 1.5,
+  "stroke": 1.2, 
+  "strokeTo": 0.4,
+  "triLength": 5, 
+  "triLengthTo": 2,
+  "moveX": 2, 
+  "moveY": -1, 
+  "shapeMoveRot": 45,
+  "color": "7fd7ff",
+  "colorTo": "ff3b3b",
+  "minHealth": 0.25,   
+  //生命值低于此值时将各项数值设定为目标值
+  "maxHealth": 1  
+  //生命值高于此值时将各项数值设定为初始值
+}*/
+/*
+{
+  "type": "HealthRegionPart",  
+  //新增的随生命值变化的part，普通RegionPart有的它也有，同时也可以调整其相应区间，注意：此part未经过完全测试，可能会遇到意想不到的bug
+  "suffix": "-barrel",
+  "useHealthProgress": false,
+  "useHealthGrow": true,
+  "progress": "recoil",
+  "moveY": -4,
+  "growX": -0.25, 
+  "growY": -0.25,
+  "color": "9ef0c0", 
+  "colorTo": "ff4040",
+  "minHealth": 0.3, 
+  "maxHealth": 1
+}*/
+/*{
+  "type": "ArcPart",
+  //新的part类型，其能够根据进度绘制扇形
+  "progress": "reload",
+  //驱动扫过角度的进度源
+  "startAngle": 0,
+  //初始角度
+  "endAngle": 360,
+  //结束角度
+  "angle": 0,
+  //初始朝向
+  "radius": 10,
+  //扇形半径
+  "hollow": true,
+  //是否只绘制圆弧而不绘制扇形
+  "holdAtTarget": true,
+  //当前数值到达目标数据后是否保持状态
+  "releaseTime": 0.4,
+  //当前数值到达目标数据后再离开目标数据时所需的时间，填秒数
+  "stroke": 2,
+  //线径，只在开启上面那个接口后明显
+  "color": "7fd7ff",
+  //初始颜色
+  "colorTo": "ff3b3b",
+  //结束颜色
+  "segmentAngle": 10
+  //圆弧每段的角度，因为你游的圆本质是一个很多边的多边形所以会有这个，越小越圆，越大越不圆，填负数、0或大于180度时会无法正常显示，可以填入不能整除360的数，但观感较差
+}
+  ]*/
+
+  ]
+}

@@ -1,0 +1,527 @@
+{
+"envDisabled":0
+"envEnabled":-1
+"range":200
+"immunities":["sapped","electrified","corroded","spore-slowed"]
+"parts":[
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":110,
+"color":"bf92f955",
+"stroke":0.5,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":200
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f955",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.25,
+"haloRadius":200,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":10,
+//"triLengthTo":1,
+"triLength":15
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},          
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f955",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.25,
+"haloRadius":-200,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":10,
+//"triLengthTo":1,
+"triLength":5
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+
+},           
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":59.9,
+"color":"bf92f999",
+"stroke":0.5,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":150
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f999",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":-0.5,
+"haloRadius":150,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":8,
+//"triLengthTo":1,
+"triLength":15
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},           
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f999",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":-0.5,
+"haloRadius":-150,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":8,
+//"triLengthTo":1,
+"triLength":5
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+
+},           
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":59.9,
+"color":"bf92f9cc",
+"stroke":0.5,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":100
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9cc",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.75,
+"haloRadius":100,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":6,
+//"triLengthTo":1,
+"triLength":15
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},          
+ {
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9cc",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.75,
+"haloRadius":-100,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":6,
+//"triLengthTo":1,
+"triLength":5
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+
+},           
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":0,
+"layer":59.9,
+"color":"bf92f9",
+"stroke":0.5,
+"strokeTo":1.7,
+//"radiusTo":8,
+"radius":50
+},
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":-1,
+"haloRadius":50,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+//"triLengthTo":1,
+"triLength":15
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+"haloRotation":0
+},           
+{
+"type":"HaloPart",
+"y":0,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":59.9,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":-1,
+"haloRadius":-50,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":4,
+//"triLengthTo":1,
+"triLength":5
+//"radiusTo":24,
+"radius":4
+//"radiusTo":5
+
+},           
+]
+"weapons":[
+{
+"name":"large-purple-mount"
+"y":-5,
+"x":11,
+"shootY":7,
+"reload":30,
+"shake":4,
+"rotateSpeed":2,
+"ejectEffect":"casing1",
+"shootSound":"shootToxopidShotgun",
+"shootSoundVolume":0.8,
+"rotate":true,
+"shadow":12,
+"recoil":3,
+"parts":[
+{
+"type":"HaloPart",
+"y":-6.5,
+"x":2.5
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":25,
+"triLength":0
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":-135
+},           
+]
+"shoot":{
+"type":"ShootSpread",
+"shots":3
+"spread":20
+}
+"bullet":{
+"type":"ShrapnelBulletType"
+"length":90,
+"damage":200,
+"width":25,
+"serrationLenScl":7,
+"serrationSpaceOffset":60,
+"serrationFadeOffset":0,
+"serrations":10,
+"serrationWidth":6,
+"fromColor":"bf92f9",
+"toColor":"6d56bf",
+"shootEffect":"sparkShoot",
+"smokeEffect":"sparkShoot",
+}
+}
+{
+"name":"toxopid-cannon"
+"y":-14,
+"x":0,
+"shootY":22,
+"mirror":false,
+"reload":210,
+"shake":10,
+"recoil":10,
+"rotateSpeed":1,
+"ejectEffect":"casing3",
+"shootSound":"shootArtillerySapBig",
+"rotate":true,
+"shadow":30,
+"rotationLimit":80,
+"parts":[
+{
+"type":"ShapePart",
+"hollow":true,
+"sides":6,
+"x":0,"y":-5,
+"radius":6,
+//"radiusTo":23,
+"stroke":1,
+"strokeTo":1.5,
+"color":"bf92f9",
+//"colorTo":"ff4d51",
+"rotateSpeed":0.5,
+"layer":110,
+},
+{
+"type":"HaloPart",
+"y":-5,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.5,
+"haloRadius":6,
+//"haloRadiusTo":20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":20,
+"triLength":10
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":0
+},           
+{
+"type":"HaloPart",
+"y":-5,
+"x":0
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"bf92f9",
+//"colorTo":"f9ca97",
+"haloRotateSpeed":0.5,
+"haloRadius":-6,
+//"haloRadiusTo":-20,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":10,
+"triLength":5
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":0
+},           
+]
+"bullet":{
+"type":"ArtilleryBulletType"
+"speed":3
+"damage":75
+"despawnSound":"explosionArtilleryShockBig",
+"hitEffect":"sapExplosion",
+"knockback":0.8,
+"lifetime":80,
+"width":25,
+"height":25,
+"collidesTiles":true
+"collides":true,
+"ammoMultiplier":4,
+"splashDamageRadius":80,
+"splashDamage":75,
+"backColor":"6d56bf",
+"frontColor":"bf92f9",
+"lightningColor":"bf92f9",
+"lightning":5,
+"lightningLength":20,
+"smokeEffect":"shootBigSmoke2",
+"hitShake":10,
+"lightRadius":40,
+"lightColor":"665c9f",
+"lightOpacity":0.6,
+"status":"sapped",
+"statusDuration":600,
+"fragLifeMin":0.3,
+"fragBullets":9,
+"fragBullet":{
+"type":"ArtilleryBulletType"
+"speed":2.3
+"damage":50
+"despawnSound":"explosionArtilleryShock",
+"hitEffect":"sapExplosion",
+"knockback":0.8,
+"lifetime":90,
+"width":20
+"height":20,
+"collidesTiles":false,
+"splashDamageRadius":70,
+"splashDamage":40,
+"backColor":"6d56bf",
+"frontColor":"bf92f9",
+"lightningColor":"bf92f9",
+"lightning":2,
+"lightningLength":5,
+"smokeEffect":"shootBigSmoke2",
+"hitShake":5,
+"lightRadius":30,
+"lightColor":"665c9f",
+"lightOpacity":0.5,
+"status":"sapped",
+"statusDuration":600,
+}
+}
+}
+{
+"name":"天蝎激光"      
+"layerOffset":-0.01,
+"reload": 3,
+"x": 6,
+"y": 12,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 1,
+"length": 200,
+"damage": 5,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.3,
+"lifetime": 30,
+"knockback": -1,
+"status":"sapped",
+"statusDuration":60,
+"pierceArmor":true
+}
+}
+{
+"name":"天蝎激光"      
+"layerOffset":-0.01,
+"reload": 5,
+"x": 9,
+"y": 10,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 1,
+"length": 150,
+"damage": 7,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.4,
+"lifetime": 30,
+"knockback": -2,
+"status":"sapped",
+"statusDuration":60,
+"pierceArmor":true
+}
+}
+{
+"name":"天蝎激光"      
+"layerOffset":-0.01,
+"reload": 7,
+"x": 12,
+"y": 7.5,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 1,
+"length": 100,
+"damage": 9,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.5,
+"lifetime": 30,
+"knockback": -3,
+"status":"slow",
+"statusDuration":60,
+"pierceArmor":true
+
+}
+}
+{
+"name":"天蝎激光"      
+"layerOffset":-0.01,
+"reload": 9,
+"x": 15,
+"y": 5.75,
+"rotate": true,
+"shootSound": "shootSap",
+"bullet":{
+"type":"SapBulletType"
+"sapStrength": 1,
+"length": 75,
+"damage": 11,
+"shootEffect": "shootSmall",
+"hitColor": "bf92f9"
+"color": "bf92f9"
+"despawnEffect":"none",
+"width": 0.6,
+"lifetime": 30,
+"knockback": -4,
+"status":"slow",
+"statusDuration":60,
+"pierceArmor":true
+}
+}
+
+]
+}

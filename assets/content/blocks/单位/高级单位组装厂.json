@@ -1,0 +1,239 @@
+{
+  "type": "MultiAssembler",
+  "category": "units",
+  "size": 5,
+  "health": 4000,
+  "areaSize": 15,
+  "rotate": true,
+  "rotateDraw": false,
+  //"alwaysUnlocked": true,
+
+  "strictModuleLevel": true,
+  //是否仅显示等于当前装配等级的配方
+  "recipeListHeight": 150,
+  //选择菜单出现滑条时的宽度
+
+  "requirements": [
+  "silicon/5500",
+  "plastanium/1200",
+  "phase-fabric/800",
+  "thorium/7000",
+  "carbide/600",
+  "tungsten/2000"
+  ],
+"research": {
+"parent": "tetrative-reconstructor"
+"objectives": [	
+            {
+				//"type": "OnSector",//着陆后解锁
+				"type": "SectorComplete",//占领后解锁
+				"preset": "N83"//区块名称
+			}
+			"tank-assembler"
+			"ship-assembler"
+			"mech-assembler"
+        ]
+}
+"consumes": {
+"power": 50,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/3"
+	]  
+}
+}
+
+  "assemblerRecipes": [
+  //t4
+  {
+"unit": "scepter",
+//权杖
+"time": 3600,      
+"moduleLevel": 0,
+"requirements": [
+"mace/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "antumbra",
+//月影
+"time": 3600,
+"moduleLevel": 0,
+"requirements": [
+"horizon/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "sei",
+//蛟龙
+"time": 2700,
+"moduleLevel": 0,
+"requirements": [
+"minke/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "arkyid",
+//毒蛊
+"time": 1800,
+"moduleLevel": 0,
+"requirements": [
+"atrax/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "vela",
+//灾星
+"time": 3600,
+"moduleLevel": 0,
+"requirements": [
+"pulsar/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "quad",
+//雷霆
+"time": 3600,
+"moduleLevel": 0,
+"requirements": [
+"poly/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "aegires",
+//玄武
+"time": 3600,
+"moduleLevel": 0,
+"requirements": [
+"oxynoe/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+//t5
+{
+"unit": "reign",
+//王座
+"time": 7200,
+"moduleLevel": 1,
+"requirements": [
+"fortress/2",
+"dagger/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4"
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+{
+"unit": "eclipse",
+//日蚀
+"time": 7200,
+"moduleLevel": 1,
+"requirements": [
+"zenith/2",
+"flare/6",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-合金块/1",
+"ei-core-钛块/2"
+]
+}
+{
+"unit": "omura",
+//海神
+"time": 5400,
+"moduleLevel": 1,
+"requirements": [
+"risso/4",
+"bryde/2",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+{
+"unit": "toxopid",
+//天蝎
+"time": 5400,
+"moduleLevel": 1,
+"requirements": [
+"spiroct/4",
+"parallax/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+{
+"unit": "corvus",
+//死星
+"time": 7200,
+"moduleLevel": 1,
+"requirements": [
+"quasar/2",
+"nova/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+{
+"unit": "oct",
+//要塞
+"time": 7200,
+"moduleLevel": 1,
+"requirements": [
+"mega/2",
+"mono/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+{
+"unit": "navanax",
+//龙王
+"time": 7200,
+"moduleLevel": 1,
+"requirements": [
+"cyerce/2",
+"retusa/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+]
+}

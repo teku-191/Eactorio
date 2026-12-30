@@ -1,0 +1,12 @@
+Attribute.add("scraps");//地板是否有废料资源，影响废料挖掘器
+Attribute.add("slag");//地板是否有矿渣资源，影响矿渣泵与大型矿渣泵的效率
+Attribute.add("beryllium");//地板是否有钨资源，影响铍矿采掘场的效率
+Attribute.add("tungsten");//地板是否有钨资源，影响钨矿采掘场的效率
+Attribute.add("beryllium1");
+Attribute.add("tungsten1");
+//与上面两个作用相同，影响大型采掘场的效率，现已废弃
+Attribute.add("scraps1");
+//与上面两个类似，影响废料采掘机的效率，现已废弃
+Attribute.add("psteam");//为了让排气冷凝器吃到喷口加成而添加的新属性，不要用在其他的非喷口地板上
+Attribute.add("spore");//用于区分原版的spores属性，防止在孢子采收机效率加成界面显示出原版的孢子地板，仅限环境墙使用
+Attribute.add("arkycite");//地板是否有芳油资源，影响芳油钻井效率

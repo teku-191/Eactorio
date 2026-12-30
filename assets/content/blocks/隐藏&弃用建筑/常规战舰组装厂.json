@@ -1,0 +1,56 @@
+{
+"type": "UnitAssembler",
+"buildVisibility":"editorOnly"
+"category": "units",
+"requirements": [
+{ "item": "carbide", "amount": 600 },
+{ "item": "plastanium", "amount": 600 },
+{ "item": "metaglass", "amount": 1200 },
+{ "item": "tungsten", "amount": 700 },
+{ "item": "silicon", "amount": 1700 },
+{ "item": "thorium", "amount": 1000 }
+],
+"regionSuffix": "-dark",
+"size": 5,
+"research": {
+"parent": "常规空艇组装厂"
+"objectives": [	
+				"ship-assembler"	
+				"tank-assembler"
+        ]
+}
+"plans": [
+{
+"unit": "sei",
+"time": 2700,
+"requirements": [
+"minke/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "omura",
+"time": 5400,
+"requirements": [
+"risso/4",
+"bryde/2",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 17,
+"consumes": {
+"power": 22,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1.2"
+	]  
+}
+}
+}

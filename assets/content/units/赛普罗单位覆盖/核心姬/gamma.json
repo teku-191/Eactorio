@@ -1,0 +1,113 @@
+{
+"mineWalls": true
+"mineTier":3
+"envDisabled":0
+"envEnabled":-1
+"coreUnitDock":true
+"parts": [
+{
+"type": "HoverPart",
+"x": 0,
+"y": -1,
+"sides": 6,
+"radius": 15,
+"phase": 120,
+"stroke": 3,
+"layerOffset": -0.01,
+"color": "f9ca97",
+},    
+]  
+"abilities": [    
+{
+    "type": "ShockwaveAbility"
+    //新增的震爆塔能力，让单位可以像震爆塔一样清理子弹
+    "x": 0,
+    "y": -10,
+    "offsetFollowsRotation": true,
+    //坐标偏移是否跟随单位，关闭后跟随世界坐标，建议打开
+    "range": 170,
+    //半径
+    "reload": 80,
+    //间隔
+    "bulletDamage": 160,
+    //伤害
+    "falloffCount": 20,
+    //目标数，最多将伤害分摊给此数量的子弹
+    "shapeSides": 4,
+    //绘制的形状的边数
+    "shapeRadius": 3,
+    //绘制的半径
+    "shapeRotateSpeed": 2,
+    //绘制的旋转速度
+    "drawHeat": false
+    "waveColor":"f9ca97"    
+    "shapeColor":"f9ca97"
+    "heatColor":"f9ca97"
+    
+  }
+]
+"weapons":[
+{
+  "type": "LustreWeapon",
+  "x": 0,
+  "y": 3,
+  "beamRange": 190,
+  "aimChangeSpeed":2
+  "damage": 24,
+  "buildingDamageMultiplier": 0,
+  "damageInterval": 5,
+  "targetAir": true,
+  "targetGround": true,  
+  "targetBuildings": false
+  "controllable": true,
+  "autoTarget": false,
+  "shootCone": 15,
+  "display": true      
+  "false": true,
+  "hitColor":"f9ca97"
+  "beamWidth":0.5
+  //基准粗细
+  "oscMag":1
+  //粗细波动大小
+  "oscScl":6
+  //粗细波动频率
+}
+{
+"name": "small-mount-weapon",
+"top": false,
+"reload": 15,
+"x": 5,
+"y": -3,
+"shoot": {
+"type": "ShootSpread",
+"shots": 2,
+"shotDelay": 3,
+"spread": 2
+},
+"inaccuracy": 3,
+"shootSound": "shootAlpha",
+"bullet": {
+"type": "LaserBoltBulletType",
+"speed": 3.5,
+"damage": 11,
+"scaleKeepVelocity": true,
+"width": 1.5,
+"height": 5,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"trailWidth": 1.2,
+"trailLength": 4,
+"shootEffect": "shootSmallColor",
+"smokeEffect": "hitLaserColor",
+"backColor": "fff8a8",
+"trailColor": "fff8a8",
+"hitColor": "fff8a8",
+"frontColor": "ffffff",
+"lightColor": "fff8a8",
+"lifetime": 70,
+"buildingDamageMultiplier": 0,
+"homingPower": 0.04
+}
+}
+]
+}

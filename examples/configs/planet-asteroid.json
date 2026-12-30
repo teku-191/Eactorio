@@ -1,0 +1,19 @@
+{
+  // JSON 小行星：放到 content/planets/ 下。不能写 sectorSize（或写 0），否则会被当成普通行星并忽略 asteroid 段。
+  "parent": "sun",
+  "radius": 0.12,
+  "generator": "AsteroidGenerator",
+  "asteroid": {
+    "base": "stone-wall",      // 主体色：方块名（取 mapColor）或色码（# 可省）
+    "tint": "ice-wall",        // 染色色：方块名或色码；找不到退回 base
+    "seed": 1337,              // 噪声种子（形状）
+    "tintThreshold": 0.5,      // 染色阈值，越低染色越多
+    "pieces": 12,              // 悬浮碎块数量
+    "scale": 2,                // 整体尺度
+    "icon": "commandRally",
+    "minZoom": 0.6,
+    "clipRadius": 2
+  }
+  // 环带模式：把 asteroid 改成 { "belt": true, "beltCount": 32, "beltRockSizeMin": 2, "beltRockSizeMax": 8,
+  //   "beltThickness": 0.06, "beltJitter": 0.03, "beltViewScale": 0.35, "base": "stone-wall", "tint": "ice-wall" }
+}

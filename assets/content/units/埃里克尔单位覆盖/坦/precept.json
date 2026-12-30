@@ -1,0 +1,6 @@
+{
+"crushDamage":0.7
+"armor": 15,
+"itemCapacity":110
+"immunities":["melting","burning"]
+}

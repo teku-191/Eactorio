@@ -1,0 +1,18 @@
+{
+	"category": "distribution",
+	"type": "ItemBridge",
+	"armor":3
+	"requirements": [
+		{ "item": "metaglass", "amount": 6 },
+		{ "item": "plastanium", "amount": 6 },	
+		{ "item": "thorium", "amount": 46 },
+	],
+	"range":6,
+	"canOverdrive":true,
+	"hasPower": false,
+	"health":480,
+	"itemCapacity":20
+	"placeableLiquid":true
+	"transportTime":2
+	"research":"装甲路由器"
+}

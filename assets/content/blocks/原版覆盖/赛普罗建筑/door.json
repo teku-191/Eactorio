@@ -1,0 +1,9 @@
+{
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"		
+"health": 500,
+"requirements": [
+		"titanium/3",
+		"silicon/2",
+	],
+}

@@ -1,0 +1,7 @@
+    "envDisabled":16
+    //在e星禁用
+"itemDurationMultipliers": {
+        "coal": 2.5,        
+        "spore-pod": 1.75,       
+        "pyratite": 1.25,
+    },

@@ -1,0 +1,168 @@
+{
+  "type": "flying",	
+  "flying": true,
+  "lowAltitude": true,
+  "drag": 0.08,
+  "speed": 1.8,
+  "rotateSpeed": 2.5,
+  "accel": 0.09,
+  "health": 2300,
+  "armor": 6,
+  "hitSize": 25,
+  "engineSize": 4.3,
+  "engineOffset": 13.5,
+  "fogRadius": 25,
+  "itemCapacity": 0,
+  "engines": [
+    {
+      "x": 9.5,
+      "y": -11.5,
+      "radius": 3.1,
+      "rotation": 315,
+    }    
+    {
+      "x": -9.5,
+      "y": -11.5,
+      "radius": 3.1,
+      "rotation": -135,
+    }
+  ],
+  "parts": [    
+    {
+      "type": "RegionPart",
+      "suffix": "-blade",
+      "moveRot": -10,
+      "moveX": -1,
+      "progress": "warmup",
+      "mirror": true,
+      "moves": [
+        {
+          "progress": "reload",
+          "x": 2,
+          "y": 1,
+          "rot": -5
+        }
+      ],
+      "children": [
+        {
+          "type": "RegionPart",
+          "suffix": "-side",
+          "moveX": 2,
+          "moveY": -2,
+          "progress": "warmup",
+          "under": true,
+          "mirror": true,
+          "moves": [
+            {
+              "progress": "reload",
+              "x": -2,
+              "y": 2,
+              "rot": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "shootSound": "小伞吓人",
+      "shootSoundVolume": 1,
+      "soundPitchMin": 1,
+      "soundPitchMax": 1
+      "x": 0,
+      "y": -2,
+      "shootY": 0,
+      "reload": 140,
+      "mirror": false,
+      "minWarmup": 0.95,
+      "shake": 3,
+      "cooldownTime": 130,
+      "bullet": {
+        "type": "BasicBulletType",
+        "shoot": {
+          "type": "ShootHelix",
+          "mag": 1,
+          "scl": 5
+        },
+        "shootEffect": {
+          "type": "MultiEffect",
+          "effects": [
+            "shootTitan",
+            {
+              "type": "WaveEffect",
+              "colorTo": "7bdbfa",
+              "sizeTo": 26,
+              "lifetime": 14,
+              "strokeFrom": 4
+            }
+          ]
+        },
+        "smokeEffect": "shootSmokeTitan",  
+        "hitColor": "5996c5",
+        "despawnSound": "explosionArtilleryShock",
+        "sprite": "large-orb",
+        "trailEffect": "missileTrail",
+        "trailInterval": 3,
+        "trailParam": 4,
+        "speed": 3,
+        "damage": 75,
+        "lifetime": 60,
+        "width": 15,
+        "height": 15,
+        "backColor": "7bdbfa",
+        "frontColor": "5996c5",
+        "shrinkX": 0,
+        "shrinkY": 0,
+        "trailColor": "7bdbfa",
+        "trailLength": 12,
+        "trailWidth": 2.2,
+        "despawnEffect": {
+          "type": "ExplosionEffect",
+          "waveColor": "5996c5",
+          "smokeColor": "454545",
+          "sparkColor": "665c9f",
+          "waveStroke": 4,
+          "waveRad": 40
+        },
+        "hitEffect": {
+          "type": "ExplosionEffect",
+          "waveColor": "5996c5",
+          "smokeColor": "454545",
+          "sparkColor": "665c9f",
+          "waveStroke": 4,
+          "waveRad": 40
+        },
+        "intervalBullet": {
+          "type": "LightningBulletType",
+          "damage": 16,
+          "collidesAir": false,
+          "ammoMultiplier": 1,
+          "lightningColor": "5996c5",
+          "lightningLength": 3,
+          "lightningLengthRand": 6,
+          "buildingDamageMultiplier": 0.25,
+          "lightningType": {
+            "type": "BulletType",
+            "speed": 0.0001,
+            "damage": 0,
+            "lifetime": 1,
+            "hitEffect": "hitLancer",
+            "despawnEffect": "none",
+            "status": "shocked",
+            "statusDuration": 10,
+            "hittable": false,
+            "lightColor": "ffffff",
+            "buildingDamageMultiplier": 0.25
+          }
+        },
+        "bulletInterval": 4,
+        "lightningColor": "5996c5",
+        "lightningDamage": 17,
+        "lightning": 8,
+        "lightningLength": 2,
+        "lightningLengthRand": 8
+      }
+    }
+  ]
+}

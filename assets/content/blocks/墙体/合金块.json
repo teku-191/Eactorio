@@ -1,0 +1,15 @@
+{
+  "type": "Wall",
+    "armor": 10,
+  "health": 15500,	
+  "buildVisibility":"menuSandboxOnly"
+  "lightningLength":20
+  "lightningChance": 1,
+  "lightningDamage": 30
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "surge-alloy/500"
+  ],
+  "category": "defense",
+}

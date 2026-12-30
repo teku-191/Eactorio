@@ -1,0 +1,14 @@
+{
+"envDisabled":0
+"envEnabled":-1
+"legSplashDamage":12
+"legSplashRange":20
+"immunities":["wet","shocked","spore-slowed"]
+"abilities": [
+{
+    "type": "ArmorPlateAbility"
+    "healthMultiplier": 0.4
+    "shineSpeed":2
+}
+]
+}

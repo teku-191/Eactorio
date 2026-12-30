@@ -1,0 +1,44 @@
+{
+"conductivePower":true
+"unitSort":"farthest"
+       "shoot": {
+    "firstShotDelay": 0
+  },
+  //"hitColor": "a9d8ff",
+  "shootEffect": "hitBulletColor",
+  //"chargeEffect":"hitBulletColor"  
+  "inaccuracy": 0,
+  "recoil": 0,
+  "consumes": {
+    /*"coolant": {
+      "amount": 0.3 
+    },*/
+    "power": 4
+  }
+  "shootType":{
+  "type": "LaserBulletType",
+  "damage": 140,
+  "colors": [
+    "A9D8FF66",
+    "A9D8FFFF",
+    "FFFFFFFF"
+  ],
+  "chargeEffect": {
+    "type": "MultiEffect",
+    "effects": [
+      "lancerLaserCharge",
+      "lancerLaserChargeBegin"
+    ]
+  },
+  //"buildingDamageMultiplier": 0.25,
+  "armorMultiplier": 1.5,
+  "hitEffect": "hitLancer",
+  "hitSize": 4,
+  "lifetime": 16,
+  "drawSize": 400,
+  "collidesAir": false,
+  "length": 173,
+  "ammoMultiplier": 1,
+  "pierceCap": 5
+}
+}

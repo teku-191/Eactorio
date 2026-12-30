@@ -1,0 +1,15 @@
+"envRequired":0
+//环境需求
+"placeableLiquid":true
+//"floating":true
+"research": {
+"parent": "pneumatic-drill"
+"objectives": [	
+            {
+				"type": "OnSector",//着陆后解锁
+				//"type": "SectorComplete",//占领后解锁
+				"preset": "biomassFacility"//区块名称
+			}
+	
+        ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "Wall",
+  "health": 5500,	
+  "alwaysUnlocked": true,
+  "buildVisibility":"menuSandboxOnly"  "size": 3,
+  "requirements": [
+  "copper/500"
+  ],
+  "category": "defense",
+}

@@ -1,0 +1,10 @@
+{
+//解锁t3组装厂
+"planet":"serpulo"//母星名字
+"sector":10//区块坐标
+//"alwaysUnlocked": true,  
+//始终解锁
+"difficulty":5//难度  
+"requireUnlock":false
+//"captureWave":35//胜利波次  
+}

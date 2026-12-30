@@ -1,0 +1,28 @@
+{
+//"type": "ParticleWeather",
+"noiseLayers": 3,
+"noiseLayerSclM": 0.8,
+"noiseLayerAlphaM": 0.7,
+"noiseLayerSpeedM": 2,
+"noiseLayerSclM": 0.6,
+"color": "ffffff",
+"noiseColor": "ffffff",
+"particleRegion": "particle",
+"sizeMax": 16,
+"sizeMin": 2,
+"minAlpha": 0.8,
+"maxAlpha": 0.15,
+"baseSpeed": 12,
+"yspeed": -8,
+"xspeed": -6,
+"density": 1000,
+"useWindVector": true,
+"drawNoise": true,
+"opacityMultiplier": 0.5,
+"soundVol": 0.65,
+"force": 0.2
+"attrs": {
+    "water": 0.5,
+    "light": -0.25
+  },
+}

@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 2000,	
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "scrap/500"
+  ],
+  "category": "defense",
+}

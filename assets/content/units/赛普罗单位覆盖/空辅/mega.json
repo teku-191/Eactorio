@@ -1,0 +1,35 @@
+"envDisabled":0
+"envEnabled":-1
+"mineSpeed":6
+"payloadCapacity": 512
+"parts": [
+{
+"type": "HoverPart",
+"x": 0,
+"y": -1,
+"sides": 6,
+"radius": 15,
+"phase": 120,
+"stroke": 3,
+"layer": 89,
+"color": "98ffa9",
+},    
+]
+"abilities": [
+{
+"type": "ForceFieldAbility",
+"sides": 4,
+"radius": 64,
+"max": 2,
+//"regen": 3,
+"cooldown": 90
+"regen":2
+}
+{
+"type": "StatusFieldAbility",
+"effect":"fast"
+"duration":120, 
+"reload":180, 
+"range":64,
+}
+]

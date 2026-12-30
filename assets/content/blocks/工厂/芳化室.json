@@ -1,0 +1,64 @@
+{
+	"type": "GenericCrafter",
+	"health": 540,
+	"outputLiquid": {"liquid": "arkycite", "amount": 5.4}	
+	"itemCapacity": 12,  
+	"size": 3,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "oil"
+        },	
+        {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "arkycite" 
+        },	 
+        {
+        "type": "DrawBubbles",
+        "color": "84a94b",
+        "sides": 10,
+        "recurrence": 3,
+        "spread": 6,
+        "radius": 1.5,
+        "amount": 15
+        },
+		"DrawDefault"
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "none"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 210,
+	"craftTime": 150,
+	"consumes": {			
+	//"power": 4,
+	"items": {
+		"items": [
+        "beryllium/3"
+	]
+	}
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "water", "amount": 0.8 }  
+	{ "liquid": "oil", "amount": 0.8}  
+	]  
+	},
+	},
+	"requirements": [		
+	{ "item": "titanium", "amount": 75 }
+	{ "item": "silicon", "amount": 80},
+	{ "item": "plastanium", "amount": 30},
+	{ "item": "oxide", "amount": 50 },
+	],
+	"category": "crafting",
+	"research": "芳油混合器"
+}

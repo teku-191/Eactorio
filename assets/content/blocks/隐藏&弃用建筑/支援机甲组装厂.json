@@ -1,0 +1,56 @@
+{
+"type": "UnitAssembler",
+"category": "units","buildVisibility":"editorOnly"
+"requirements": [
+{ "item": "oxide", "amount": 600 },
+{ "item": "plastanium", "amount": 700 },
+{ "item": "surge-alloy", "amount": 300 },
+{ "item": "tungsten", "amount": 1000 },
+{ "item": "silicon", "amount": 1700 },
+{ "item": "thorium", "amount": 1000 }
+],
+"regionSuffix": "-dark",
+"research": {
+"parent": "常规机甲组装厂"
+"objectives": [	
+			"mech-assembler"	
+				"tank-assembler"
+        ]
+}
+"size": 5,
+"plans": [
+{
+"unit": "vela",
+"time": 3600,
+"requirements": [
+"pulsar/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+
+]
+},
+{
+"unit": "corvus",
+"time": 7200,
+"requirements": [
+"quasar/2",
+"nova/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 15,
+"consumes": {
+"power": 27,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1.5"
+	]  
+}
+}
+}

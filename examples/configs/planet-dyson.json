@@ -1,0 +1,15 @@
+{
+  // 直接写进星球 JSON 的 dyson 段：字段与 dysonClouds.json 的一层相同，只是省掉 planet。
+  // 与根目录 dysonClouds.json 是叠加关系：同一颗星球两处都写 = 挂两层。
+  "parent": "sun",
+  "radius": 0.12,
+  "generator": "AsteroidGenerator",
+  "dyson": {
+    "divisions": 5,
+    "spacing": 3,
+    "inset": 0.22,
+    "height": 0.06,
+    "color": "8fe8ff",
+    "showBack": true
+  }
+}

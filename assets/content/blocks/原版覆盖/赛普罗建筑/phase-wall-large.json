@@ -1,0 +1,6 @@
+{
+//"allowRectanglePlacement":true,
+"requirements": [
+		"phase-fabric/12",
+	],
+}

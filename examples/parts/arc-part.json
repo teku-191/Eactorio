@@ -1,0 +1,14 @@
+{
+  // 片段：放进 parts 数组。ArcPart：以部件中心为圆心、按进度扫出扇形的程序化部件。
+  "type": "ArcPart",
+  "progress": "warmup",        // 进度源：warmup/reload/smoothReload/charge/recoil/heat/life/time，或对象写法
+  "angle": 0,                  // 朝向角基准
+  "startAngle": 0,             // 进度 0 时的角度
+  "endAngle": 360,             // 进度 1 时的角度（小于 startAngle 反向扫）
+  "radius": 8, "radiusTo": -1, // radiusTo >= 0 时随进度插值
+  "hollow": false,             // true = 只画圆弧
+  "stroke": 1, "strokeTo": -1,
+  "color": "ffffff", "colorTo": null,
+  "holdAtTarget": false,       // true：打满后保持，进度源回退时按 releaseTime（秒）逐渐落回
+  "releaseTime": 0.5
+}

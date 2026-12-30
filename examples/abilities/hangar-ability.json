@@ -1,0 +1,25 @@
+{
+  // 片段：放进单位 JSON 的 abilities 数组。HangarAbility：舰载机库（生产->槽位->释放/回库）。
+  // 一个父单位可以挂多个 HangarAbility，各槽位独立。
+  "type": "HangarAbility",
+  "aircraftTypeName": "hangar-fighter", // 舰载机类型名（短名或完整内容名）
+  "capacity": 4,               // 机库容量（不建议 >63）
+  "buildTime": 720,            // 单架建造时间（tick，乘 rules.unitBuildSpeed）
+  "releaseInterval": 90,       // 释放间隔（tick，一次一架）
+  "initialMode": "auto",       // auto/idle/attack/follow/assist/boostAssist
+  "engageRange": 480,          // 自动/攻击模式探测敌人半径
+  "dockRange": 16,             // 判定已到达机库的距离
+  "followDistance": 180,       // 跟随模式保持距离
+  "attackDodgeDistance": 0,    // 攻击时期望保持距离（<=0 直贴）
+  "maxAttackRadius": 0,        // 舰载机距母舰最大攻击半径（<=0 不限）
+  "autoRepair": true,          // 是否维修库存中受损舰载机
+  "repairPerSecond": 40,
+  "repairReturnHealth": 0.35,  // 低于该比例返航维修
+  "repairLaunchHealth": 0.85,  // 高于该比例才再次出库
+  "repairReturn": true,        // 指挥模式“返航维修”默认开关
+  "collisionIgnoreTime": 90,   // 进出库忽略碰撞辅助计时
+  "spawnX": 0, "spawnY": -8,   // 机库坐标（相对父单位，随朝向旋转）
+  "clearStatusOnDock": true,   // 回库是否清空状态效果
+  "drawAircraft": true,        // 是否画库存舰载机图标
+  "commandIcon": null          // 指挥模式“切换机库”按钮图标
+}

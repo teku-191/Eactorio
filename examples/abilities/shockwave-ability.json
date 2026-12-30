@@ -1,0 +1,18 @@
+{
+  // 片段：放进 abilities 数组。ShockwaveAbility：震爆塔能力的单位版。
+  "type": "ShockwaveAbility",
+  "x": 0, "y": 0, "offsetFollowsRotation": true,
+  "range": 170,                // 作用半径
+  "reload": 80,                // 冷却（帧）
+  "bulletDamage": 160,
+  "falloffCount": 20,          // 伤害随距离衰减的步数
+  "shake": 2,
+  "checkInterval": 8,
+  "cooldownMultiplier": 1,
+  "shootSound": "shockwaveTower",
+  "hitEffect": "hitSquaresColor",
+  "waveEffect": "pointShockwave",
+  "drawHeat": false,
+  "heatRegionName": "shockwave-tower-heat",
+  "shapeRotateSpeed": 1, "shapeRadius": 6, "shapeSides": 4
+}

@@ -1,0 +1,10 @@
+{
+//水图，用来解锁构筑台
+"planet":"serpulo"//母星名字
+"sector":37//区块坐标
+//"alwaysUnlocked": true,  
+//始终解锁
+"difficulty":1//难度  
+"requireUnlock":false
+//"captureWave":35//胜利波次  
+}

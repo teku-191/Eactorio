@@ -1,0 +1,113 @@
+{
+"flying": true,
+"drag": 0.08,
+"speed": 1.8,
+"immunities":["melting","burning"]
+"itemCapacity":90
+"buildSpeed":0.5
+"rotateSpeed": 2.5,
+"accel": 0.09,
+"health": 2300,
+"armor": 6,
+"weapons": [
+{
+"name": "obviate-weapon",
+"x": 0,
+"y": -2,
+"shootY": 0,
+"reload": 140,
+"mirror": false,
+"minWarmup": 0.95,
+"shake": 3,
+"cooldownTime": 130,
+"shootSound": "explosionObviate",
+"bullet": {
+"type": "BasicBulletType",
+"shoot": {
+"type": "ShootHelix",
+"mag": 1,
+"scl": 5
+},
+"shootEffect": {
+"type": "MultiEffect",
+"effects": [
+"shootTitan",
+{
+"type": "WaveEffect",
+"colorTo": "bf92f9",
+"sizeTo": 26,
+"lifetime": 14,
+"strokeFrom": 4
+}
+]
+},
+"smokeEffect": "shootSmokeTitan",
+"hitColor": "bf92f9",
+"despawnSound": "explosionArtilleryShock",
+"sprite": "large-orb",
+"trailEffect": "missileTrail",
+"trailInterval": 3,
+"trailParam": 4,
+"speed": 3,
+"damage": 75,
+"splashDamageRadius": 32,
+"splashDamage": 52.5,
+"lifetime": 60,
+"width": 15,
+"height": 15,
+"backColor": "bf92f9",
+"frontColor": "bf92f9",
+"shrinkX": 0,
+"shrinkY": 0,
+"trailColor": "bf92f9",
+"trailLength": 12,
+"trailWidth": 2.2,
+"despawnEffect": {
+"type": "ExplosionEffect",
+"waveColor": "bf92f9",
+"smokeColor": "808080",
+"sparkColor": "bf92f9",
+"waveStroke": 4,
+"waveRad": 40
+},
+"hitEffect": {
+"type": "ExplosionEffect",
+"waveColor": "bf92f9",
+"smokeColor": "808080",
+"sparkColor": "bf92f9",
+"waveStroke": 4,
+"waveRad": 40
+},
+"intervalBullet": {
+"type": "LightningBulletType",
+"damage": 16,
+"collidesAir": false,
+"ammoMultiplier": 1,
+"lightningColor": "bf92f9",
+"lightningLength": 3,
+"lightningLengthRand": 6,
+"buildingDamageMultiplier": 0.25,
+"lightningType": {
+"type": "BulletType",
+"speed": 0.0001,
+"damage": 0,
+"lifetime": 10,
+"hitEffect": "hitLancer",
+"despawnEffect": "none",
+"status": "shocked",
+"statusDuration": 10,
+"hittable": false,
+"lightColor": "ffffff",
+"buildingDamageMultiplier": 0.25
+}
+},
+"bulletInterval": 4,
+"lightningColor": "bf92f9",
+"lightningDamage": 17,
+"lightning": 8,
+"lightningLength": 2,
+"lightningLengthRand": 8
+}
+}
+]
+}

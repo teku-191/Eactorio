@@ -1,0 +1,58 @@
+{
+	"type": "GenericCrafter",
+    "health": 540,
+	"outputLiquid": {"liquid": "oil", "amount": 0.1}	
+	"itemCapacity": 10,  
+	"size": 2,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "oil"
+        },	
+        {
+        "type": "DrawBubbles",
+        "color": "61615b",
+        "sides": 10,
+        "recurrence": 3,
+        "spread": 6,
+        "radius": 1,
+        "amount": 15
+        },
+		"DrawDefault"
+		]
+    },
+	"updateEffect": "coalSmeltsmoke",
+	"craftEffect": "none"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": true,
+	"liquidCapacity": 60,
+	"craftTime": 30,
+	"consumes": {			
+	"power": 1,
+	"items": {
+		"items": [
+        "coal/1"
+	]
+	}
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "water", "amount": 0.05 }   
+	]  
+	},
+	},
+	"requirements": [		
+	{"item": "titanium","amount":50},
+	{ "item": "silicon", "amount": 40 }
+	{ "item": "metaglass", "amount": 65},
+	],
+	"category": "crafting",
+	"research": "coal-centrifuge"
+}

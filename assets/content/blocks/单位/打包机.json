@@ -1,0 +1,18 @@
+{
+	"type": "Constructor",
+	"filter":["铍块","钨块","铜块","铅块","氧化块","碳化块","裂变块","囊肿块","钛块","钍块","玻璃块","合金块","相位块","爆混块","硫化块","煤块","石墨块","沙块","硅块","孢子块","塑钢块","废料块"]
+	"health": 270,
+	"minBlockSize": 1,
+	"maxBlockSize": 3,
+	"size":3,
+	"buildSpeed": 10,
+	"consumes": {
+		"power": 2,
+	},
+	"requirements": [
+		"silicon/60",
+		"tungsten/45",
+	],
+	"category": "units",
+	"research": "payload-mass-driver"
+}

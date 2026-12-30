@@ -1,0 +1,60 @@
+{
+	"type": "GenericCrafter",
+	"health": 540,
+    "envRequired":16
+    //限制此建筑只能在埃里克尔使用
+	"outputLiquid": {"liquid": "water", "amount": 1.5}	
+	"size": 3,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "water"
+        },	
+        {
+        "type": "DrawBubbles",
+        "color": "7090ea",
+        "sides": 10,
+        "recurrence": 3,
+        "spread": 6,
+        "radius": 1.5,
+        "amount": 15
+        },
+		"DrawDefault"
+		{
+	    "type": "DrawLiquidRegion",
+		"drawLiquid": "cryofluid"
+		"suffix": "-l",
+		},      
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "none"
+	"hasItems": false,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": true,
+	"liquidCapacity": 180,
+	"craftTime": 60,
+	"consumes": {			
+	"power": 2,
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "cryofluid", "amount": 0.2 }   
+	]  
+	},
+	},
+	"requirements": [		
+	{ "item": "graphite", "amount": 30 }
+	{ "item": "silicon", "amount": 50},
+	{ "item": "beryllium", "amount": 40},
+	{ "item": "tungsten", "amount": 30 },
+	],
+	"category": "crafting",
+	"research": "vent-condenser"
+}

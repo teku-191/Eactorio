@@ -1,0 +1,9 @@
+{
+  // 片段：放进 abilities 数组。SpinningShieldArcAbility：单个旋转护盾段。
+  "type": "SpinningShieldArcAbility",
+  "spinSpeed": 0,
+  "attackSpinMultiplier": 1,
+  "spinSmooth": 0.15,
+  // 以下为原版 ShieldArcAbility 字段
+  "radius": 2.5, "arc": 60, "reload": 60, "sides": 8
+}

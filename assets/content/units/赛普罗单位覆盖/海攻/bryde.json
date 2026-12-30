@@ -1,0 +1,86 @@
+"weapons":[
+  {
+    "name": "large-artillery",
+    "reload": 90,
+    "mirror": false,
+    "x": 0,
+    "y": -3.5,
+    "rotateSpeed": 1.7,
+    "rotate": true,
+    "shootY": 7,
+    "shake": 5,
+    "recoil": 4,
+    "shadow": 12,
+    "inaccuracy": 3,
+    "ejectEffect": "casing3",
+    "shootSound": "shootArtillery",
+    "inaccuracy":8
+    "shoot":{
+//"type":"ShootSpread",
+"shots":2
+//"spread":6
+}
+    "bullet": {
+      "type": "ArtilleryBulletType",
+      "speed": 3.2,
+      "damage": 15,
+      "trailMult": 0.8,
+      "hitEffect": "massiveExplosion",
+      "knockback": 1.5,
+      "lifetime": 84,
+      "height": 15.5,
+      "width": 15,
+      "collidesTiles": false,
+      "splashDamageRadius": 40,
+      "splashDamage": 70,
+      "backColor": "D4816B",
+      "frontColor": "FFE580",
+      "trailEffect": "artilleryTrail",
+      "trailSize": 6,
+      "hitShake": 4,
+      "shootEffect": "shootBig2",
+      "status": "blasted",
+      "statusDuration": 60
+      "lifeScaleRandMax": 1.1,
+      "lifeScaleRandMin": 0.9,
+    }
+  },
+  {
+    "name": "missiles-mount",
+    "reload": 20,
+    "x": 8.5,
+    "y": -9,
+    "shadow": 6,
+    "rotateSpeed": 4,
+    "rotate": true,
+    "shoot": {
+      "shots": 3,
+      "shotDelay": 3
+    },
+    "inaccuracy": 5,
+    "velocityRnd": 0.1,
+    "shootSound": "shootMissileShort",
+    "ejectEffect": "none",
+    "bullet": {
+      "type": "MissileBulletType",
+      "speed": 2.7,
+      "damage": 12,
+      "width": 8,
+      "height": 8,
+      "shrinkY": 0,
+      "drag": -0.003,
+      "homingRange": 60,
+      "keepVelocity": false,
+      "splashDamageRadius": 25,
+      "splashDamage": 10,
+      "lifetime": 70,
+      "trailColor": "808080",
+      "backColor": "D4816B",
+      "frontColor": "FFE580",
+      "hitEffect": "blastExplosion",
+      "despawnEffect": "blastExplosion",
+      "weaveScale": 8,
+      "weaveMag": 1
+    }
+  }
+]

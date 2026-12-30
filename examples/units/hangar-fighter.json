@@ -1,0 +1,24 @@
+{
+  // 舰载机示例：defaultController 用 HangarAI，行为由父单位上的 HangarAbility 决定。
+  "type": "flying",
+  "flying": true,
+  "lowAltitude": true,
+  "health": 800,
+  "armor": 4,
+  "speed": 2.8,
+  "accel": 0.08,
+  "drag": 0.04,
+  "hitSize": 12,
+  "range": 240,
+  "playerControllable": true,
+  "useUnitCap": false,           // 不占单位上限（舰载机通常设为 false）
+  "defaultController": "HangarAI", // MomijiLib 注册的舰载机控制器
+  "targetAir": true,
+  "targetGround": true,
+  "weapons": [
+    {
+      "x": 0, "y": 0, "reload": 10, "shootSound": "shoot",
+      "bullet": {"type": "BasicBulletType", "damage": 18, "speed": 6, "lifetime": 45, "width": 4, "height": 9}
+    }
+  ]
+}

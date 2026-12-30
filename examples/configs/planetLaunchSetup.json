@@ -1,0 +1,9 @@
+{
+  // 行星际加速器候选：planet 是来源星球，targets 是它能前往的星球列表。
+  // 特殊写法："*" = 所有可着陆星球（含自己），"self" = 自己，其余为星球名。
+  // 写了 "self"/自己的名字 = 可以换本星球的其它扇区；没写就不能。未列出的星球走默认（所有可着陆星球含自己）。
+  "planets": [
+    {"planet": "erekir", "targets": ["serpulo", "tantros"]},
+    {"planet": "serpulo", "targets": ["erekir", "serpulo"]}
+  ]
+}

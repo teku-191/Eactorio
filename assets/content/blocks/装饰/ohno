@@ -1,0 +1,10 @@
+{
+  "type": "PolyBlock",
+  "shape": "1120",
+  "category": "distribution",
+  "requirements": [
+    { "item": "copper", "amount": 10 }
+  ],
+  "health": 160 
+  "buildVisibility":"unstable"
+}

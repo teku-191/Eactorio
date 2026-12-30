@@ -1,0 +1,38 @@
+{
+  "parent": "sun",
+  "radius": 0.12,
+  "visible": true,
+  "orbitRadius":110
+  "generator": "AsteroidGenerator",
+  "asteroid": {
+  //模组新增字段
+    "base": "stone-wall",
+    //颜色1
+    "tint": "ice-wall",
+    //颜色2
+    "seed": 1337,
+    //种子
+    "tintThreshold": 0.5,
+    //染色阈值
+    "pieces": 12,
+    //碎块数量
+    "scale": 8
+    //整体尺度
+    "belt": true,
+    //开启环带模式
+    "beltCount": 197,
+    //石块数量
+  //  "beltRockSize": 1.5,
+    //石块大小，=半径*此值，写它时所有石头都是一个大小
+    "beltRockSizeMin": 0.5,
+    //石头最小值
+    "beltRockSizeMax": 1.5,
+    //石头最大值
+    "beltThickness": 0.05,
+    //黄道面抖动分布
+    "beltJitter": 0.1,
+    //垂直黄道面抖动分布
+    "beltViewScale": 0.35,
+    //相机距离，=轨道半径*此值
+  }
+}

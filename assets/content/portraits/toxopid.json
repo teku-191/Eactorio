@@ -1,0 +1,63 @@
+{
+  "lowHealthPercent": 15,
+  //残血切换贴图的阈值(百分比，填100为100%)
+  "idleSeconds": 30,
+  //闲置多少秒后切换待机贴图
+  "attackHoldSeconds": 1,
+  //攻击结束后攻击贴图还持续多少s
+  "idleMoveThreshold": 0.25,
+  "lowHealthSuffix": "hurt",
+  //残血贴图
+  "idleSuffix": "idle",
+  //待机贴图
+  "attackSuffix": "attack"  
+  //攻击贴图
+  //"miningSuffix": "mining",
+  //采矿贴图
+  //"buildingSuffix": "building",
+  //建造贴图
+  "clickSuffix": "click",
+  //默认状态下被点击的贴图
+  "clickIdleSuffix": "click-idle",
+  //待机状态下被点击的贴图
+  "clickDuration": 2,  
+  //被点击后的贴图持续时间
+  "damagedHoldSeconds": 3,
+  //受伤状态检测时间，如果在进入受伤状态后，经过此时间(s)后仍未再次受到攻击，则结束受伤状态
+  "switchTexts": ["你最好是真的有什么事……"],
+  //切换操控单位时的碎碎念
+  "attackTexts": ["[red]死吧。[]", "[red]滚开！[]", "一群碍眼的东西……"],
+  //攻击时的碎碎念
+  "lowHealthTexts": ["我不玩了TwT","我不想就这么死掉啊TwT","#抱头蹲防"],
+  //残血时的碎碎念
+  "damagedTexts": ["……", "[red]该死的……[]"],
+  //受伤时的碎碎念
+  "miningTexts": [],
+  //采矿时的碎碎念
+  "buildingTexts": [],
+  //建造时的碎碎念
+  "idleTexts": ["……我不是来陪你在这傻站着的。", "我去歇会，别来烦我。"],
+  //待机时的碎碎念
+  "clickTexts": ["你如果没事干的话就去搞搞后勤","干嘛。。。","别戳了……"],
+  //默认状态下被戳的碎碎念
+  "clickIdleTexts": ["干嘛。。。","诶？"],
+  //待机状态下被戳的碎碎念
+  "pickupTexts": [],
+  //拾取载荷时的碎碎念
+  "switchShake": 0,
+  "attackShake": 1.5,
+  "lowHealthShake": 2.5,
+  "damagedShake": 1.5,
+  "miningShake": 0,
+  "buildingShake": 0,
+  "idleShake": 0,
+  "clickShake": 0,
+  "clickIdleShake": 0,
+  "pickupShake": 0
+  //这种碎碎念文字的振动效果
+  "variants": [
+  //立绘变体，用于有多个立绘的情况，双击即可切换立绘，里面写字符串，加载要在变体贴图的文件名中加入对应字符串的名字，如：gamma-我是字符串，如果变体有不同状态，那么只需要在后面写上对应的后缀即可
+  "蕾米莉亚"
+  
+  ]
+}

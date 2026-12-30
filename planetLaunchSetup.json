@@ -1,0 +1,28 @@
+{
+  "planets": [
+    {
+      "planet": "serpulo",
+      "targets": ["serpulo", "erekir", "tantros", "gier", "notva", "verilus"]
+    },
+    {
+      "planet": "erekir",
+      "targets": ["erekir", "serpulo", "tantros", "gier", "notva", "verilus"]
+    },
+    {
+      "planet": "tantros",
+      "targets": ["tantros", "serpulo", "erekir", "gier", "notva", "verilus"]
+    },
+    {
+      "planet": "gier",
+      "targets": ["gier", "serpulo", "erekir", "tantros", "notva", "verilus"]
+    },
+    {
+      "planet": "notva",
+      "targets": ["notva", "serpulo", "erekir", "tantros", "gier", "verilus"]
+    },
+    {
+      "planet": "verilus",
+      "targets": ["verilus", "serpulo", "erekir", "tantros", "gier", "notva"]
+    }
+  ]
+}

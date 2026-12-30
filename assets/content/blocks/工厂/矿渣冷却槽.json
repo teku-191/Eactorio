@@ -1,0 +1,49 @@
+{
+	"type": "HeatProducer",
+	"health": 540,
+	"heatOutput": 3,
+	"outputItem": "scrap/6",
+	"itemCapacity": 18,  
+	"regionRotated1": 2,
+	"canOverdrive":true
+	"size": 3,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },	
+		"DrawDefault"
+        {
+        "type": "DrawHeatOutput"
+        }
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "surgeCruciSmoke"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 60,
+	"craftTime": 60,
+	"consumes": {
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "slag", "amount": 0.21 }  
+	]  
+	},
+	},
+	"requirements": [		
+	{ "item": "lead", "amount": 80},	
+	{ "item": "graphite", "amount": 30 },
+	{ "item": "silicon", "amount": 35 }
+	],
+	"category": "crafting",
+	"research": "melter"
+}

@@ -1,0 +1,13 @@
+{
+	"type": "PayloadRouter",
+	"category": "units",
+	"research": "小型载荷传送带",
+	"requirements": [
+		{ "item": "graphite", "amount": 15}		
+		{ "item": "tungsten", "amount": 15}	
+	],
+	"size": 1,
+    "moveTime":20
+    "moveForce":508
+	"payloadLimit": 1,
+}

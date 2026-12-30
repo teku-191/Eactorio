@@ -1,0 +1,22 @@
+{
+//旧核裂阵
+"planet":"serpulo"//母星名字
+"sector":36//区块坐标
+//"alwaysUnlocked": true,  
+//始终解锁
+"difficulty":10//难度  
+"requireUnlock":false
+"captureWave":50//胜利波次  
+/*"research": {
+"root":true,
+"name": "伽马酱的复仇-第二阶段"
+"planet":"萨洛维拉"
+"objectives": [
+{
+"type": "SectorComplete",//占领地图
+"preset": "N27"
+},
+]
+},
+*/
+}

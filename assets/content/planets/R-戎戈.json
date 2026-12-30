@@ -1,0 +1,178 @@
+{
+	"mesh": [    
+	//甲烷海
+	{
+      "bloom": false,
+      "type": "SunMesh",
+      "divisions": 6
+      "octaves": 1,
+      "persistence": 0.5,
+      "scl": 2,
+      "pow": 2.2,
+      "mag": 3,
+      "colorScale": 1,
+      "colors": [ "6f7caf", "4f5b87"]
+    },    
+    //岩石
+	{ //行星的网格，仅支持NoiseMesh
+		"type": "NoiseMesh", 
+		"planet": "戎戈",
+		"seed": 3,//种子码，控制随机生成      
+		"bloom": false,
+		"divisions": 5, //表面精细度，越高越细
+        "color1": "939eb9",
+		"color2": "79778f",
+		"color3":"6e6a87"
+		"radius": 1.03,
+		"octaves": 4,//噪声叠加层数
+		"persistence": 0.88,//持续度 控制每层噪声振幅的衰减系数。每层振幅 = 前一层 × persistence。值越高，高频细节越明显。
+		"scale": 1,//缩放/频率缩放 — 控制基础噪声的频率。值越大，地形特征（山脉、峡谷等）越密集、越小；值越小，地形越平缓、宏大。
+		"mag": 1.1//幅度/振幅乘数 — 控制最终地形高度的整体缩放。可以理解为"地形起伏强度"，值越大，山峰越高、峡谷越深。     
+		 "coct": 5,//颜色区域的分层数。控制地表颜色（如雪地、岩石、荒漠）过渡的细腻程度
+		
+      "cper": 0.1,//颜色噪声持续度，接近1意味着颜色边界较柔和，但仍有明显区域区分
+      "cscl": 0.6,//颜色区域尺度较大，每个生物群系/色块覆盖范围广
+      "cthresh": 0.6//颜色阈值 — 决定颜色混合的临界值。噪声值 >0.4 时显示 color2/color3，<<0.4 时偏向 color1，控制各颜色区域的分布比例
+	},	
+	//固态空气
+	{ //行星的网格，仅支持NoiseMesh
+		"type": "NoiseMesh", 
+		"planet": "戎戈",
+		"bloom": false,
+		"seed": 25,//种子码，控制随机生成
+		"divisions": 5, //表面精细度，越高越细
+        "color1": "b7d2e4",
+		"color2": "8cafc7",
+		"color3":"7693a8"
+		"radius": 1.03,
+		"octaves": 9,//噪声叠加层数
+		"persistence": 0.9,//持续度 控制每层噪声振幅的衰减系数。每层振幅 = 前一层 × persistence。值越高，高频细节越明显。
+		"scale": 1.1,//缩放/频率缩放 — 控制基础噪声的频率。值越大，地形特征（山脉、峡谷等）越密集、越小；值越小，地形越平缓、宏大。
+		"mag": 0.9//幅度/振幅乘数 — 控制最终地形高度的整体缩放。可以理解为"地形起伏强度"，值越大，山峰越高、峡谷越深。
+		      "coct": 2,//颜色区域的分层数。控制地表颜色（如雪地、岩石、荒漠）过渡的细腻程度
+      "cper": 0.5,//颜色噪声持续度，接近1意味着颜色边界较柔和，但仍有明显区域区分
+      "cscl": 0.6,//颜色区域尺度较大，每个生物群系/色块覆盖范围广
+      "cthresh": 0.6//颜色阈值 — 决定颜色混合的临界值。噪声值 >0.4 时显示 color2/color3，<<0.4 时偏向 color1，控制各颜色区域的分布比例
+	},
+	//颜色更深的岩石
+	{ //行星的网格，仅支持NoiseMesh
+		"type": "NoiseMesh", 
+		"planet": "戎戈",
+		"bloom": false,
+		"seed": 5,//种子码，控制随机生成
+		"divisions": 5, //表面精细度，越高越细
+        "color1": "9192a6",
+		"color2": "6b698a",
+		"color3":"3f4049"
+		"radius": 1.032,
+		"octaves": 6,//噪声叠加层数
+		"persistence": 0.75,//持续度 控制每层噪声振幅的衰减系数。每层振幅 = 前一层 × persistence。值越高，高频细节越明显。
+		"scale": 1,//缩放/频率缩放 — 控制基础噪声的频率。值越大，地形特征（山脉、峡谷等）越密集、越小；值越小，地形越平缓、宏大。
+		"mag": 0.95//幅度/振幅乘数 — 控制最终地形高度的整体缩放。可以理解为"地形起伏强度"，值越大，山峰越高、峡谷越深。
+		      "coct": 2,//颜色区域的分层数。控制地表颜色（如雪地、岩石、荒漠）过渡的细腻程度
+      "cper": 0.5,//颜色噪声持续度，接近1意味着颜色边界较柔和，但仍有明显区域区分
+      "cscl": 0.6,//颜色区域尺度较大，每个生物群系/色块覆盖范围广
+      "cthresh": 0.6//颜色阈值 — 决定颜色混合的临界值。噪声值 >0.4 时显示 color2/color3，<<0.4 时偏向 color1，控制各颜色区域的分布比例
+	},
+	//棕红色岩石
+	{ //行星的网格，仅支持NoiseMesh
+		"type": "NoiseMesh", 
+		"planet": "戎戈",
+		"bloom": false,
+		"seed": 114,//种子码，控制随机生成
+		"divisions": 5, //表面精细度，越高越细
+        "color1": "e0b073",
+		"color2": "be694d",
+		"color3":"892e29"
+		"radius": 1.0322,
+		"octaves": 6,//噪声叠加层数
+		"persistence": 0.75,//持续度 控制每层噪声振幅的衰减系数。每层振幅 = 前一层 × persistence。值越高，高频细节越明显。
+		"scale": 1,//缩放/频率缩放 — 控制基础噪声的频率。值越大，地形特征（山脉、峡谷等）越密集、越小；值越小，地形越平缓、宏大。
+		"mag": 0.95//幅度/振幅乘数 — 控制最终地形高度的整体缩放。可以理解为"地形起伏强度"，值越大，山峰越高、峡谷越深。
+		      "coct": 2,//颜色区域的分层数。控制地表颜色（如雪地、岩石、荒漠）过渡的细腻程度
+      "cper": 0.5,//颜色噪声持续度，接近1意味着颜色边界较柔和，但仍有明显区域区分
+      "cscl": 0.6,//颜色区域尺度较大，每个生物群系/色块覆盖范围广
+      "cthresh": 0.6//颜色阈值 — 决定颜色混合的临界值。噪声值 >0.4 时显示 color2/color3，<<0.4 时偏向 color1，控制各颜色区域的分布比例
+	},
+	//红冰
+		{ //行星的网格，仅支持NoiseMesh
+		"type": "NoiseMesh", 
+		"planet": "戎戈",
+		"bloom": false,
+		"seed": 14,//种子码，控制随机生成
+		"divisions": 5, //表面精细度，越高越细
+        "color1": "ffefe9",
+		"color2": "f6d4ca",
+		"color3":"b785a5"
+		"radius": 1.02,
+		"octaves": 5,//噪声叠加层数
+		"persistence": 0.7,//持续度 控制每层噪声振幅的衰减系数。每层振幅 = 前一层 × persistence。值越高，高频细节越明显。
+		"scale": 1.1,//缩放/频率缩放 — 控制基础噪声的频率。值越大，地形特征（山脉、峡谷等）越密集、越小；值越小，地形越平缓、宏大。
+		"mag": 1//幅度/振幅乘数 — 控制最终地形高度的整体缩放。可以理解为"地形起伏强度"，值越大，山峰越高、峡谷越深。
+		      "coct": 2,//颜色区域的分层数。控制地表颜色（如雪地、岩石、荒漠）过渡的细腻程度
+      "cper": 0.6,//颜色噪声持续度，接近1意味着颜色边界较柔和，但仍有明显区域区分
+      "cscl": 0.6,//颜色区域尺度较大，每个生物群系/色块覆盖范围广
+      "cthresh": 0.6//颜色阈值 — 决定颜色混合的临界值。噪声值 >0.4 时显示 color2/color3，<<0.4 时偏向 color1，控制各颜色区域的分布比例
+	},
+	]
+	"generator": {
+		"min": 10, //小行星数量
+		"max": 50,
+		"octaves": 2, //噪音特性
+		"persistence": 0.4,
+		"scale": 30,
+		"mag": 0.4,
+		"thresh": 1,
+		"foct": 3,
+		"fmag": 0.5,
+		"fscl": 50,
+		"fper": 0.6,
+		"radMin": 10 //小行星半径
+		"radMax": 50,
+		"stoneChance": 0.2, //石头地板概率
+		"iceChance": 0.2, //地形生成几率，顺序为：冰>碳>绿柱石>铁
+		"carbonChance": 0.2,
+		"berylChance": 0.2,
+		"ferricChance": 0.2
+		//总体来说是没什么大用的东西
+	},
+	"orbitSpacing": 10,
+	"radius": 1.132, //星球半径
+	"sectorSize": 2,//区块大小，越大区块越多
+	"sectorApproxRadius": 1,
+	//区块近似半径，有啥用我目前还不清楚
+	"minZoom": 0.99, //最小缩放，影响你在发射界面放大行星的最大数值，用来防止缩放导致的穿模
+	"drawOrbit": true, //是否绘制轨道
+	"atmosphereRadIn": 0, //大气内层渲染高度
+	"atmosphereRadOut": 0.25,//大气外层渲染高度
+	"accessible": false, //是否可以登陆
+	"tidalLock": false,//是否潮汐锁定(热知识，埃里克尔是被潮汐锁定的)
+	"allowLaunchSchematics": true,//允许发射核心蓝图
+	"alwaysUnlocked": false,//始终解锁
+    "allowSectorInvasion": false,//存在区块入侵
+	"updateLighting": false, //昼夜循环
+	"sectorSeed": 1, //生成器的种子。 如果-1，则为小行星，用处不大
+	"bloom": false, //是否开启bloom渲染
+	"visible": true, //是否显示
+	"hasAtmosphere": true, //是否有大气层
+	"atmosphereColor": "344561", //大气层颜色
+	"iconColor": "8cafc7", ///左上角显示的行星图标的颜色
+    "startSector": 0,//开始区块的序号，
+	"allowWaveSimulation": true, //在后台时是否模拟波次，在新版可能已经失效
+    "allowLaunchLoadout": true,//允许选择落地资源，为否的话就类似埃里克尔那种
+    "launchCapacityMultiplier": 1,//选择核心蓝图时核心能容纳的物品数量关于其实际数量的倍数，比如初代核只能带2k就是因为这里填的是0.5
+	"clearSectorOnLose": true, //区块丢失时是否重置区块
+	"allowWaves": true, //区块丢失时是否重置波次
+	
+	"allowLaunchToNumbered":false
+	//允许着陆到数字区块，因为json星球没有随机生成地图的能力，所以不建议打开它
+	"defaultCore": "core-shard", //星球默认核心
+	"parent": "A-艾尔洛斯",//星球绕那颗天体公转
+	"solarSystem": "sun", //用于在左侧栏单列一个星系系统
+	"orbitRadius":20//轨道高度
+	//"orbitRadius":50
+	"orbitOffset":0//轨道随机偏移，目前不知道有什么用
+	"launchCandidates": [], //可以从这个星球前往的行星。 
+	"hiddenItems": [ //这个星球上没有的物品，新版本可能已失效
+]
+}

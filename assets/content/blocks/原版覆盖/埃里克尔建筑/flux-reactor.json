@@ -1,0 +1,63 @@
+"maxHeat":120
+//"powerProduction": 900,  
+"explosionMinWarmup":0.5,
+"explosionRadius":45,
+"explosionDamage":22500
+"explosionPuddleAmount":2250000
+//"explosionPuddleLiquid":
+"explosionPuddleRange":360
+"explosionPuddles":600
+"explodeEffect":{
+			"type": "MultiEffect",
+			"effects": [
+			{
+			"type": "WaveEffect",
+			"lifetime": 60,
+			"sizeFrom": 20,
+			"sizeTo": 360,
+			"strokeFrom": 30,
+			"strokeTo": 0,
+			"interp": "circleOut",
+			"colorFrom": "FFFFFF",
+			"colorTo": "fda981"
+	     	},
+				{
+					"type": "ParticleEffect",
+					"particles": 60,
+					"sizeFrom": 60,
+					"sizeTo": 0,
+					"length": 480,
+					"baseLength": 0,
+					"lifetime": 480,
+					"interp": "pow10Out",
+					"sizeInterp": "pow10In",
+					"colorFrom": "FFFFFFBE",
+					"colorTo": "fda981"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 10,
+					"sizeTo": 360,
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 12,
+					"sizeInterp": "pow10Out",
+					"colorFrom": "FFFFFF",
+					"colorTo": "fda981"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"startDelay": 9,
+					"sizeFrom": 360,
+					"sizeTo": 0,
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 60,
+					"colorFrom": "fda981",
+					"colorTo": "fda981"
+				}
+			]
+		},
+"explodeSound":"通量爆炸"

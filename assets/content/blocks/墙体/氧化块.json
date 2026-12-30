@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 600,	
+  "buildVisibility":"menuSandboxOnly"	
+  "alwaysUnlocked": true,
+  "size": 3,
+  "requirements": [
+  "oxide/500"
+  ],
+  "category": "defense",
+}

@@ -1,0 +1,10 @@
+{
+  "allowRectanglePlacement":true,
+  "buildVisibility":"editorOnly"
+  "type": "StorageBlock",
+  "health": 700,		
+  "size": 1,
+  "displaySize":4
+  "alwaysUnlocked": true,
+  "category": "defense",
+}

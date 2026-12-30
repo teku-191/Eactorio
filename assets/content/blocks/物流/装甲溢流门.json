@@ -1,0 +1,15 @@
+{
+	"type": "OverflowGate",
+	"health": 320,
+	"size": 1,
+	"armor":1
+	"placeableLiquid":true
+	"requirements": [
+		{ "item": "titanium", "amount": 4 },
+		{ "item": "plastanium", "amount": 2 },	
+		{ "item": "thorium", "amount": 3 },
+	],
+	"category": "distribution",
+	"research": "装甲分类器"
+	"canOverdrive": true,
+}

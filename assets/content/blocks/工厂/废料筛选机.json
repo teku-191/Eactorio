@@ -1,0 +1,29 @@
+{
+	"type": "Separator",
+	"health": 220,
+	"results": [
+	{"item": "copper", "amount": 15},
+	{"item": "sand", "amount": 25},
+	{"item": "lead", "amount": 15},	
+	{"item": "graphite", "amount": 25},
+	{"item": "beryllium", "amount": 20},
+	],	
+	"itemCapacity": 10,
+	"size": 2,
+	"hasLiquids": false,
+	"hasItems": true,
+	"craftTime": 30,
+	"consumes": {
+	"items": {
+		"items": [
+        "scrap/2"
+	]
+	}
+	},
+	"requirements": [
+	{ "item": "copper", "amount": 60 },
+	{ "item": "lead", "amount": 50 },
+	],
+	"category": "crafting",
+	"research": "废料采掘机"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "TerrainReclaimer",
+  "size": 3,
+  "health": 800,	
+  "requirements": [
+  {"item": "copper", "amount": 50}, 
+  {"item": "silicon", "amount": 20}
+  ],
+  "minAreaSize": 3,
+  "maxAreaSize": 21,
+  "defaultAreaSize": 5,
+  "itemCosts": [
+	"copper/80",
+	"blast-compound/50",
+  ],
+  /*"liquidCosts": [{"liquid": "water", "amount": 0.1}],*/
+  "startDelay": 120,
+  "rowDelay": 30,
+  "refundPercent": 1,
+  "clearEffect": "explosion",
+  "clearSound": "开山炸药爆炸",
+  "finishEffect": "breakBlock"	
+  "category": "production",
+  "research": {
+		"parent": "blast-mixer",
+		"objectives": [
+		"blast-compound"
+		]
+}
+}

@@ -1,0 +1,112 @@
+"coolantMultiplier":4
+"unitSort":"farthest"
+"ammoTypes":{
+"coal":{
+"type":"BulletType"
+"speed": 3.35,
+"damage": 17,
+"ammoMultiplier": 3,
+"hitSize": 7,
+"lifetime": 18,
+"pierce": true,
+"collidesAir": false,
+"statusDuration": 240,
+"shootEffect": "shootSmallFlame",
+"hitEffect": "hitFlameSmall",
+"despawnEffect": "none",
+"status": "burning",
+"keepVelocity": false,
+"hittable": false,
+},
+"pyratite":{
+"type":"BulletType"
+"ammoMultiplier": 10,
+"speed": 4,
+"damage": 48,
+"hitSize": 7,
+"lifetime": 21,
+"pierce": true,
+"collidesAir": false,
+"rangeChange": 12,
+"statusDuration": 600,
+"shootEffect": "shootPyraFlame",
+"hitEffect": "hitFlameSmall",
+"despawnEffect": "none",
+"status": "burning",
+"hittable": false,
+},
+"spore-pod":{
+"type":"BulletType"
+"ammoMultiplier": 6,
+"speed": 4,
+"damage": 30,
+"hitSize": 7,
+"lifetime": 18,
+"pierce": true,
+"collidesAir": false,
+"statusDuration": 360,
+"shootEffect": "shootSmallFlame",
+"hitEffect": "hitFlameSmall",
+"despawnEffect": "none",
+"status": "burning",
+"hittable": false,
+}
+"oxide":{
+"type":"BulletType"
+"ammoMultiplier": 12,
+"speed": 4,
+"damage": 112.5,
+"hitSize": 7,
+"lifetime": 18,
+"pierce": true,
+"collidesAir": false,
+"statusDuration": 480,
+"despawnEffect": "none",	
+"shootEffect": {
+				"type": "ParticleEffect",
+				"particles": 13,
+				"lifetime": 33,
+				"sizeFrom": 1.88,
+				"sizeTo": 0,
+				"interp": "pow5Out",
+				"sizeInterp": "pow10In",
+				"length": 88,
+				"baseLength": 0,
+				"colorFrom": "e4ffd6",
+				"colorTo": "a0b380",
+				"cone": 12
+			},
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					{
+						"type": "ParticleEffect",
+						"particles": 2,
+						"line": true,
+						"strokeFrom": 1.3,
+						"strokeTo": 0,
+						"lenFrom": 8,
+						"lenTo": 8,
+						"length": 24,
+						"baseLength": 0,
+						"lifetime": 15,
+						"colorFrom": "e4ffd6",
+						"colorTo": "a0b380",
+						"cone": 23
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 4,
+						"lifetime": 10,
+						"sizeFrom": 3,
+						"sizeTo": 0,
+						"colorFrom": "e4ffd6",
+						"colorTo": "e4ffd6"
+					}
+				]
+			},
+"status": "corroded",
+"hittable": false,
+"rangeChange": 24,
+}
+}

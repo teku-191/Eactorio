@@ -1,0 +1,68 @@
+{
+	"type": "AttributeCrafter",
+	"health": 1650,
+	"attribute": "tungsten1",
+	"hidden":true
+    //"minEfficiency": 8,
+    "baseEfficiency": 0.25,
+    "hidden": true,
+       "buildVisibility":"editorOnly"	
+    "displayEfficiency": true,
+	"maxBoost":50
+    "outputItems": ["tungsten/3","scrap/2","beryllium/2"]
+	"itemCapacity": 80,
+	"size": 5,
+	"craftEffect": "smeltsmoke",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      "DrawDefault"
+      /*{
+        "type": "DrawBlurSpin",
+        "suffix": "-r",
+        "rotateSpeed": 1
+      },*/
+      {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 1.25
+	  },
+      {
+        "type": "DrawRegion",
+        "suffix": "-t"
+      },
+    ]
+  },
+	"hasItems": true,
+	"hasLiquids": false,
+	"outputsLiquid": true,
+	"hasPower": true,  
+	//"craftEffect": "turbinegenerate",
+	//"craftEffect": "generatespark",
+	"updateEffect": "pulverizeSmall",
+	"craftTime": 90,
+	"consumes": {
+		"power": 6,	
+		"liquids":{
+	        "liquids":[
+	        "water/0.3"
+	]  
+	},
+	}
+	    
+
+	"requirements": [
+    "lead/320",   
+    "graphite/275",   
+    "titanium/250",  
+    "thorium/200",    
+    "surge-alloy/100",
+    "tungsten/100", 
+    "oxide/175",   
+    "carbide/125",
+
+	],
+	"category": "production",
+	//"research": "钨矿采掘场"
+}

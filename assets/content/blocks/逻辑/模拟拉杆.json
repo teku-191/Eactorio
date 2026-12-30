@@ -1,0 +1,26 @@
+{
+  "type": "LeverBlock",
+  "category": "logic",
+  "research": "switch"
+  "size": 1,
+  "health": 120,
+  "requirements": [
+    {"item": "lead", "amount": 15}    
+    {"item": "silicon", "amount": 5}
+  ],
+  "defaultMin": 0,
+  "defaultMax": 100,
+  "defaultStep": 1,
+  "defaultValue": 50,
+
+  "handleSprite": "模拟拉杆-把手",
+  "handleVertical": false,
+  "handleDistance": 0.25,  
+  "handleSmooth": false,
+  "discreteSlider": true,
+
+  "stepSound": "拉杆",
+  "centerSound": "拉杆回正",
+  "soundVolume": 0.4
+  
+}

@@ -1,0 +1,7 @@
+{
+//"allowRectanglePlacement":true,
+"requirements": [
+		"plastanium/8",
+		"metaglass/4",
+	],
+}

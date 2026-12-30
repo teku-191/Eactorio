@@ -1,0 +1,52 @@
+{
+	"type": "OmniCrafter",
+	"health": 540,
+    "outputItems": [ "beryllium/1" ],
+	"itemCapacity": 20,	
+	"liquidCapacity": 24,
+	"size": 3,
+	"hasLiquids": true,
+	"hasItems": true,
+	"ignoreItemFullness":false
+	"craftTime": 30,
+	"consumes": {
+	"power": 1,
+	"items": {
+		"items": [
+        "scrap/1"
+	]
+	},
+	"liquids":{
+	    "liquids":[
+	    "water/0.1"
+	]  
+	}
+	}, 
+	"randomItemCapacity": 40,
+    "randomResults": [
+    {"item": "graphite", "amount": 50}  
+    {"item": "copper", "amount": 30} 
+    {"item": "lead", "amount": 20}
+  ],
+	"drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "water"
+        },	
+        "DrawDefault"
+		]
+    },
+	"requirements": [
+	{ "item": "lead", "amount": 60 },
+	{ "item": "graphite", "amount": 45 },
+	{ "item": "beryllium", "amount": 40 },
+	],
+	"category": "crafting",
+	"research": "废料筛选机"
+}

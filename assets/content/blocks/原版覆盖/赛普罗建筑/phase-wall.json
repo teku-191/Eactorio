@@ -1,0 +1,7 @@
+{
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"	
+"requirements": [
+		"phase-fabric/3",
+	],
+}

@@ -1,0 +1,25 @@
+{
+	"type": "SolidPump",
+	"health": 90,
+	"size": 1,
+	"floating": true,
+	"hasPower": false,
+	//"hasLiquids": false,
+	//"hasItems": false,
+	"liquidCapacity": 10,	
+	//"itemCapacity": 20,	
+	//"itemUseTime":120
+	//"details":"",
+	"requirements": [
+	    "beryllium/15",    
+		"silicon/10",
+		"graphite/10",
+	],
+	"pumpAmount": 0.01,
+	"rotateSpeed": 0.5,
+	"result": "slag",
+	"baseEfficiency": 0.5,
+	"attribute": "slag",
+	"category": "production",
+	"research": "plasma-bore"
+}

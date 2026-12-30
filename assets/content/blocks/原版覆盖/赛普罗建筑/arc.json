@@ -1,0 +1,13 @@
+{
+"conductivePower":true
+"unitSort":"farthest"
+//"consumePower": 2,
+  "consumes": {
+    /*"coolant": {
+      "amount": 0.3 
+    },*/
+    "power": 1.5
+    //"powerBuffered": 450
+  }
+  "recoil": 0,
+}

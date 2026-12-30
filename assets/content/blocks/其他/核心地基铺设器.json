@@ -1,0 +1,29 @@
+{
+  "type": "TerrainReclaimer",
+  "size": 3,	
+  "health": 800,	
+  "requirements": [
+  {"item": "copper", "amount": 120},
+   {"item": "silicon", "amount": 80}
+   ],
+  "floor": "强化核心地板",
+  "skipLiquidFloors": true,
+  "oreColor": "f68021"
+  "minAreaSize": 3,
+  "maxAreaSize": 7,
+  "defaultAreaSize": 5,
+  "itemCosts": [
+	"copper/950",
+	"titanium/650",
+	"thorium/450",
+  ],
+ /* "liquidCosts": [
+  {"liquid": "water", "amount": 0.1}
+  ],*/
+  "category": "effect",
+  	"research": "core-foundation",
+  "startDelay": 120,
+  "rowDelay": 30,
+  "placeEffect": "placeBlock",
+  "placeSound": "blockPlace1"
+}

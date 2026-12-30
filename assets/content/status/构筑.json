@@ -1,0 +1,29 @@
+{
+	//"damage": 0.02,	
+	//每秒伤害
+	"healthMultiplier":1,
+	//生命值倍率
+	"speedMultiplier":1,
+	//移动速度倍率
+	"damageMultiplier": 1,
+	//伤害倍率
+	"reloadMultiplier": 1,
+	//开火速度倍率
+	"buildSpeedMultiplier":2
+	/*"opposites": [
+	    //互斥
+		"overdrive",
+		"overclock",
+	],*/
+
+	//反应伤害
+	/*"affinities": [
+	    //亲和
+		"burning",
+		"melting"
+	],*/
+	//"effect":"steam"
+	//粒子效果	
+	//"effectChance":0.2,
+	//效果产生概率
+}

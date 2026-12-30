@@ -1,0 +1,9 @@
+{
+"drillMultipliers": {
+        "sand": 3.5,  
+        "scrap": 2,       
+        "copper": 2,
+        "titanium": 2,       
+        "coal": 2,   
+    },
+}

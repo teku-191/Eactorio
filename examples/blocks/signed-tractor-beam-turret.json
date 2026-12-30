@@ -1,0 +1,18 @@
+{
+  // SignedTractorBeamTurret：原版差扰(parallax)炮塔的“带符号拉力”版本。
+  // force 与 scaledForce 先求和：和为正 -> 拉向炮塔；和为负 -> 推离炮塔；大小 = abs(和)。
+  // 例如 force: -16, scaledForce: -9 会稳定地推；force: 16, scaledForce: 9 会稳定地吸。
+  "type": "SignedTractorBeamTurret",
+  "category": "turret",
+  "size": 2,
+  "health": 600,
+  "requirements": [{"item": "lead", "amount": 40}, {"item": "silicon", "amount": 40}],
+  "range": 200,
+  "force": -16,                // 负数 = 推，正数 = 拉
+  "scaledForce": -9,           // 随距离缩放的力，与 force 同号
+  "reload": 60,
+  "rotateSpeed": 4,
+  "targetAir": true,
+  "targetGround": true,
+  "consumes": {"power": 1.5}
+}

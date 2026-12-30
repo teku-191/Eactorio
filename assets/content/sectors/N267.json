@@ -1,0 +1,27 @@
+{
+//一个挺不错的防守图，目前没想到开什么科技
+//游戏内显示的名称
+//"details":"苏醒没怎么在这里修建防线，从这里进攻E星应该会简单一些\n[red]强烈建议在赛普克尔使用行星际加速器装载资源发射核心到此区块，否则此区块难度极高！",
+//小字介绍
+//"description": "",
+//介绍
+"planet":"serpulo"//母星名字
+"sector":267//区块坐标
+//"alwaysUnlocked": true,  
+//始终解锁
+"difficulty":7//难度  
+"requireUnlock":false
+"captureWave":40//胜利波次  
+/*"research": {
+"root":true,
+"name": "伽马酱的复仇-第二阶段"
+"planet":"萨洛维拉"
+"objectives": [
+{
+"type": "SectorComplete",//占领地图
+"preset": "N27"
+},
+]
+},
+*/
+}

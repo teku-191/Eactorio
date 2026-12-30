@@ -1,0 +1,63 @@
+{
+  "lowHealthPercent": 15,
+  //残血切换贴图的阈值(百分比，填100为100%)
+  "idleSeconds": 15,
+  //闲置多少秒后切换待机贴图
+  "attackHoldSeconds": 1,
+  //攻击结束后攻击贴图还持续多少s
+  "idleMoveThreshold": 0.25,
+  "lowHealthSuffix": "hurt",
+  //残血贴图
+  "idleSuffix": "idle",
+  //待机贴图
+  "attackSuffix": "attack"  
+  //攻击贴图
+  //"miningSuffix": "mining",
+  //采矿贴图
+  //"buildingSuffix": "building",
+  //建造贴图
+  "clickSuffix": "click",
+  //默认状态下被点击的贴图
+  "clickIdleSuffix": "click-idle",
+  //待机状态下被点击的贴图
+  "clickDuration": 2,  
+  //被点击后的贴图持续时间
+  "damagedHoldSeconds": 3,
+  //受伤状态检测时间，如果在进入受伤状态后，经过此时间(s)后仍未再次受到攻击，则结束受伤状态
+  "switchTexts": ["唔…？"],
+  //切换操控单位时的碎碎念
+  "attackTexts": ["你坏！", "唔哇！" ,"打你！"],
+  //攻击时的碎碎念
+  "lowHealthTexts": ["呃呜……",""],
+  //残血时的碎碎念
+  "damagedTexts": ["痛……", "呜……"],
+  //受伤时的碎碎念
+  "miningTexts": [],
+  //采矿时的碎碎念
+  "buildingTexts": [],
+  //建造时的碎碎念
+  "idleTexts": ["#哈欠声","困……","Zzz"],
+  //待机时的碎碎念
+  "clickTexts": ["摸摸！","想要……摸摸！"],
+  //默认状态下被戳的碎碎念
+  "clickIdleTexts": ["嗯——是摸摸！"],
+  //待机状态下被戳的碎碎念
+  "pickupTexts": [],
+  //拾取载荷时的碎碎念
+  "switchShake": 0,
+  "attackShake": 0,
+  "lowHealthShake": 0,
+  "damagedShake": 0,
+  "miningShake": 0,
+  "buildingShake": 0,
+  "idleShake": 0,
+  "clickShake": 0,
+  "clickIdleShake": 0,
+  "pickupShake": 0
+  //这种碎碎念文字的振动效果
+  "variants": [
+  //立绘变体，用于有多个立绘的情况，双击即可切换立绘，里面写字符串，加载要在变体贴图的文件名中加入对应字符串的名字，如：gamma-我是字符串，如果变体有不同状态，那么只需要在后面写上对应的后缀即可
+ // "芙兰朵露"
+  
+  ]
+}

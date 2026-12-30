@@ -1,0 +1,55 @@
+{
+"type": "UnitAssembler",
+"buildVisibility":"editorOnly"
+"category": "units",
+"requirements": [
+{ "item": "plastanium", "amount": 800 },
+{ "item": "surge-alloy", "amount": 700 },
+{ "item": "tungsten", "amount": 500 },
+{ "item": "titanium", "amount": 1200 },
+{ "item": "silicon", "amount": 1000 },
+{ "item": "thorium", "amount": 800 }
+],
+"regionSuffix": "-dark",
+"research": {
+"parent": "常规空艇组装厂"
+"objectives": [	
+				"ship-assembler"
+        ]
+}
+"size": 5,
+"plans": [
+{
+"unit": "quad",
+"time": 3600,
+"requirements": [
+"poly/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "oct",
+"time": 7200,
+"requirements": [
+"mega/2",
+"mono/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 17,
+"consumes": {
+"power": 32,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1.1"
+	]  
+}
+}
+}

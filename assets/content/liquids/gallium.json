@@ -1,0 +1,8 @@
+{
+	"hidden":false	
+	"research": "arkycite" 
+    "heatCapacity": 1.35,
+    "coolant":true
+    "StatusEffect":"脆化"
+    "moveThroughBlocks":true
+}

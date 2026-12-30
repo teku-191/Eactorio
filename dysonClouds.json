@@ -1,0 +1,209 @@
+{
+  //戴森云层配置. 删掉本文件即完全关闭. 字段说明见 momijiLib.planet.DysonCloudMesh / DysonCloudSetup. 本配置通用，任何星球的配置都可以写在这里
+  "layers": [
+    {
+      "planet": "sun",
+      //目标星球，可支持模组
+      "divisions": 6,
+      //精细度
+      "spacing": 2,
+      //间距
+      "seed": 0,
+      //生成种子
+      "invert": true,
+      //是否反转填充与空缺
+      "inset": 0.5,
+      //
+      "height": 0.3,
+      //球面距离行星半径的距离，建议高于云层
+      "color": "3f6f86",
+      //正面颜色
+      "colorJitter": 0.25,
+      //颜色亮度随机
+      "speed": 0.8,
+      //转速
+      "emissive": 0,
+      //额外发光强度
+      "showBack": true,
+      //反面可见
+      "backColor": "ff7a38",
+      //反面颜色
+      "seeThrough": false,
+      //反面是否可以透过星球本身看到，不建议开
+      "backAlpha": 1,
+      //反面不透明度
+      "noise": true,
+      //是否使用额外噪声
+      "noiseFill": false,
+      //噪声行为，false时空缺，true时填充
+      "noiseThreshold": 0.55,
+      //噪声阈值，低于此值的噪声会被过滤，高于此值的则被应用
+      "noiseOctaves": 3,
+      //噪声八度
+      "noisePersistence": 0.5,
+      //噪声持久性
+      "noiseScale": 2,
+      //噪声规模
+      "noiseSeed": 0,
+      //噪声种子
+      "replaceVanilla": false,
+      //替换云层
+      "hideInMap": false
+      //在选择战役地图时隐藏
+    }
+    {
+"planet": "sun",
+"divisions": 4,
+"spacing": 3,
+"seed": 21,
+"invert": false,
+"inset": 0.15,
+"height": 0.25,
+"color": "3f6f86",
+"colorJitter": 0.12,
+"speed": -0.7,
+"emissive": 0,
+"showBack": true,
+"backColor": "ffc64c",
+"seeThrough": false,
+"backAlpha": 1,
+"noise": true,
+"noiseFill": true,
+"noiseThreshold": 0.6,
+"noiseOctaves": 3,
+"noisePersistence": 0.5,
+"noiseScale": 8,
+"noiseSeed": 2,
+"replaceVanilla": false,
+"hideInMap": false
+}    
+{
+      "planet": "灵乌路空",
+      //目标星球，可支持模组
+      "divisions": 6,
+      //精细度
+      "spacing": 2,
+      //间距
+      "seed": 0,
+      //生成种子
+      "invert": true,
+      //是否反转填充与空缺
+      "inset": 0.5,
+      //
+      "height": 0.3,
+      //球面距离行星半径的距离，建议高于云层
+      "color": "3f6f86",
+      //正面颜色
+      "colorJitter": 0.25,
+      //颜色亮度随机
+      "speed": 0.8,
+      //转速
+      "emissive": 0,
+      //额外发光强度
+      "showBack": true,
+      //反面可见
+      "backColor": "f46939",
+      //反面颜色
+      "seeThrough": false,
+      //反面是否可以透过星球本身看到，不建议开
+      "backAlpha": 1,
+      //反面不透明度
+      "noise": true,
+      //是否使用额外噪声
+      "noiseFill": false,
+      //噪声行为，false时空缺，true时填充
+      "noiseThreshold": 0.55,
+      //噪声阈值，低于此值的噪声会被过滤，高于此值的则被应用
+      "noiseOctaves": 3,
+      //噪声八度
+      "noisePersistence": 0.5,
+      //噪声持久性
+      "noiseScale": 2,
+      //噪声规模
+      "noiseSeed": 0,
+      //噪声种子
+      "replaceVanilla": false,
+      //替换云层
+      "hideInMap": false
+      //在选择战役地图时隐藏
+    }
+    {
+"planet": "灵乌路空",
+"divisions": 4,
+"spacing": 3,
+"seed": 21,
+"invert": false,
+"inset": 0.15,
+"height": 0.25,
+"color": "3f6f86",
+"colorJitter": 0.12,
+"speed": -0.7,
+"emissive": 0,
+"showBack": true,
+"backColor": "f4c192",
+"seeThrough": false,
+"backAlpha": 1,
+"noise": true,
+"noiseFill": true,
+"noiseThreshold": 0.6,
+"noiseOctaves": 3,
+"noisePersistence": 0.5,
+"noiseScale": 8,
+"noiseSeed": 2,
+"replaceVanilla": false,
+"hideInMap": false
+}
+   {
+      "planet": "A-艾尔洛斯",
+      "divisions": 5,
+      "spacing": 2,
+      "seed": 0,
+      "invert": true,
+      "inset": 0.5,
+      "height": 0.3,
+      "color": "8ca9e8",
+      "colorJitter": 0.25,
+      "speed": 0.4,
+      "emissive": 0,
+      "showBack": true,
+      "backColor": "4a4b53",
+      "seeThrough": false,
+      "backAlpha": 1,
+      "noise": true,
+      "noiseFill": false,
+      "noiseThreshold": 0.2,
+      "noiseOctaves": 3,
+      "noisePersistence": 0.5,
+      "noiseScale": 2.4,
+      "noiseSeed": 1,
+      "replaceVanilla": false,
+      "hideInMap": false
+    }
+    {
+      "planet": "A-艾尔洛斯",
+      "divisions": 5,
+      "spacing": 2,
+      "seed": 0,
+      "invert": true,
+      "inset": 0.5,
+      "height": 0.35,
+      "color": "8ca9e8",
+      "colorJitter": 0.35,
+      "speed": -0.4,
+      "emissive": 0,
+      "showBack": true,
+      "backColor": "4a4b53",
+      "seeThrough": false,
+      "backAlpha": 1,
+      "noise": true,
+      "noiseFill": false,
+      "noiseThreshold": 0.2,
+      "noiseOctaves": 3,
+      "noisePersistence": 0.5,
+      "noiseScale": 2.4,
+      "noiseSeed": 5,
+      "replaceVanilla": false,
+      "hideInMap": false
+    }
+  ]
+}

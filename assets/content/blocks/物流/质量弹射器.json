@@ -1,0 +1,35 @@
+{
+  "type": "MassDriver",
+  "health": 240,
+  "minDistribute":5
+  "itemCapacity": 10,
+  "reload": 30,
+  "range": 64,
+  "size": 1,
+  "recoilTime": 15,
+  "recoil": 0.2,
+  "shake":0.1
+  "knockback":0.25
+  "shootEffect":"none"
+  "shootSound":"shootArtillerySmall"
+  "consumes": {
+    "power": 2
+  },
+  "requirements": [    
+  {"item": "plastanium", "amount": 20},
+    {"item": "silicon", "amount": 60},
+    {"item": "thorium", "amount": 50}
+    {"item": "surge-alloy", "amount": 10}
+
+  ],  
+  "bullet": {
+  //"type":"BasicBulletType"
+"speed":0.25
+//"damage":2
+"width": 4,
+"height": 6,
+//"lifetime": 60,
+}
+  "category": "distribution",
+  "research": "mass-driver"
+}

@@ -1,0 +1,75 @@
+"envDisabled":0
+"envEnabled":-1
+"boostMultiplier":2.5
+"mineTier":3
+"abilities": [
+{
+"type": "ShieldRegenFieldAbility"
+"amount":20
+"max":80
+"reload":240
+"range":60
+}
+]
+"weapons":[
+/*{
+"type":"PointDefenseWeapon"
+"name":"poly-weapon"
+"x": 3
+"y": 0
+"reload": 5
+"mirror": true,
+"targetInterval": 10
+"targetSwitchInterval": 10
+"rotate": true,
+//"rotationLimit":60,
+"rotateSpeed":10,
+"bullet":{
+"shootEffect": "sparkShoot"
+"hitEffect":"pointHit"
+"maxRange": 48
+"damage": 15
+}
+}*/
+{
+"name":"heal-shotgun-weapon"
+"top": false,
+"x": 5,
+"shake": 2.2,
+"y": 0.5,
+"shootY": 2.5,
+"reload": 36,
+"inaccuracy": 35,
+"ejectEffect": "none",
+"recoil": 2.5,
+"shootSound": "shootPulsar",
+"shoot":{
+"shots": 5,
+"shotDelay": 0.5,
+}
+"bullet": {
+"type":"LightningBulletType"
+"lightningColor": "98ffa9",
+"hitColor": "98ffa9",
+"damage": 15,
+"lightningLength": 10,
+"lightningLengthRand": 9,
+"shootEffect": "shootHeal",
+//Does not actually do anything, Just here to make stats work
+"healPercent": 4,
+"lightningType": {
+"type":"BulletType"
+"speed":0.0001
+"damage":0
+"lifetime": 10,
+"hitEffect": "hitLancer",
+"despawnEffect": "none",
+"status": "electrified",
+"statusDuration": 60,
+"hittable": false,
+"healPercent": 1.6,
+"collidesTeam": true,
+}
+}
+}
+]

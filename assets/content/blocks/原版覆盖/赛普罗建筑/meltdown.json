@@ -1,0 +1,19 @@
+{
+"range":220
+"conductivePower":true
+"rotateSpeed":3.5
+"shootType": {
+"type": "ContinuousLaserBulletType",
+"damage": 90,
+"length": 220,
+"hitEffect": "hitMeltdown",
+"hitColor": "ffb35c",
+"status": "melting",
+"drawSize": 420,
+"timescaleDamage": true,
+"incendChance": 0.4,
+"incendSpread": 5,
+"incendAmount": 1,
+"ammoMultiplier": 1
+}
+}

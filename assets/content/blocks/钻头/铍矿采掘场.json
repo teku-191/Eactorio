@@ -1,0 +1,57 @@
+{
+	"type": "AttributeCrafter",
+	"health": 840,
+	"attribute": "beryllium",
+    //"minEfficiency": 8,
+    "baseEfficiency": 0.25,
+    "displayEfficiency": true,
+	"maxBoost":50 	
+	"outputScale":0.5
+    "outputItems": ["beryllium/4","sand/2"]
+	"itemCapacity": 24,
+	"size": 4,
+	"craftEffect": "smeltsmoke",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      "DrawDefault"
+      /*{
+        "type": "DrawBlurSpin",
+        "suffix": "-r",
+        "rotateSpeed": 1
+      },*/
+      {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 1
+	  },
+      {
+        "type": "DrawRegion",
+        "suffix": "-t"
+      },
+    ]
+  },
+	"hasItems": true,
+	"hasLiquids": false,
+	"outputsLiquid": true,
+	"hasPower": true,  
+	//"craftEffect": "turbinegenerate",
+	//"craftEffect": "generatespark",
+	"updateEffect": "pulverizeSmall",
+	"craftTime": 120,
+	"consumes": {
+		"power": 2.5,
+	}
+	    
+
+	"requirements": [
+    "graphite/30",
+    "silicon/45",   
+    "titanium/65",
+    "beryllium/45",   
+    "oxide/25",
+	],
+	"category": "production",
+	"research": "laser-drill"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "LinkedBlock",
+  "buildVisibility":"unstable"
+  //不稳定的开发内容，需开启开发者选项中的"启用不稳定的内容"选项才能正常使用  
+  "itemCapacity": 80,
+  "autotile": true,
+  //是否启用自动拼接
+  "teamAutotile": true,
+  //是否为team贴图启用自动拼接
+  "autotileByGroup": true,
+  //是否使自动拼接只链接组内的方块
+  "linkLimit": 16,
+  //链接上限
+  "coreLink": false
+  //是否能够链接到核心
+  "drawTeamOverlay":false
+  //原版字段-是否启用队伍角标绘制	
+  "itemCapacity": 150,	
+  "liquidCapacity": 0,	
+  "category": "effect"	
+  "requirements":[
+    "tungsten/80",
+	"surge-alloy/15",
+	"plastanium/20",
+		],
+}

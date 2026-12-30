@@ -1,0 +1,12 @@
+{
+	"cost":1,
+	"color": "ffbdd4",
+	//"alwaysUnlocked":true,   
+	"hardness":1,	
+	"hidden":true  
+	"healthScaling": 1,
+	"radioactivity": 0,
+	"explosiveness": 7.5,
+	"flammability": 7.5, 
+	"research": "ozone"
+}

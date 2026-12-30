@@ -1,0 +1,220 @@
+{
+"ammoTypes":{
+"copper":{
+"type":"BasicBulletType"
+"speed": 2.5,
+"damage": 15,
+"width": 7,
+"height": 9,
+"lifetime": 76,
+"ammoMultiplier": 5,
+"armorMultiplier": 1.5,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"hitColor": "d39169",
+"backColor": "d39169",
+"trailColor": "d39169",
+"frontColor": "eac1a8",
+"unitSort":"leastArmor"
+},
+"graphite":{
+"type":"BasicBulletType"
+"speed": 3.5,
+"damage": 31,
+"width": 9,
+"height": 12,
+"ammoMultiplier": 4,
+"lifetime": 62
+"reloadMultiplier": 0.8,
+"rangeChange": 24
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"hitColor": "7d89d8",
+"backColor": "7d89d8",
+"trailColor": "7d89d8",
+"frontColor": "dae1ee",
+},
+"pyratite":{
+"type":"BasicBulletType"
+"speed": 3.2,
+"damage": 26,
+"width": 10,
+"height": 12,
+"frontColor": "f8ad42",
+"hitColor": "f8ad42",
+"backColor": "f68021",
+"status": "burning",
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+"fireHit",
+],
+}, 
+"ammoMultiplier": 5,
+"splashDamage": 20,
+"splashDamageRadius": 22,
+"makeFire": true,
+"lifetime": 60,
+},
+"silicon":{
+"type":"BasicBulletType"
+"speed": 3,
+"damage": 23,
+"width": 8,
+"height": 10,
+"homingPower": 0.2,
+"reloadMultiplier": 1.5,
+"ammoMultiplier": 5,
+"lifetime": 64,
+"trailLength": 5,
+"trailWidth": 1.5,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"hitColor": "707594",
+"backColor": "707594",
+"trailColor": "707594",
+"frontColor": "999ba0",
+},
+"thorium":{
+"type":"BasicBulletType"
+"speed": 10,
+"damage": 49,
+"width": 8,
+"height": 13,
+"shootEffect": "shootBig",
+"smokeEffect": "shootBigSmoke",
+"ammoMultiplier": 2,
+"lifetime": 19,
+"armorMultiplier": 0.8,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"backColor": "f595be",
+"hitColor": "f595be",
+"trailColor": "f595be",
+"frontColor": "ffffff",
+"unitSort":"mostArmor"
+}
+"beryllium":{
+"type":"BasicBulletType"
+"speed": 3.5,
+"damage": 21,
+"width": 8,
+"height": 10,
+//"shootEffect": "shootBig",
+//"smokeEffect": "shootBigSmoke",
+"ammoMultiplier": 3,
+"lifetime": 55,
+"armorMultiplier": 0.9,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"hitColor": "92dd7e",
+"backColor": "92dd7e",
+"trailColor": "92dd7e",
+"frontColor": "b1ed9f",  
+"pierceCap":2,
+"piercetrue": true,
+"pierceBuilding": true,
+}
+"tungsten":{
+"type":"BasicBulletType"
+"speed": 4.25,
+"damage": 29,
+"width": 8,
+"height": 10,
+//"shootEffect": "shootBig",
+//"smokeEffect": "shootBigSmoke",
+"ammoMultiplier": 3,
+"lifetime": 63,
+"armorMultiplier": 0.75,
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"rangeChange": 32,
+"hitColor": "a0b0c8",
+"backColor":"a0b0c8",
+"trailColor": "a0b0c8",
+"frontColor": "ffffff",
+"pierceCap":3,
+"piercetrue": true,
+"pierceBuilding": true,
+}
+"carbide":{
+"type":"BasicBulletType"
+"unitSort":"mostArmor"
+"speed": 6,
+"damage": 86,
+"width": 8,
+"height": 13,
+//"shootEffect": "shootBig",
+//"smokeEffect": "shootBigSmoke",
+"ammoMultiplier": 3,
+"lifetime": 39.7,
+//"armorMultiplier": 0.65,
+"pierceArmor":true
+"hitEffect": "hitBulletColor",
+"despawnEffect": "hitBulletColor",
+"rangeChange": 48,
+"hitColor": "ab8ec5",
+"backColor": "ab8ec5",
+"trailColor": "ab8ec5",
+"frontColor": "ffffff",
+"pierceCap":4,
+"piercetrue": true,
+"reloadMultiplier": 0.2,
+"rangeChange": 48
+"buildingDamageMultiplier": 0.3,
+"fragBullets": 3,
+"fragRandomSpread": 0,
+"fragSpread": 25,
+"fragVelocityMin": 1,
+"fragBullet":{
+"type":"BasicBulletType"
+"speed": 4.5,
+"damage": 47,
+"lifetime": 11,
+"width": 8,
+"height": 10,
+"hitSize": 7,
+//"shootEffect": sfe,
+"ammoMultiplier": 1,
+"reloadMultiplier": 1,
+"pierceCap": 2,
+"pierce": true,
+"pierceBuilding": true,
+"hitColor": "ab8ec5",
+"backColor": "ab8ec5",
+"trailColor": "ab8ec5",
+"frontColor": "ffffff",
+"hitEffect": "hitBulletColor"
+"despawnEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.2,
+"pierceArmor":true
+}
+}
+"spore-pod":{
+"type":"BasicBulletType"
+"speed": 1.6,
+"damage": 1.5,
+"width": 10,
+"height": 12,
+"frontColor": "9e78dc",
+"hitColor": "9e78dc",
+"backColor": "7457ce",
+"status": "tarred",
+"hitEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+"fireHit",
+],
+}, 
+//"ammoMultiplier": 3,
+"splashDamage": 1.5,
+"splashDamageRadius": 22,
+"makeFire": true,
+"lifetime": 120,
+"reloadMultiplier": 5,
+"ammoMultiplier": 10,
+},
+}
+}

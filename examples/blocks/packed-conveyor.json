@@ -1,0 +1,23 @@
+{
+  // PackedConveyor 可被 JSON 定义的打包传送带：继承原版 StackConveyor，
+  // 建筑类换成 HandshakeConveyorBuild（与 StackConveyorJunction 按方向握手的新协议）。
+  // 字段与原版打包带一致：speed / recharge / itemCapacity / outputRouter / ...
+  // 吞吐(件/秒) ≈ itemCapacity × 60 ÷ (recharge / speed)；原版塑钢速度 4/60、recharge 2、容量 10 → 约 20 件/秒。
+  "type": "PackedConveyor",
+  "category": "distribution",
+  "size": 1,
+  "health": 110,
+  "alwaysUnlocked": true,
+  "speed": 0.08,
+  "recharge": 2,
+  "itemCapacity": 10,
+  "outputRouter": true,
+  "requirements": [
+    {"item": "plastanium", "amount": 1},
+    {"item": "silicon", "amount": 1},
+    {"item": "graphite", "amount": 1}
+  ],
+  // ---- MomijiLib 新增字段（拖动放置时自动替换） ----
+  "junctionReplacement": "stack-junction", // 拖过另一条打包带时自动替换为交叉器（按内容名）
+  "bridgeReplacement": null                // 可选：需要跨越时替换的桥（支持 ItemBridge / DirectionBridge）
+}

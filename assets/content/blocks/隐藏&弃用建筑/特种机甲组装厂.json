@@ -1,0 +1,56 @@
+{
+"type": "UnitAssembler",
+"category": "units","buildVisibility":"editorOnly"
+"requirements": [
+{ "item": "carbide", "amount": 800 },
+{ "item": "surge-alloy", "amount": 800 },
+{ "item": "phase-fabric", "amount": 400 },
+{ "item": "beryllium", "amount": 1000 },
+{ "item": "silicon", "amount": 1700 },
+{ "item": "thorium", "amount": 900 }
+{ "item": "fissile-matter", "amount": 100 }
+],
+"regionSuffix": "-dark",
+"research": {
+"parent": "常规机甲组装厂"
+"objectives": [	
+			"mech-assembler"	
+				"tank-assembler"
+        ]
+}
+"size": 5,
+"plans": [
+{
+"unit": "arkyid",
+"time": 1800,
+"requirements": [
+"atrax/4",
+"ei-core-硅块/2",
+"ei-core-塑钢块/1",
+"ei-core-钛块/2"
+]
+},
+{
+"unit": "toxopid",
+"time": 5400,
+"requirements": [
+"spiroct/4",
+"parallax/4",
+"ei-core-硅块/4",
+"ei-core-塑钢块/4",
+"ei-core-相位块/1",
+"ei-core-钛块/2",
+"ei-core-合金块/1"
+]
+}
+],
+"areaSize": 13,
+"consumes": {
+"power": 32,
+	"liquids":{
+	    "liquids":[
+	    "cryofluid/1"
+	]  
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+	"type": "SolidPump",
+	"health": 90,
+	"size": 1, 
+	"floating": true,
+	"hasPower": false,
+	"hasLiquids": true,
+	"liquidCapacity": 10,
+	//"craftTime": 60,
+	//"details":"",
+	"requirements": [
+		"lead/10",
+		"graphite/2",
+		"copper/12"	
+	],
+	"pumpAmount": 0.016666667,
+	"rotateSpeed": 0.5,
+	"result": "water",
+	"baseEfficiency": 1,
+	"attribute": "water",
+	"category": "production",
+	"research": {
+		"parent": "mechanical-drill",
+		"objectives": [
+			{
+				"type": "OnSector",
+				"preset": "frozenForest"
+			},
+		]
+}
+}

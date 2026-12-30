@@ -1,0 +1,50 @@
+{
+  "armor": -5,
+  "type": "Wall",
+  "health": 300,	
+  "buildVisibility":"menuSandboxOnly"
+  //新增的建筑可见性字段，此字段会让建筑在非沙盒或地图编辑器下不显示在右下角建筑栏
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "spore-pod/500"
+  ],
+  "category": "defense",  
+  "destroyBullet":{
+    "type":"ArtilleryBulletType"   
+    "speed": 0,
+   "lifetime":0,
+   "hitEffect":{
+    "type":"MultiEffect"
+    "effects": [
+      "titanExplosionLarge",
+      "titanSmokeLarge",
+      "smokeAoeCloud",
+      ],
+    },
+"makeFire": true,	
+"incendAmount": 640,
+"incendSpread": 125,
+"incendChance": 1,
+"status": "burning",
+"statusDuration": 600, 
+"despawnEffect": "none",
+"knockback": 1.2,
+"splashDamageRadius": 125,
+"splashDamage": 843,
+"scaledSplashDamage": true,
+"backColor": "f8ad42",
+"hitColor": "f8ad42",
+"trailColor": "f8ad42",
+"frontColor": "ffffff",
+"hitSound": "titanExplosion",
+"despawnShake": 7,
+"shootEffect": "shootTitan",
+"smokeEffect": "shootSmokeTitan",
+"puddles": 80,
+"puddleRange":125
+"puddleAmount":600,
+"puddleLiquid": "oil",
+},
+
+}

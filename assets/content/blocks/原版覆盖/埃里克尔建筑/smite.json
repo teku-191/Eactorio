@@ -1,0 +1,336 @@
+"coolantMultiplier":4
+"ammoTypes":{
+"surge-alloy":{
+"unitSort":"grouped"
+"type":"BasicBulletType"
+"damage": 247.5,
+"speed": 5,
+"sprite": "large-orb",
+"width": 17,
+"height": 21,
+"hitSize": 8,
+"lifetime": 60,
+"shootEffect":{
+"type":"MultiEffect"
+"effects": [
+"shootTitan",
+"colorSparkBig",
+{
+"type":"WaveEffect"
+"colorFrom": "ffd37f",
+"colorTo": "ffd37f",
+"lifetime": 12,
+"sizeTo": 20,
+"strokeFrom": 3,
+"strokeTo": 0.3,
+},
+],
+},
+"smokeEffect": "shootSmokeSmite",
+"ammoMultiplier": 1,
+"pierceCap": 4,
+"pierce": true,
+"pierceBuilding": true,
+"hitColor": "ffd37f",
+"backColor": "ffd37f",
+"trailColor": "ffd37f",
+"frontColor": "ffffff",
+"trailWidth": 2.8,
+"trailLength": 9,
+"hitEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.3,
+"despawnEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+{
+"type":"WaveEffect"
+"sizeTo": 30,
+"colorFrom": "ffd37f",
+"colorTo": "ffd37f",
+"lifetime": 12,
+},
+],
+},
+"trailRotation": true,
+"trailEffect": "disperseTrail",
+"trailInterval": 3,
+"intervalBullet":{
+"type":"LightningBulletType"
+"damage": 30,
+"collidesAir": false,
+"ammoMultiplier": 1,
+"lightningColor": "ffd37f",
+"lightningLength": 5,
+"lightningLengthRand": 10,
+//for visual stats only.
+"buildingDamageMultiplier": 0.25,
+"lightningType":{
+"type":"BulletType"
+"damage": 12,
+"speed": 0.0001,
+"lifetime": 1,
+"hitEffect": "hitLancer",
+"despawnEffect": "none",
+"status": "shocked",
+"hittable": false,
+"lightColor": "ffffff",
+"buildingDamageMultiplier": 0.25,
+}
+}
+"bulletInterval": 3,
+}
+"phase-fabric":{
+"type":"ShieldMultBasicBulletType"
+"unitSort":"mostShield"
+"damage": 128,
+"speed": 10,
+"sprite": "large-orb",
+"width": 17,
+"height": 21,
+"hitSize": 8,
+"lifetime": 32,
+"shootEffect":{
+"type":"MultiEffect"
+"effects": [
+"shootTitan",
+"colorSparkBig",
+{
+"type":"WaveEffect"
+"colorFrom": "ffd37f",
+"colorTo": "f4ba6e",
+"lifetime": 12,
+"sizeTo": 20,
+"strokeFrom": 3,
+"strokeTo": 0.3,
+},
+],
+},
+"smokeEffect": "shootSmokeSmite",
+"ammoMultiplier": 3,
+//"pierceCap": 4,
+"pierce": true,
+"pierceBuilding": true,
+"hitColor": "f4ba6e",
+"backColor": "f4ba6e",
+"trailColor": "f4ba6e",
+"frontColor": "ffffff",
+"trailWidth": 2.8,
+"trailLength": 9,
+"hitEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.3,
+"despawnEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+{
+"type":"WaveEffect"
+"sizeTo": 30,
+"colorFrom": "f4ba6e",
+"colorTo": "f4ba6e",
+"lifetime": 12,
+},
+],
+},
+"trailRotation": true,
+"trailEffect": "disperseTrail",
+"trailInterval": 3,
+"bulletInterval": 3,
+"shieldDamageMultiplier":5
+//护盾伤害乘数
+"reflectable":false
+//是否可被反弹
+"absorbable":false
+//是否可被护盾吸收
+"hittable":false
+//是否能被点防御拦截  
+"rangeChange":20
+}
+"fissile-matter":{
+"type":"ShieldMultBasicBulletType"
+"unitSort":"strongest"
+"damage": 1290,
+"speed": 15,
+"sprite": "large-orb",
+"width": 17,
+"height": 21,
+"hitSize": 8,
+"lifetime": 14.8,
+"reloadMultiplier": 0.25,
+"status": "辐照",
+"statusDuration": 300, 
+"shootEffect":{
+"type":"MultiEffect"
+"effects": [
+"shootTitan",
+"colorSparkBig",
+{
+"type":"WaveEffect"
+"colorFrom": "5e988f",
+"colorTo": "ffffff",
+"lifetime": 12,
+"sizeTo": 20,
+"strokeFrom": 3,
+"strokeTo": 0.3,
+},
+],
+},
+"smokeEffect": "shootSmokeSmite",
+"ammoMultiplier": 1,
+"pierceCap": 2,
+"pierce": true,
+"pierceBuilding": true,
+"hitColor": "5e988f",
+"backColor": "5e988f",
+"trailColor": "5e988f",
+"frontColor": "ffffff",
+"trailWidth": 2.8,
+"trailLength": 9,
+"hitEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.1,
+"despawnEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+{
+"type":"WaveEffect"
+"sizeTo": 30,
+"colorFrom": "5e988f",
+"colorTo": "5e988f",
+"lifetime": 12,
+},
+],
+},
+"trailRotation": true,
+"trailEffect": "disperseTrail",
+"trailInterval": 3,
+"bulletInterval": 3,
+"shieldDamageMultiplier":0.01
+"rangeChange":-80
+}
+"silicon":{
+"type":"BasicBulletType"
+"damage": 90,
+"speed": 8,
+//"sprite": "large-orb",
+"homingPower": 0.25
+"width": 10,
+"height": 14,
+"hitSize": 8,
+"lifetime": 37.5,
+"reloadMultiplier": 1.5,
+"shootEffect":{
+"type":"MultiEffect"
+"effects": [
+"shootTitan",
+"colorSparkBig",
+{
+"type":"WaveEffect"
+"colorFrom": "7d89d8",
+"colorTo": "dae1ee",
+"lifetime": 12,
+"sizeTo": 20,
+"strokeFrom": 3,
+"strokeTo": 0.3,
+},
+],
+},
+"smokeEffect": "shootSmokeSmite",
+"ammoMultiplier": 2,
+//"pierceCap": 2,
+//"pierce": true,
+//"pierceBuilding": true,
+"hitColor": "7d89d8",
+"backColor": "7d89d8",
+"trailColor": "7d89d8",
+"frontColor": "dae1ee",
+"trailWidth": 2.8,
+"trailLength": 9,
+"hitEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.3,
+"despawnEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+{
+"type":"WaveEffect"
+"sizeTo": 30,
+"colorFrom": "7d89d8",
+"colorTo": "7d89d8",
+"lifetime": 12,
+},
+],
+},
+"trailRotation": true,
+"trailEffect": "disperseTrail",
+"trailInterval": 3,
+"bulletInterval": 3,
+//"shieldDamageMultiplier":0.5
+//"rangeChange":-150
+}
+"tungsten":{
+"type":"BasicBulletType"
+"unitSort":"mostArmor"
+"damage": 60,
+"speed": 8,
+//"sprite": "large-orb",
+//"homingPower": 0.25
+"width": 10,
+"height": 14,
+"hitSize": 8,
+"lifetime": 56.25,
+"reloadMultiplier": 1,
+"shootEffect":{
+"type":"MultiEffect"
+"effects": [
+"shootTitan",
+"colorSparkBig",
+{
+"type":"WaveEffect"
+"colorFrom": "a0b0c8",
+"colorTo": "ffffff",
+"lifetime": 12,
+"sizeTo": 20,
+"strokeFrom": 3,
+"strokeTo": 0.3,
+},
+],
+},
+"smokeEffect": "shootSmokeSmite",
+"ammoMultiplier": 3,
+//"pierceCap": 2,
+//"pierce": true,
+//"pierceBuilding": true,
+"hitColor": "a0b0c8",
+"backColor": "a0b0c8",
+"trailColor": "a0b0c8",
+"frontColor": "ffffff",
+"trailWidth": 2.8,
+"trailLength": 9,
+"hitEffect": "hitBulletColor",
+"buildingDamageMultiplier": 0.3,
+"despawnEffect":{
+"type":"MultiEffect"
+"effects": [
+"hitBulletColor",
+{
+"type":"WaveEffect"
+"sizeTo": 30,
+"colorFrom": "a0b0c8",
+"colorTo": "a0b0c8",
+"lifetime": 12,
+},
+],
+},
+"trailRotation": true,
+"trailEffect": "disperseTrail",
+"trailInterval": 3,
+"bulletInterval": 3,
+//"shieldDamageMultiplier":0.5
+"rangeChange":150
+"pierceCap":3,
+"piercetrue": true,
+"pierceBuilding":true
+"pierceArmor":true
+}
+}

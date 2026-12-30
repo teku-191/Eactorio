@@ -1,0 +1,13 @@
+{
+  "type": "AutoDoor",
+  "allowRectanglePlacement":true,	
+  "category": "defense",
+  "requirements": [
+    { "item": "tungsten", "amount": 6 },
+    { "item": "silicon", "amount": 6 }
+  ],
+  "health": 700,
+  "armor": 14,
+  "size": 1
+  "research": "tungsten-wall-large"
+}

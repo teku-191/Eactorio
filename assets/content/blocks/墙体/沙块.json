@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+  "health": 8000,	
+    "armor": -15,
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "sand/500"
+  ],
+  "category": "defense",
+}

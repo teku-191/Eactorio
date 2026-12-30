@@ -1,0 +1,10 @@
+{
+//"alwaysUnlocked": true,
+//"allowRectanglePlacement":true,
+//"itemDrop":"copper"	
+"requirements": [
+		"scrap/27",
+	],
+"health": 4320,
+"armor":-50
+}

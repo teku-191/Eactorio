@@ -1,0 +1,48 @@
+{
+"armor":0
+"immunities":["melting","burning"]
+"parts":[
+	{
+	"type": "RegionPart",
+	"mirror": false,
+	"x": 0,
+	"y": 0,
+	"suffix": "-za",
+	"layer": 114,
+	"moveY": 0,
+	"moveX": 11,
+	"moveRot":0,
+	//"layerOffset": 1,
+	//"outline":false
+	//"drawRegion":false
+}
+{
+	"type": "RegionPart",
+	"mirror": false,
+	"x": 0,
+	"y": 0,
+	"suffix": "-k",
+	"layer": 114,
+	"moveY": 0,
+	"moveX": 18.5,
+	"moveRot":0,
+	//"layerOffset": 1,
+	//"outline":false
+	//"drawRegion":false
+}
+{
+	"type": "RegionPart",
+	"mirror": false,
+	"x": 0,
+	"y": 0,
+	"suffix": "-o",
+	"layer": 114,
+	"moveY": 0,
+	"moveX": 26,
+	"moveRot":0,
+	//"layerOffset": 1,
+	//"outline":false
+	//"drawRegion":false
+}
+]
+}

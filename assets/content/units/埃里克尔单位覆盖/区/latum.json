@@ -1,0 +1,18 @@
+{
+"template": "NeoplasmUnitType",
+"research":"renale"
+"health": 75000,
+"armor": 2,
+"hitSize": 48,
+"omniMovement": false,
+"rotateSpeed": 3,
+"segments": 4,
+"drawBody": false,
+"hidden": false,
+"crushDamage": 6,
+"controller": "CrawlOrbitAI",
+"targetAir": false,
+"segmentScl": 4,
+"segmentPhase": 5,
+"speed": 0.9,
+}

@@ -1,0 +1,42 @@
+{
+	"type": "Reconstructor",
+	"size":7,
+	"liquidCapacity":60,
+	"consumes": {
+		"power": 15,
+		"items": {
+			"items": [
+				"tungsten/450",
+				"beryllium/500",
+				"silicon/500",	
+				"graphite/300",
+				"thorium/100"
+			]
+		},
+		"liquid": "gallium/0.2"
+	},
+	"upgrades":[
+        ["precept","vanquish"],
+		["anthicus","tecta"], 
+		["obviate","quell"]
+	],
+	"constructTime": 1500,
+	"requirements": [
+		"graphite/1500",
+		"beryllium/1200",
+		"silicon/1750",
+		"carbide/800",	
+		"phase-fabric/500",
+	],
+	"category": "units",
+	"buildVisibility": "shown",
+	"research": {
+		"parent": "prime-refabricator",
+		"objectives": [
+			{
+				"type": "OnSector",
+				"preset": "origin"
+			}
+		]
+	}
+}

@@ -1,0 +1,8 @@
+{
+"conductivePower":true
+"tier": 5
+"drillMultipliers": {
+        "titanium": 2,      
+        "tungsten": 0.35,  
+    },
+}

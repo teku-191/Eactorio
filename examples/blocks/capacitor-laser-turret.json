@@ -1,0 +1,17 @@
+{
+  // CapacitorLaserTurret：带电容量的激光炮塔（CapacitorPowerTurret + 原版 LaserTurret 的持续光束逻辑）。
+  "type": "CapacitorLaserTurret",
+  "category": "turret",
+  "size": 3,
+  "health": 1800,
+  "requirements": [{"item": "tungsten", "amount": 80}, {"item": "silicon", "amount": 80}],
+  "reload": 90,
+  "range": 260,
+  "rotateSpeed": 3,
+  "shootType": {"type": "BasicBulletType", "damage": 30, "speed": 5, "lifetime": 40},
+  // ---- MomijiLib 字段 ----
+  "powerCapacity": -1,         // 同 CapacitorPowerTurret：-1 = 自动
+  "firingMoveFract": 0.25,     // 原版 LaserTurret 字段：开火时移动速度系数
+  "shootDuration": 100,        // 原版 LaserTurret 字段：持续光束时间
+  "consumes": {"power": 3}
+}

@@ -1,0 +1,29 @@
+{
+  // 戴森云层：放在模组根目录，没有该文件则不启用。layers[] 可写多项，按顺序叠加。
+  // 本库自带一份作用在 serpulo 上的示例；也可以直接写进星球 JSON 的 dyson 段（省略 planet）。
+  "layers": [
+    {
+      "planet": "serpulo",     // 目标星球名；同模组 JSON 星球可写短名，跨模组写完整名
+      "divisions": 5,          // 网格细分：3=272格, 4=812, 5=2432, 6=7292
+      "spacing": 3,            // 板片最小间距（图距离；越小越密、越慢）
+      "seed": 0,               // 起始相位
+      "invert": false,         // 反转初始格点语义（先于噪声计算）
+      "inset": 0.22,           // 每枚板片向内收缩比例
+      "height": 0.06,          // 抬到 radius * (1 + height)
+      "color": "8fe8ff",       // 板片基色
+      "colorJitter": 0.12,     // 每片亮度抖动（0~1）
+      "speed": 0.05,           // 整层自转速度
+      "emissive": 0,           // 自发光（0~1）
+      "showBack": true,        // 是否绘制背面
+      "backColor": "3f6f86",   // 背面颜色
+      "seeThrough": false,     // false = 物理遮挡；true = 透视（关深度 + 半透明）
+      "backAlpha": 0.45,       // 仅 seeThrough=true 生效
+      "noise": false,          // 是否启用噪声
+      "noiseFill": false,      // false = 挖空，true = 填满
+      "noiseThreshold": 0.55,  // 噪声阈值
+      "noiseOctaves": 3, "noisePersistence": 0.5, "noiseScale": 2.4, "noiseSeed": 0,
+      "replaceVanilla": false, // 去掉原版云层
+      "hideInMap": false       // 扇区地图（UI拉满）时隐藏
+    }
+  ]
+}

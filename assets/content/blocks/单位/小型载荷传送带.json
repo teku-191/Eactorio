@@ -1,0 +1,24 @@
+{
+	"type": "PayloadConveyor"
+	"health":80,
+	"size":1,
+"moveTime":20
+"moveForce":308
+"payloadLimit":1
+	"underBullets":true
+	"requirements": [
+		{ "item": "graphite", "amount": 10}		
+		{ "item": "tungsten", "amount": 10}		
+	],
+	"category": "units",
+	  "research": {
+"parent": "payload-conveyor"
+"objectives": [	
+            {
+			    //"type": "OnSector",//着陆后解锁
+				"type": "SectorComplete",//占领后解锁
+				"preset": "N101"//区块名称
+			}
+        ]
+}
+}

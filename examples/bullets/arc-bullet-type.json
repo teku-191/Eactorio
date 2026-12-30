@@ -1,0 +1,24 @@
+{
+  // ArcBulletType：瞬发电弧子弹，供逻辑指令 mjbullet 批量生成。
+  "type": "ArcBulletType",
+  "damage": 20,
+  "speed": 0,
+  "lifetime": 20,
+  "segmentLength": 16,         // 电弧每段长度
+  "arcJitter": 6,              // 电弧抖动
+  "chains": 2,                 // 连锁目标数
+  "distributeTargets": true,
+  "targetSearchRadius": 64,    // 连锁搜索半径
+  "avoidPrimaryTarget": true,
+  "arcDamage": 8,              // 连锁电弧伤害
+  "arcDamageRadius": 8,        // 连锁伤害范围
+  "damageBuildings": true,
+  "blockable": true,
+  "visualLifetime": 12,        // 电弧视觉存在时间
+  "width": 2.5,
+  "boltNum": 2,
+  "boltLengthScaleMin": 1, "boltLengthScaleMax": 7,
+  "arcHitEffect": "hitLancer",
+  "arcEffectChance": 0.35,
+  "arcEffectOnHitOnly": true
+}

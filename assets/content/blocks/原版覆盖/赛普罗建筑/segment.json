@@ -1,0 +1,11 @@
+"conductivePower":true
+"bulletDamage":90
+"reload":6
+"unitSort":"farthest"
+"consumes": {
+    /*"coolant": {
+      "amount": 0.3 
+    },*/
+    "power": 5
+    //"powerBuffered": 450
+  }

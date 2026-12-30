@@ -1,0 +1,39 @@
+{
+  "type": "WallCrafter",
+  "conductivePower":true
+  "size": 2,
+  "category": "production",
+  "research": "cultivator",   
+ /*"attributes":{
+       // "sand":0.5
+        "spore":1
+        }*/
+  "requirements": [
+    "lead/50" 
+    "metaglass/25",
+    "silicon/30"
+    "beryllium/20"
+  ],
+  "drillTime": 240,
+  "attribute": "spore",
+  "output": "spore-pod",
+  "fogRadius": 2,
+  "rotateSpeed":1
+  "liquidBoostIntensity":10
+  /*"researchCost": [
+    "beryllium/160",
+    "graphite/80"
+  ],*/
+"consumes": {	
+    "power":3
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.6,
+      "optional": true,
+        "booster": true
+    }	
+  },
+  "ambientSound": "loopDrill",
+  "ambientSoundVolume": 0.06
+}
+

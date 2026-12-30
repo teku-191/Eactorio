@@ -1,0 +1,23 @@
+{
+	"type": "Reconstructor",
+	"size":7,
+	"liquidCapacity":60,
+	"consumes": {
+		"power": 15,
+		"items": {
+			"items": [
+				"tungsten/240",
+				"beryllium/160",
+				"silicon/200",	
+			]
+		},
+		"liquid": "gallium/0.2"
+	},
+	"upgrades":[
+        ["precept","vanquish"],
+		["anthicus","tecta"], 
+	],
+	"constructTime": 1500,
+	"category": "units",
+	"buildVisibility": "editorOnly",
+}

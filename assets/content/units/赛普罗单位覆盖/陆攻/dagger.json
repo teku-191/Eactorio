@@ -1,0 +1,31 @@
+
+{
+"envDisabled":0
+"envEnabled":-1
+"armor":3
+"weapons":[
+{
+"name":"large-weapon"
+"reload": 20,
+"x": 3.5,
+"y": 2,
+"top": false,
+"ejectEffect": "casing1",
+"rotate": true,
+"rotationLimit":60,
+"rotateSpeed":1,
+"shoot": {
+"shots": 2,
+"shotDelay": 2.5
+},
+"bullet": {
+"type":"BasicBulletType"
+"speed":2.5
+"damage":9
+"width": 7,
+"height": 9,
+"lifetime": 60,
+}
+}
+]
+}

@@ -1,0 +1,28 @@
+{
+	"type": "Constructor",
+	//"filter":["铍块","钨块","铜块","铅块","氧化块","碳化块","裂变块","囊肿块","钛块","钍块","玻璃块","合金块","相位块","爆混块","硫化块","煤块","石墨块","沙块","硅块","孢子块","塑钢块","废料块"]
+	"health": 90,
+	"minBlockSize": 1,
+	"maxBlockSize": 1,
+	"size":1,
+	"buildSpeed": 1,
+	"consumes": {
+		"power": 1,
+	},
+	"requirements": [
+		"silicon/10",
+		"titanium/10",
+	],
+	"category": "units",
+  "research": {
+"parent": "小型载荷传送带"
+"objectives": [	
+            {
+			    //"type": "OnSector",//着陆后解锁
+				"type": "SectorComplete",//占领后解锁
+				"preset": "N37"//区块名称
+			}
+	
+        ]
+}
+}

@@ -1,0 +1,13 @@
+{
+	"cost":1,
+	"color": "000000",
+		
+	"hidden":true  
+	//"alwaysUnlocked":true,   
+	"hardness":1,
+	"healthScaling": 1,
+	"radioactivity": 0,
+	"explosiveness": 10,
+	"flammability": 5, 
+	"research": "oil"
+}

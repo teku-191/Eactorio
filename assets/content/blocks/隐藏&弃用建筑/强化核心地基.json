@@ -1,0 +1,17 @@
+{
+	//"type": "floor",
+	//"variants": 5
+	//"allowCorePlacement": true,
+	"buildVisibility":"editorOnly"
+    "allowRectanglePlacement":true,
+    //"BuildVisibility":"visible"	 
+    //"instantBuild":true,   
+    "buildTime":600
+	"requirements":[
+	"copper/950",
+	"titanium/650",
+	"thorium/450",
+	],
+	//"research": "core-foundation",
+    "category": "effect",
+}

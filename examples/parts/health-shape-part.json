@@ -1,0 +1,10 @@
+{
+  // 片段：放进 parts 数组。HealthShapePart：ShapePart 的“满血起始值 -> 空血目标值”版本。
+  // 所有带 *To 的成对属性都会自动跟随生命值；minHealth/maxHealth 是 0~1 的比例，不是实际血量。
+  "type": "HealthShapePart",
+  "circle": true,
+  "radius": 8, "radiusTo": 3,
+  "stroke": 1, "strokeTo": 1,
+  "color": "00ff88", "colorTo": "ff2200",
+  "minHealth": 0.2, "maxHealth": 1
+}

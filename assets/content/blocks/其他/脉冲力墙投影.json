@@ -1,0 +1,54 @@
+{
+	"type":"ForceProjector",
+	"sides": 4,
+	"health":340,
+	"size":1,
+	"radius":48, 
+	"itemCapacity": 10,
+	"canOverdrive": false,
+	"shieldHealth": 90,
+	"phaseRadiusBoost":32,
+	"phaseShieldBoost":30
+	"cooldownNormal":0.0833333333,
+	//基本恢复速度
+	"cooldownLiquid": 1.5,
+	//液体恢复速度乘数
+	"cooldownBrokenBase":1,//护盾击破后恢复速度
+	"coolantConsumption":0.1,
+	//"consumeCoolant":false
+	/*"absorbEffect":{
+		"type": "ParticleEffect",
+		"particles": 1,
+		"sizeFrom": 0,
+		"sizeTo": 13,
+		"length": 0,
+		"baseLength": 0,
+		"sizeInterp":"pow10Out",
+		"lifetime": 20,
+		"layer":120,
+		"colorFrom": "000000",
+		"colorTo": "00000000"},*/
+    "consumes": {
+        "power": 4,
+        "items": {
+            "items": ["silicon/1"],
+            "optional": true,
+            "booster": true
+        }
+    },
+  "itemConsumer": {
+            "type": "ConsumeItems",
+            "optional": true,
+            "booster": true,
+            "items": ["silicon/1"]
+        },
+	"requirements":[
+	"lead/50",
+	"titanium/40",
+	"silicon/55",
+	"plastanium/35",
+		],
+    "acceptsItems": true
+	"research": "force-projector",
+	"category": "effect"
+}

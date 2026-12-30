@@ -1,0 +1,43 @@
+{
+	//"damage": 0.02,	
+	//每秒伤害
+	"healthMultiplier":1.5,
+	//生命值倍率
+	//"speedMultiplier":0.3,
+	//移动速度倍率
+	//"damageMultiplier": 1,
+	//伤害倍率
+	//"reloadMultiplier": 0.3,
+	//开火速度倍率
+	/*"opposites": [
+	    //互斥
+		"burning",
+		"melting"
+		"freezing"
+	],*/
+	//"transitionDamage": 34,
+	//反应伤害
+	/*"affinities": [
+	    //亲和
+	"wet"
+	"spore-slowed"
+	],*/
+	/*"effect":{
+		"type": "ParticleEffect",
+		"particles": 2,
+		"baseLength": 5,
+		"length": 5,
+		"lifetime": 30,
+		"spin": -2,
+		"interp": "fastSlow",
+		"region": "EI-core-小圆",
+		"sizeInterp":"pow5In",
+		"sizeFrom": 0,
+		"sizeTo": 2,
+		"colorFrom": "f98f4aff",
+		"colorTo": "9e172c00"
+	}
+	//粒子效果	
+	"effectChance":0.2,
+	//效果产生概率*/
+}

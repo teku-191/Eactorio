@@ -1,0 +1,134 @@
+{
+  "type": "PowerTurret",
+  "size": 2,
+  "range": 160,
+  "reload": 60,
+  //"maxAmmo": 30,  
+  "category": "turret",
+  "recoil": 0,
+  "shootY":5
+  "heatRequirement":2     
+  "maxHeatEfficiency":4
+  "shootSound": "shootArc",
+  "unitSort":"farthest"
+  //攻击最远的目标，这样可以使其打出更高的伤害  
+  "research": {
+  "parent": "diffuse"
+  "objectives": [
+  "lancer"
+  ]
+  }
+  "requirements": [
+  	"graphite/25",
+    "silicon/40",
+	"tungsten/10",
+  ]
+  "consumes": {
+    "power":1.1,
+  }
+  	"shootType":{
+      // 末端精准命中目标的电弧子弹
+      "type": "ArcBulletType",
+      // ===== 基础伤害 / 射程 =====
+      // 继承字段：每条折线终点命中伤害；boltNum 条折线各结算一次，所以总终点伤害会乘以 boltNum
+      "damage": 78,
+      // 继承字段：射程归一化基准；scaleLife 用它换算实际弧长，不是硬上限
+      "maxRange": 160,
+      // 新增字段：每条折线的每个中间连接点伤害
+      "arcDamage": 22,
+      // 新增字段：折线点/终点的伤害半径；0 表示只在点上结算
+      "arcDamageRadius": 8,
+      // ===== 伤害折线的形状（同时决定可见折线） =====
+      // 新增字段：基础段长（世界单位）；每条折线还会乘 boltLengthScale 倍率，越小连接点越密
+      "segmentLength": 14,
+      // 新增字段：基础横向抖动幅度；每条折线还会额外加 boltRangeRand
+      "arcJitter": 7,
+      // ===== 多目标 =====
+      // 新增字段：目标链数量；1 表示只有一个目标
+      "chains": 3,
+      // 新增字段：是否让第 1 条之后的链选择瞄准点附近的不同目标
+      "distributeTargets": true,
+      // 新增字段：搜索额外目标的半径（世界单位）
+      "targetSearchRadius": 72,
+      // 新增字段：是否把已被第 0 条链覆盖到的目标从额外目标里剔除
+      "avoidPrimaryTarget": true,
+      // 新增字段：额外目标是否包含建筑
+      "targetBuildings": true,
+      // ===== 建筑 / 阻挡 =====
+      // 新增字段：是否对建筑结算连接点/终点伤害
+      "damageBuildings": true,
+      // 新增字段：是否被绝缘/吸光建筑阻挡
+      "blockable": true,
+      // 新增字段：被阻挡时，阻挡建筑是否吃一次终点伤害
+      "damageBlockers": false,
+      // ===== 生命周期 =====
+      // 新增字段：子弹在屏幕上停留的 tick 数；会覆盖 Bullet 的 lifetime
+      "visualLifetime": 14,
+      // ===== 主折线视觉 =====
+      // 新增字段：主折线宽度；会随 Bullet 寿命收缩
+      "width": 2.5,
+      // 新增字段：主折线颜色；alpha 由 8 位十六进制控制，例如 f3e97980 是半透明
+      "color": "f3e979",
+      // ===== 真实折线股数（不再是纯视觉） =====
+      // 新增字段：每条目标链生成几条真实折线；每条都独立结算伤害/特效，因此它同时是伤害倍率
+      "boltNum": 2,
+      // 新增字段：每条折线在 arcJitter 基础上额外增加的横向抖动幅度
+      "boltRangeRand": 5,
+      // 新增字段：每条折线的段长倍率下限；实际段长 = segmentLength * 随机(min, max)
+      "boltLengthScaleMin": 1,
+      // 新增字段：每条折线的段长倍率上限
+      "boltLengthScaleMax": 7,
+      // 新增字段：折线节点上的火花特效；节点同时是伤害点。可换任意 Effect，none 关闭，省略则用类内置火花
+      "boltSparkEffect": "hitBulletSmall",
+      // 新增字段：每个折线节点触发火花的概率
+      "boltSparkChance": 0.0855,
+      // ===== 折线点特效 =====
+      // 新增字段：每条折线的中间连接点专用命中特效（终点仍用 hitEffect）
+      "arcHitEffect": "hitLancer",
+      // 新增字段：中间连接点特效颜色
+      "arcHitColor": "f3e979",
+      // 新增字段：每个中间点播放 arcHitEffect 的概率
+      "arcEffectChance": 0.35,
+      // 新增字段：为 true 时，中间点只有真的打中单位/建筑才播放特效
+      "arcEffectOnHitOnly": true,
+      // ===== 终点特效 =====
+      // 继承字段：每条折线终点的命中特效
+      "hitEffect": "hitLancer",
+      // 继承字段：终点命中特效颜色
+      "hitColor": "f3e979",
+      // 新增字段：每个终点 hitEffect 的播放概率
+      "hitEffectChance": 1,
+      // 新增字段：为 true 时，终点只有真的打中单位/建筑才播放 hitEffect
+      "hitEffectOnHitOnly": true,
+      // 新增字段：终点特效旋转角度（对应 New Horizon 的 hitEffectRotation）
+      "hitEffectRotation": 12,
+      // 继承字段：终点震屏强度；本类现在会真正调用 Effect.shake
+      "hitShake": 2,
+      // ===== 状态 / 碰撞 / 倍率 =====
+      // 继承字段：命中时施加的状态
+      "status": "shocked",
+      // 继承字段：状态持续时间（tick）
+      "statusDuration": 120,
+      // 继承字段：是否命中空中单位
+      "collidesAir": true,
+      // 继承字段：是否命中地面单位/建筑
+      "collidesGround": true,
+      // 继承字段：对建筑伤害倍率
+      "buildingDamageMultiplier": 1,
+      // 继承字段：对护盾方块的伤害倍率；单位护盾仍走原版 hitEntity
+      "shieldDamageMultiplier": 1,
+      // 继承字段：每个弹药单位给多少发
+      "ammoMultiplier": 2,
+      // 继承字段：装填速度倍率
+      "reloadMultiplier": 1,
+      // 继承字段：额外散布角度
+      "inaccuracy": 0,
+      // ===== 光效 =====
+      // 继承字段：终点光源颜色
+      "lightColor": "f3e979",
+      // 继承字段：终点光源半径
+      "lightRadius": 40,
+      // 继承字段：终点光源不透明度
+      "lightOpacity": 0.5
+    }
+}

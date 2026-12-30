@@ -1,0 +1,73 @@
+{
+"engineColor": "c9a5c8",
+"trailColor": "c9a5c8",
+"weapons": [
+  {
+    "x": 0,
+    "y": 0,
+    "shootCone": 360,
+    "mirror": false,
+    "reload": 1,
+    "deathExplosionEffect": "massiveExplosion",
+    "shootOnDeath": true,
+    "shake": 10,
+    "bullet": {
+      "type": "ExplosionBulletType",
+      "splashDamage": 1000,
+      "splashDamageRadius": 65,
+      "hitColor": "c9a5c8",
+      "pierceArmor":true
+      "shootEffect": {
+        "type": "MultiEffect",
+        "effects": [
+          "massiveExplosion",
+          "scatheExplosion",
+          "scatheLight",
+          {
+            "type": "WaveEffect",
+            "lifetime": 10,
+            "strokeFrom": 4,
+            "sizeTo": 130
+          }
+        ]
+      },
+      "collidesAir": false,
+      "buildingDamageMultiplier": 0.05,
+      "ammoMultiplier": 1,
+      "fragLifeMin": 0.1,
+      "fragBullets": 7,
+      "fragBullet": {
+        "type": "ArtilleryBulletType",
+        "speed": 3.4,
+        "damage": 32,
+        "buildingDamageMultiplier": 0.1,
+        "drag": 0.02,
+        "hitEffect": "massiveExplosion",
+        "despawnEffect": "scatheSlash",
+        "knockback": 0.8,
+        "lifetime": 23,
+        "width": 18,
+        "pierceArmor":true
+        "height": 18,
+        "collidesTiles": false,
+        "splashDamageRadius": 40,
+        "splashDamage": 100,
+        "backColor": "c9a5c8",
+        "trailColor": "c9a5c8",
+        "hitColor": "c9a5c8",
+        "frontColor": "ffffff",
+        "smokeEffect": "shootBigSmoke2",
+        "despawnShake": 7,
+        "lightRadius": 30,
+        "lightColor": "c9a5c8",
+        "lightOpacity": 0.5,
+        "trailLength": 20,
+        "trailWidth": 3.5,
+        "trailEffect": "none"
+      }
+    }
+  }
+]
+
+"abilities":[]
+} 

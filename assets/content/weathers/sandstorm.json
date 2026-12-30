@@ -1,0 +1,28 @@
+{
+ // "type": "ParticleWeather",
+  "color": "F7CBA4",
+  "noiseColor": "000000",
+  "particleRegion": "particle",
+  "drawNoise": true,
+  "useWindVector": true,
+  "sizeMax": 200,
+  "sizeMin": 70,
+  "minAlpha": 0,
+  "maxAlpha": 0.15,
+  "density": 500,
+  "baseSpeed": 7.5,
+  "attrs": {
+    "light": -0.75,
+    //"water": -0.1
+  },
+  "opacityMultiplier": 0.65,
+  "force": 0.1,
+  "sound": "wind",
+  "soundVol": 0.8,
+  "duration": 58200
+//  "statusDuration": 5,
+//"status":"slow"
+//施加buff
+//"statusAir": false
+//buff不对空军生效
+}

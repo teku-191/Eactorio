@@ -1,0 +1,18 @@
+{
+	"type": "mindustry.world.blocks.environment.RemoveWall",  
+    "allowRectanglePlacement":true,
+    "placeEffect":"explosion",
+    "placeSound":"开山炸药爆炸"
+    "instantBuild":false,
+    "ignoreBuildDarkness":false,
+    "placeableLiquid":true,
+    "inEditor":false,
+    "buildTime":2
+    "buildVisibility":"editorOnly"
+	"requirements":[
+	"copper/80",
+	"blast-compound/50",
+	],
+	//"research": "blast-mixer",
+    "category": "production",
+}

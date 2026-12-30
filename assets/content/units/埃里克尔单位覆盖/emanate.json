@@ -1,0 +1,7 @@
+{
+//"flyingLayer":109
+"payloadCapacity": 576
+"pickupUnits": true
+"armor":0
+"immunities":["melting","burning"]
+}

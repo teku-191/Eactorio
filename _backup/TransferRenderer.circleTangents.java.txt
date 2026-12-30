@@ -1,0 +1,226 @@
+package momijiLib.planet;
+
+import arc.graphics.Color;
+import arc.graphics.Gl;
+import arc.math.Mathf;
+import arc.math.geom.Vec3;
+import arc.util.Tmp;
+import mindustry.Vars;
+import mindustry.graphics.Pal;
+import mindustry.graphics.g3d.PlanetRenderer;
+import mindustry.type.Planet;
+import mindustry.type.Sector;
+
+/**
+ * 星球实验室里的"行星间转移轨道"绘制.
+ *
+ * <p>几何用<b>两端切线可控的三次贝塞尔</b>: 起点/终点的切线分别等于各自圆轨道的切线方向,
+ * 所以曲线与轨道圆<b>相切</b>而不是直挺挺扎进去, 观感上等价于霍曼转移椭圆
+ * (真正的霍曼椭圆是日心轨道, 与圆轨道相切于拱点; 这里是同样的切线条件, 只是换了参数化).</p>
+ *
+ * <p>中段做星球避让(离别的星球太近就往外推), 两头 8% 不参与避让, 以免破坏相切.</p>
+ *
+ * @since 2026-11-29
+ * @author Momiji142857 (with DeepSeek)
+ */
+public final class TransferRenderer{
+    /** 轨道半径 = 星球半径 × 这个倍数. */
+    public static float orbitRadiusFactor = 2.5f;
+    /** 曲线采样的段数. */
+    public static int segments = 96;
+    /** 控制点沿切线伸出的长度(相对两点距离的比例). 越大曲线越"鼓". */
+    public static float tangentPull = 0.42f;
+    /** 箭头跑完一圈的毫秒数. */
+    public static float cycleMillis = 4000f;
+
+    private TransferRenderer(){
+    }
+
+    /** 当前是否应该显示转移轨道. */
+    public static boolean active(){
+        return LabLaunchHook.isCrossPlanet();
+    }
+
+    public static Planet sourcePlanet(){
+        Sector from = LabLaunchHook.from();
+        return from == null ? null : from.planet;
+    }
+
+    public static Planet targetPlanet(){
+        Sector target = LabLaunchHook.target();
+        return target == null ? null : target.planet;
+    }
+
+    /**
+     * 画环形轨道 + 转移曲线 + 箭头.
+     *
+     * @param phase  0..1 的箭头进度
+     * @param camDir 相机到场景的方向(用于把箭头朝向相机)
+     */
+    public static void render(PlanetRenderer planets, Vec3 camDir, Planet source, Planet target, float phase){
+        if(source == null || target == null || source == target) return;
+
+        float ra = Math.max(source.radius * orbitRadiusFactor, source.radius * 1.5f);
+        float rb = Math.max(target.radius * orbitRadiusFactor, target.radius * 1.5f);
+
+        //两条圆轨道(赤道平面)
+        ring(planets, source.position, ra, Pal.accent.write(Tmp.c1).a(0.35f));
+        ring(planets, target.position, rb, Pal.accent.write(Tmp.c1).a(0.35f));
+
+        //端点: 各自轨道上"顺行方向"的点; 切线就是该点处的轨道切线(顺行)
+        Vec3 a = ringPoint(source.position, ra);
+        Vec3 b = ringPoint(target.position, rb);
+        //端点切线必须用"行星圆轨道在该点的切线"(= Y × 半径方向), 而不是日心轨道切线,
+        //否则曲线延长线会与圆轨道相交而不是相切.
+        Vec3 ta = new Vec3(), tb = new Vec3();
+        ringTangent(source.position, a, ta);
+        ringTangent(target.position, b, tb);
+
+        //方向选择: 让切线指向对方那一侧, 曲线才不会先往回绕
+        Vec3 ab = new Vec3(b).sub(a);
+        if(ta.dot(ab) < 0f) ta.scl(-1f);
+        if(tb.dot(ab) < 0f) tb.scl(-1f);
+
+        //控制点沿切线伸出 => 起点/终点切线严格等于轨道切线(相切)
+        float pull = Math.max(a.dst(b) * tangentPull, (ra + rb) * 0.5f);
+        Vec3 c0 = new Vec3(a).add(ta.x * pull, ta.y * pull, ta.z * pull);
+        Vec3 c1 = new Vec3(b).add(-tb.x * pull, -tb.y * pull, -tb.z * pull);
+
+        //采样 + 中段避让
+        Vec3[] points = new Vec3[segments + 1];
+
+        for(int i = 0; i <= segments; i++){
+            float t = i / (float)segments;
+            Vec3 p = cubic(a, c0, c1, b, t);
+
+            //两头保留相切, 中段才避让
+            if(t > 0.08f && t < 0.92f){
+                avoid(p, source, target);
+            }
+
+            points[i] = p;
+        }
+
+        for(int i = 0; i < segments; i++){
+            line(planets, points[i], points[i + 1], Pal.accent.write(Tmp.c1).a(0.9f));
+        }
+
+        //箭头
+        int idx = Mathf.clamp((int)(phase * segments), 0, segments - 1);
+        Vec3 head = points[idx];
+        Vec3 next = points[Math.min(idx + 1, segments)];
+
+        float alpha = Mathf.clamp(Math.min(phase / 0.08f, (1f - phase) / 0.08f), 0f, 1f);
+
+        if(alpha > 0.01f){
+            Vec3 dir = Tmp.v31.set(next).sub(head);
+
+            if(dir.len() > 0.0001f){
+                dir.nor();
+                float size = Math.max(source.radius * 0.5f, 0.2f);
+                arrow(planets, head, dir, camDir == null ? Vec3.Y : camDir, size, Pal.accent.write(Tmp.c1).a(alpha));
+            }
+        }
+    }
+
+    /** 三次贝塞尔. */
+    private static Vec3 cubic(Vec3 p0, Vec3 c0, Vec3 c1, Vec3 p1, float t){
+        float it = 1f - t;
+        float w0 = it * it * it;
+        float w1 = 3f * it * it * t;
+        float w2 = 3f * it * t * t;
+        float w3 = t * t * t;
+
+        return new Vec3(
+            p0.x * w0 + c0.x * w1 + c1.x * w2 + p1.x * w3,
+            p0.y * w0 + c0.y * w1 + c1.y * w2 + p1.y * w3,
+            p0.z * w0 + c0.z * w1 + c1.z * w2 + p1.z * w3);
+    }
+
+    private static void ring(PlanetRenderer planets, Vec3 center, float radius, Color color){
+        int points = Math.max(64, (int)(radius * 10));
+
+        for(int i = 0; i <= points; i++){
+            float a = i * (Mathf.pi * 2f) / points;
+            Tmp.v31.set(center).add(Mathf.cos(a) * radius, 0f, Mathf.sin(a) * radius);
+            planets.batch.vertex(Tmp.v31, color);
+        }
+
+        planets.batch.flush(Gl.lineLoop);
+    }
+
+    /** 轨道上顺行方向的点. */
+    private static Vec3 ringPoint(Vec3 center, float radius){
+        Vec3 tan = new Vec3();
+        tangential(center, tan);
+
+        return new Vec3(center).add(tan.x * radius, tan.y * radius, tan.z * radius);
+    }
+
+    /** 行星圆轨道在某点处的切线(赤道平面内, 顺行): Y × 半径方向. */
+    private static void ringTangent(Vec3 center, Vec3 point, Vec3 out){
+        out.set(point.x - center.x, 0f, point.z - center.z);
+
+        if(out.len() < 0.0001f){
+            out.set(1f, 0f, 0f);
+        }else{
+            out.nor();
+        }
+
+        float rx = out.x, rz = out.z;
+        out.set(-rz, 0f, rx);
+    }
+
+    /** 赤道平面内的顺行切向: Y × radial(归一化). */
+    private static void tangential(Vec3 position, Vec3 out){
+        out.set(-position.z, 0f, position.x);
+
+        if(out.len() < 0.0001f){
+            out.set(1f, 0f, 0f);
+        }else{
+            out.nor();
+        }
+    }
+
+    /** 简易避让: 离其它星球太近就往外推(也顺带避开环带天体的中心). */
+    private static void avoid(Vec3 point, Planet source, Planet target){
+        if(Vars.content == null) return;
+
+        for(Planet p : Vars.content.planets()){
+            if(p == null || p == source || p == target || p.removed) continue;
+
+            float clear = Math.max(p.radius * 1.8f, p.radius + 0.5f);
+            float dist = point.dst(p.position);
+
+            if(dist < clear && dist > 0.0001f){
+                float push = clear - dist;
+                point.add(
+                    (point.x - p.position.x) / dist * push,
+                    (point.y - p.position.y) / dist * push,
+                    (point.z - p.position.z) / dist * push);
+            }
+        }
+    }
+
+    private static void line(PlanetRenderer planets, Vec3 a, Vec3 b, Color color){
+        planets.batch.vertex(a, color);
+        planets.batch.vertex(b, color);
+        planets.batch.flush(Gl.lines);
+    }
+
+    /** 朝向相机的小三角箭头. */
+    private static void arrow(PlanetRenderer planets, Vec3 head, Vec3 dir, Vec3 camDir, float size, Color color){
+        //侧面方向: 与前进方向、相机方向都垂直 => 三角面朝向相机
+        Vec3 side = Tmp.v32.set(dir).crs(camDir);
+
+        if(side.len() < 0.0001f) side.set(1f, 0f, 0f);
+        side.nor();
+
+        Vec3 back = Tmp.v33.set(head).add(-dir.x * size, -dir.y * size, -dir.z * size);
+        Vec3 left = Tmp.v34.set(back).add(side.x * size * 0.55f, side.y * size * 0.55f, side.z * size * 0.55f);
+        Vec3 right = new Vec3(back).add(-side.x * size * 0.55f, -side.y * size * 0.55f, -side.z * size * 0.55f);
+
+        planets.batch.tri2(head, left, right, color);
+        planets.batch.flush(Gl.triangles);
+    }
+}

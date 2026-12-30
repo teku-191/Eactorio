@@ -1,0 +1,14 @@
+{
+  // CrawlOrbitAI：给爬行类单位（如原版 latum / renale）用的持续绕圈碾压 AI。
+  // 单位会绕着目标建筑移动并靠碾压造成伤害，而不是原版 HugAI 的贴身“抱”。
+  "type": "legs",
+  "health": 600,
+  "speed": 0.7,
+  "accel": 0.04,
+  "drag": 0.04,
+  "hitSize": 12,
+  "flying": false,
+  "controller": "CrawlOrbitAI", // 或 defaultController；不要写 "aiController"
+  "targetGround": true,
+  "targetAir": false
+}

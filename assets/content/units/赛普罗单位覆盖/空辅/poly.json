@@ -1,0 +1,31 @@
+"envDisabled":0
+"envEnabled":-1
+"mineSpeed":4
+"parts": [
+{
+"type": "HoverPart",
+"x": 0,
+"y": -1,
+"sides": 4,
+"radius": 12,
+"phase": 90,
+"stroke": 2,
+"layerOffset": -0.01,
+"color": "98ffa9",
+},    
+]
+"abilities": [
+{
+"type": "RepairFieldAbility"
+"reload": 90
+"amount": 20
+"range": 64
+}
+{
+"type": "StatusFieldAbility",
+"effect":"构筑"
+"duration":120, 
+"reload":240, 
+"range":80,
+}
+]

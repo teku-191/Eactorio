@@ -1,0 +1,39 @@
+{
+	"type": "Reconstructor",
+	"size":9,
+	"liquidCapacity":180,
+	"consumes": {
+		"power": 30,
+		"items": {
+			"items": [
+				"tungsten/600",
+				"silicon/1000",	    			   //"thorium/900",
+			"phase-fabric/300",	
+				"surge-alloy/400"
+			]
+		},
+		"liquids":{	
+		"liquids": [
+		"gallium/0.6",
+		"cyanogen/0.3"
+		]
+		}
+	},
+	"upgrades":[
+        ["vanquish","conquer"],
+		["tecta","collaris"], 
+		["quell","disrupt"]
+	],
+	"constructTime": 3600,
+	"requirements": [
+		"tungsten/1500",
+		"beryllium/2500",
+		"silicon/2000",
+		"carbide/1000",	
+		"phase-fabric/800",	
+		"oxide/600",	
+	],
+	"category": "units",
+	"buildVisibility": "shown",
+	"research": "高级单位二次重构工厂",
+}

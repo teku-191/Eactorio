@@ -1,0 +1,15 @@
+"armor": 19,
+"abilities": [
+{
+"type": "StatusFieldAbility",
+"effect":"fast"
+"duration":210, 
+"reload":330, 
+"range":120,
+}
+{
+    "type": "ArmorPlateAbility"
+    "healthMultiplier": 0.25
+    "shineSpeed":2
+}
+]

@@ -1,0 +1,64 @@
+{
+"ammoTypes": {
+"ozone": {
+"type": "ContinuousFlameBulletType",
+"unitSort":"farthest"
+"damage": 60,
+"length": 130,
+"ammoMultiplier": 1.2,
+"knockback": 2,
+"pierceCap": 3,
+"buildingDamageMultiplier": 0.3,
+"timescaleDamage": true,
+"colors": [
+"eb7abe8c",
+"e189f5b3",
+"907ef7cc",
+"91a4ff",
+"ffffff"
+]
+},
+"cyanogen": {
+"type": "ContinuousFlameBulletType",
+"unitSort":"mostArmor"
+"damage": 130,
+"rangeChange": 70,
+"length": 200,
+"knockback": 3,
+"pierceCap": 4,
+"buildingDamageMultiplier": 0.3,
+"timescaleDamage": true,
+"colors": [
+"465ab88c",
+"66a6d2b3",
+"89e8b6cc",
+"cafcbe",
+"ffffff"
+],
+"flareColor": "89e8b6",
+"lightColor": "89e8b6",
+"hitColor": "89e8b6"
+}
+"hydrogen": {
+"type": "ContinuousFlameBulletType",
+"unitSort":"weakest"
+"damage": 20,
+"rangeChange": 130,
+"length": 260,
+"knockback": 1,
+"pierceCap": 2,
+"buildingDamageMultiplier": 0.3,
+"timescaleDamage": true,
+"colors": [
+"847de28c",
+"97a5f7b3",
+"b4c4fbcc",
+"d1e4ff",
+"ffffff"
+],
+"flareColor": "d1e4ff",
+"lightColor": "d1e4ff",
+"hitColor": "d1e4ff"
+}
+}
+}

@@ -1,0 +1,55 @@
+{
+	"type": "MultiCrafter",
+	"health": 420,
+	"itemCapacity": 20,	
+	"liquidCapacity": 120,
+	"size": 3,
+	"hasLiquids": true,
+	"hasItems": true,
+	"recipes": [    	
+	//S星配方
+	{      
+      "inputLiquids": [
+      "oil/0.4"
+      "cryofluid/0.1"
+      ],     
+      "inputItems": [
+      "titanium/1"
+      ]
+      "outputItems": [ 
+      "plastanium/2"
+      ],      
+      "inputPower": 3,
+      "craftTime": 60,
+      "allowOverdrive": true
+      "updateEffect": "coalSmeltsmoke",
+	
+    },	
+    //E星配方
+    {      
+      "inputLiquids": [
+      "arkycite/0.6666666667"
+      "hydrogen/0.2"
+      ],     
+      "inputItems": [
+      "tungsten/2"
+      ]
+      "outputItems": [ 
+      "plastanium/5"
+      ],      
+      "inputPower": 6,
+      "craftTime": 90,
+      "allowOverdrive": true
+      "updateEffect": "coalSmeltsmoke",
+	
+    },
+    ]
+	"requirements": [
+		"thorium/80",
+		"silicon/120",	
+		"beryllium/70",	
+		"plastanium/45",	
+	],
+	"category": "crafting",
+	"research": "plastanium-compressor"
+}

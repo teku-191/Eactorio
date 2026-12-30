@@ -1,0 +1,11 @@
+{
+  "type": "Wall",
+  "health": 2,	
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 1,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "metaglass/10"
+  ],
+  "category": "defense",
+}

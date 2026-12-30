@@ -1,0 +1,68 @@
+{
+//原文件来自外国佬，注释是机翻的凑合看罢
+  // 行星的显示名称。如果想支持多语言，请改用bundles！
+  "mesh": {
+    // 网格类型。不言自明。
+    "type": "SunMesh",
+    // 噪声属性（细分级别）。
+    "divisions": 5,
+    // 噪声属性（八度数）。
+    "octaves": 1,
+    // 噪声属性（持久性）。
+    "persistence": 0.0,
+    //精细度
+    "divisions": 3,
+    // 噪声属性（缩放系数）。
+    "scl": 2,
+    // 老实说，不知道这是做什么的。
+    "pow": 1,
+    // 噪声属性（强度）。
+    "mag": 1,
+    // 颜色值的缩放。
+    "colorScale": 1,
+    // 用于你的恒星的颜色数组。这里可以有任意数量的颜色值！
+    "colors": [
+      "f46939",
+      "f4803f",     
+      "f4ab6a",    
+      "f4c192"
+    ]
+  },	
+ 
+  // 这个星球是否可以着陆。
+  "accessible": true,    
+  "sectorSize": 1,//区块大小
+    "startSector": 0,//开始区块的序号
+	"allowWaveSimulation": true, //在后台时是否模拟波次
+    "allowLaunchLoadout": false,//允许选择落地资源
+    //"launchCapacityMultiplier": 1,//选择核心蓝图时核心能容纳的物品数量关于其实际数量的倍数。例：初代核心是4k容量，此值为1则发射时可以塞4k物品，如果为0.5只能塞2k。想一想，为2会发生什么？
+	"clearSectorOnLose": true, //区块丢失时是否重置区块
+	"allowWaves": true, //区块丢失时是否重置波次
+	
+	"allowLaunchToNumbered":false
+	
+	"defaultCore": "core-shard", //星球默认核心
+  // 这个字段的含义不言自明（是否可见）。
+  "visible": true,
+  // 同样不言自明（是否有大气层）。
+  "hasAtmosphere": false,
+  // 这个行星（或恒星）是否泛光。在你的恒星上设为true即可，无需深究。
+  "bloom": true,
+  // 父天体（本星）与卫星之间的间距。
+  "orbitSpacing": 0.2,
+  // 将太阳系附加到恒星本身，以便在UI中显示。
+  "solarSystem": "灵乌路空",
+// 行星的父节点。v146中初始化新太阳系统时需声明此字段（临时解决方案：设为sun）。
+  "parent": "sun",
+  // 行星的轨道半径（设为极大值使其远离太阳）。
+  "orbitRadius": 250,
+  // 是否绘制行星轨道。
+  "drawOrbit": false,
+  // 行星是否被潮汐锁定（请查阅维基百科了解详情）。
+  "tidalLock": true,
+  // 左上角对话框中行星图标的颜色。
+  "radius": 5, //星球半径
+  "iconColor": "f4803f",
+  // 左上角对话框中图标的名称（commandRally表示圆形图标）。
+  "icon": "commandRally"
+}

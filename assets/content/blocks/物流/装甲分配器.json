@@ -1,0 +1,17 @@
+{
+	"type": "Router",
+	"health": 640,
+	"size": 2,
+	"speed": 0.5
+	"armor":1
+	"itemCapacity": 5,
+	"speedBoost": 2,
+    "placeableLiquid":true
+	"requirements": [
+		{ "item": "metaglass", "amount": 4 },
+		{ "item": "plastanium", "amount": 4 },	
+		{ "item": "thorium", "amount": 4 },
+	],
+	"category": "distribution",
+	"research": "装甲路由器"
+}

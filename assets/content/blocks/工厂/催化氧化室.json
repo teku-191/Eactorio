@@ -1,0 +1,58 @@
+{
+  "type": "HeatProducer",
+  "category": "crafting",
+  "size": 4,
+  "hasLiquids": true,
+  "rotateDraw": false,
+    "allowOverdrive": true
+  "research": "oxidation-chamber",
+  "requirements": [
+    "carbide/45",
+    "silicon/160",
+    "beryllium/100"
+    "oxide/45"
+  ],
+  "outputItem": "oxide/5",
+  "consumes": {
+    "power": 2,	
+    "liquids":{
+	    "liquids":[ 
+    "ozone/0.4",
+    "cyanogen/0.05"
+	]  
+	},
+    "items": {
+      "items": [
+        "beryllium/3"        
+      ]
+    }
+  },
+  "craftTime": 120,
+  "regionRotated1": 2,
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-bottom"
+      },      
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "ozone",
+        //"alpha": 2
+      },
+      {
+        "type": "DrawLiquidRegion",
+        "drawLiquid": "cyanogen"
+      },
+      "DrawDefault" 
+      {
+        "type": "DrawHeatOutput"
+      }
+    ]
+  },
+  "ambientSound": "extractLoop",
+  "ambientSoundVolume": 0.1,
+  "liquidCapacity": 40,
+  "heatOutput": 12
+}

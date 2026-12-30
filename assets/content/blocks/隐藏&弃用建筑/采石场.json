@@ -1,0 +1,20 @@
+{
+	"type": "GenericCrafter",
+	"health": 514,
+	"outputItem": "石头?/5",
+	"itemCapacity": 514,  
+	"size": 2,
+	"updateEffect": "none",
+	"craftEffect": "none"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 60,
+	"craftTime": 600,
+	"requirements": [		
+	{"item": "copper","amount":40},
+	{ "item": "beryllium", "amount": 40 },
+	],
+	"category": "crafting",
+}

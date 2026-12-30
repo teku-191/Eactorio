@@ -1,0 +1,99 @@
+{
+	"type": "GenericCrafter",
+	"canOverdrive":true
+	"health": 960,
+	"outputItems": ["graphite/2","sand/1"]
+	"outputLiquid": {"liquid": "gallium", "amount": 0.2}	
+	"itemCapacity": 20,  
+	"size": 3,
+	"ambientSound": "loopElectricHum",
+    "ambientSoundVolume": 0.1,
+    "drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+	    "type": "DrawLiquidRegion",
+		"drawLiquid": "slag"
+		"suffix": "-l",
+		},      
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.5", 
+        "glowScale":5, 
+        "glowIntensity":0.5,
+        "rotateSpeed":6,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.4", 
+        "glowScale":4, 
+        "glowIntensity":0.45,
+        "rotateSpeed":4,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },        
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.3", 
+        "glowScale":3, 
+        "glowIntensity":0.4,
+        "rotateSpeed":2,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+        {
+        "type": "DrawGlowRegion",
+        "suffix":"-g",
+        "alpha":"0.2", 
+        "glowScale":2, 
+        "glowIntensity":0.35,
+        "rotateSpeed":1,
+        "rotate":true,
+        "color":"b4c4fb"
+        "layer":30
+        },
+		"DrawDefault"
+		]
+    },
+	"updateEffect": "none",
+	"craftEffect": "none"
+	"hasItems": true,
+	"hasLiquids": true,
+	"outputsLiquid": true,
+	"hasPower": false,
+	"liquidCapacity": 240,
+	"craftTime": 120,
+	"consumes": {				
+	"power": 3,
+	"liquids":{
+	    "liquids":[ 
+	{ "liquid": "slag", "amount": 0.4 }   
+	]  
+	},
+	"items": {
+		"items": [
+        "silicon/1"
+	]
+	}
+	},
+	"requirements": [		
+	{ "item": "graphite", "amount":60},
+	{ "item": "silicon", "amount": 40},
+	{ "item": "oxide", "amount": 40},
+	{ "item": "carbide", "amount": 5},	
+	],
+	"category": "crafting",
+	"research": "surge-crucible"
+}

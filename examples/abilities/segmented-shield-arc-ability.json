@@ -1,0 +1,12 @@
+{
+  // 片段：放进 abilities 数组。SegmentedShieldArcAbility：分段旋转弧形护盾。
+  "type": "SegmentedShieldArcAbility",
+  "segments": 3,               // 段数
+  "arc": 120,                  // 总弧度
+  "gap": 10,                   // 段间隔
+  "spinSpeed": 30,             // 旋转速度
+  "attackSpinMultiplier": 2,   // 攻击时旋转倍率
+  "spinSmooth": 0.15,
+  "radius": 2.5, "reload": 60, // 以下为原版 ShieldArcAbility 字段
+  "sides": 8
+}

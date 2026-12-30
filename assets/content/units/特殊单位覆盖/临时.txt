@@ -1,0 +1,64 @@
+"weapons":[
+{
+"shootCone": 360,
+"mirror": false,
+"reload": 1,
+"deathExplosionEffect": "massiveExplosion",
+"shootOnDeath": true,
+"shake": 10,
+"bullet": {
+"type":"ExplosionBulletType"
+"splashDamage":400
+"splashDamageRadius":120
+"reloadMultiplier": 0.8,
+"ammoMultiplier": 3,
+"hitColor": "ffd37f",
+"shootEffect": {
+    "type":"MultiEffect"
+    "effects": [
+      "massiveExplosion",
+      "scatheLight",   
+      "scatheExplosion",
+      {
+      "type":"WaveEffect"
+      "lifetime": 10,
+      "strokeFrom": 4,
+      "sizeTo": 130,  
+      },
+    ],
+  },
+"collidesAir": false,
+"buildingDamageMultiplier": 0.1,
+"fragLifeMin": 0.1,
+"fragBullets": 7,
+"fragBullet":{
+"type":"ArtilleryBulletType"
+"speed":3.4
+"damage":32
+"buildingDamageMultiplier": 0.2,
+"drag": 0.02,
+"hitEffect": "massiveExplosion",
+"despawnEffect": "scatheSlash",
+"knockback": 0.8,
+"lifetime": 23,
+"width": 18,
+"height": 18,
+"collidesTiles": false,
+"splashDamageRadius": 56,
+"splashDamage": 164,
+"backColor": "ffd37f",
+"trailColor": "ffd37f",
+"hitColor": "ffd37f",
+"frontColor": "ffffff",
+"smokeEffect": "shootBigSmoke2",
+"despawnShake": 7,
+"lightRadius": 30,
+"lightColor": "ffd37f",
+"lightOpacity": 0.5,
+"trailLength": 20,
+"trailWidth": 3.5,
+"trailEffect": "none",
+}
+}
+}
+]

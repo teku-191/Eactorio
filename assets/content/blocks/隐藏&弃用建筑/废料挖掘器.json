@@ -1,0 +1,58 @@
+{
+	"type": "AttributeCrafter",
+	"health": 220,
+	"attribute": "scraps",
+    "minEfficiency": 0.1,
+    "baseEfficiency": 0,
+    "displayEfficiency": true,
+	"buildVisibility": "editorOnly",
+	"maxBoost":50
+    "outputItem": "scrap/1"
+	"itemCapacity": 10,
+    "outputScale":0.3
+	"size": 2,
+	"craftEffect": "smeltsmoke",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      "DrawDefault"
+      /*{
+        "type": "DrawBlurSpin",
+        "suffix": "-r",
+        "rotateSpeed": 1
+      },*/
+      {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 0.5
+	  },
+      {
+        "type": "DrawRegion",
+        "suffix": "-t"
+      },
+    ]
+  },
+	"hasItems": true,
+	"hasLiquids": false,
+	//"outputsLiquid": false,
+	"hasPower": false,  
+	"updateEffect": "pulverizeSmall",
+	"craftTime": 105,
+	/*"consumes": {
+		"power": 3,	 
+		"liquids":{
+	        "liquids":[
+	        "water/0.1"
+	]  
+	},
+	}*/
+	    
+
+	"requirements": [
+	"copper/40",  
+    "lead/30",  
+	],
+	"category": "production",
+	//"research": "mechanical-drill"
+}

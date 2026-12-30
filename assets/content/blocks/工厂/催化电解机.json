@@ -1,0 +1,68 @@
+{
+  "type": "GenericCrafter",
+  "size": 4,
+  "requirements": [
+    {"item": "silicon", "amount": 90},
+    {"item": "surge-alloy", "amount": 25},
+    {"item": "beryllium", "amount": 120},
+    {"item": "tungsten", "amount": 75},
+  ],
+  "category": "crafting",
+  "research": "electrolyzer",
+  "craftTime": 120,
+  "rotate": true,  
+  "rotateDraw": false,
+  "invertFlip": true,
+  "liquidCapacity": 360,
+  "consumes": {
+    "power": 5,	
+    "items": {
+		"items": [
+        "oxide/1"
+	]
+	}
+    "liquid": {
+      "liquid": "water",
+      "amount": 2
+    }
+  },
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-bottom"
+      },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "water",
+        "alpha": 2
+      },
+      {
+        "type": "DrawBubbles",
+        "color": "7693e3",
+        "sides": 10,
+        "recurrence": 3,
+        "spread": 6,
+        "radius": 1.5,
+        "amount": 20
+      },        
+      "DrawDefault"
+      {
+        "type": "DrawLiquidOutputs" 
+      },
+     /* {
+        "type": "DrawGlowRegion",
+        "alpha": 0.7,
+        "color": "c4bdf3",
+        "glowIntensity": 0.3,
+        "glowScale": 6
+      }*/
+    ]
+  },
+  "ambientSound": "electricHum",
+  "ambientSoundVolume": 0.1,
+  "regionRotated1": 3,
+  "outputLiquids": [{"liquid": "ozone", "amount": 0.8}, {"liquid": "hydrogen", "amount": 1.2}],
+  "liquidOutputDirections": [1, 3]
+}

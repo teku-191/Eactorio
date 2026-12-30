@@ -1,0 +1,6 @@
+{
+"legSplashDamage":5
+"legSplashRange":16
+"immunities":["melting","burning"]
+"speed":0.85,
+}

@@ -1,0 +1,255 @@
+{
+"envDisabled":0
+"envEnabled":-1
+"armor":17
+"abilities":[
+{
+"type":"ShieldRegenFieldAbility"
+"amount":50
+"max":500
+"reload":60
+"range":120
+}
+]
+"weapons":[
+{
+"name":"scepter-weapon"
+"top": false,
+"y": 1,
+"x": 14,
+"shootY": 8,
+"reload": 35,
+"recoil": 5,
+"shake": 2,
+"ejectEffect": "casing3",
+"shootSound": "shootScepter",
+"shootSoundVolume": 0.95,
+"inaccuracy": 3,
+"shoot.shots": 3,
+"shoot.shotDelay": 4,
+"rotate": true,
+"rotationLimit":60,
+"rotateSpeed":1,
+"shoot": {
+"shots": 4,
+"shotDelay": 3
+},
+"parts":[
+{
+"type":"HaloPart",
+"y":-7.5,
+"x":2.5
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":18,
+"triLength":0
+//"radiusTo":24,
+"radius":4.5
+//"radiusTo":5
+"haloRotation":-135
+},           
+{
+"type":"HaloPart",
+"y":0.75,
+"x":3
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":12,
+"triLength":0
+//"radiusTo":24,
+"radius":2
+//"radiusTo":5
+"haloRotation":-135
+},           
+{
+"type":"HaloPart",
+"y":3.75,
+"x":3
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":9,
+"triLength":0
+//"radiusTo":24,
+"radius":2
+//"radiusTo":5
+"haloRotation":-135
+},           
+{
+"type":"HaloPart",
+"y":6.75,
+"x":3
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":6,
+"triLength":0
+//"radiusTo":24,
+"radius":2
+//"radiusTo":5
+"haloRotation":-135
+},           
+{
+"type":"HaloPart",
+"y":11,
+"x":2
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":180,
+"triLength":0
+//"radiusTo":24,
+"radius":1.5
+//"radiusTo":5
+//"haloRotation":-135
+},           
+{
+"type":"HaloPart",
+"y":11,
+"x":-2
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0,
+//"haloRadiusTo":40,
+"stroke":0.2,
+"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":216,
+"triLength":0
+//"radiusTo":24,
+"radius":1.5
+//"radiusTo":5
+//"haloRotation":-135
+},           
+]
+"bullet": {
+"type":"BasicBulletType"
+"speed":8
+"damage":75
+"width": 11,
+"height": 20,
+"lifetime": 27,
+"shrinkX": 0.4,
+"shrinkY": 0,
+"shootEffect": "shootBig",
+"hitEffect": "blastExplosion",
+"trailParam": 0.5,
+"lightning": 6,
+"lightningLength": 6,
+"lightningColor": "f3e979",
+//standard bullet damage is far too much for lightning
+"lightningDamage": 10,
+"despawnSound": "shockBullet",
+"bulletInterval": 4,
+"intervalBullet": {
+"type":"LightningBulletType"
+"damage": 15,
+"lightningLength": 3,
+"lightningLengthRand": 4,
+"lightningColor": "f3e979",
+"hitEffect": "hitLancerLow",
+}
+}
+}
+{
+"name":"scepter-mount"
+"reload": 10,
+"x": 8.5,
+"y": -7,
+"rotate": true,
+"ejectEffect": "casing1",
+"shootSound": "shootScepterSecondary",
+"rotateSpeed": 3,
+"bullet": {
+"type":"BasicBulletType"
+"speed":12
+"damage":25
+"width": 4.5,
+"height": 35,
+"lifetime": 17.4,
+"shrinkX": 0.6,
+"shrinkY": 0,
+"shrinkInterp": "slope",
+"trailChance": 0.167,
+"trailColor": "f9c27a",
+"trailEffect":"bulletSparkSmokeTrailSmall",
+"trailSpread": 12,
+"shootEffect": "shootScepterSecondary",
+"hitEffect": "hitScepterSecondary",
+}
+}
+{
+"name":"scepter-mount"
+"reload": 10,
+"x": 8.5,
+"y": 6,
+"rotate": true,
+"ejectEffect": "casing1",
+"shootSound": "shootScepterSecondary",
+"rotateSpeed": 3,
+"bullet": {
+"type":"BasicBulletType"
+"speed":12
+"damage":25
+"width": 4.5,
+"height": 35,
+"lifetime": 17.4,
+"shrinkX": 0.6,
+"shrinkY": 0,
+"shrinkInterp": "slope",
+"trailChance": 0.167,
+"trailColor": "f9c27a",
+"trailEffect":"bulletSparkSmokeTrailSmall",
+"trailSpread": 12,
+"shootEffect": "shootScepterSecondary",
+"hitEffect": "hitScepterSecondary",
+}
+}
+]
+}

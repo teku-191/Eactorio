@@ -1,0 +1,32 @@
+{
+	"type": "HeaterGenerator",
+	"size": 2,
+	"canOverdrive":true
+	"health": 300,
+	"hasItems": true,
+	"itemDuration": 420,
+	"powerProduction": 1.5,
+	"itemCapacity": 10,  
+	"heatOutput": 3,
+    "itemDurationMultipliers": {
+        "phase-fabric":10
+    },
+    "generateEffect": "none",
+    "consumes": {
+	"itemRadioactive":
+{"minradioactivity":0.5, "amount":1 }
+}
+	"requirements": [
+		"thorium/60",
+		"silicon/80",
+		"tungsten/50",
+		"oxide/25",
+	],
+	"category": "power",
+	"research": {
+		"parent": "rtg-generator",
+		"objectives": [
+		"裂变热堆"
+		]
+	}
+}

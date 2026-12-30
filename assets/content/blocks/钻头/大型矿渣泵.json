@@ -1,0 +1,41 @@
+{
+	"type": "Fracker",
+	"health": 540,
+	"size": 3,
+	"floating": true,
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	"liquidCapacity": 180,	
+	"itemCapacity": 20,	
+	"itemUseTime":120
+	"envRequired":0
+	//环境限制
+	//"details":"",
+	"requirements": [
+		"thorium/60"	
+		"silicon/110",
+		"tungsten/90",
+		"oxide/70",
+	],
+	"consumes": {
+	"power": 5
+	"liquids":{
+	    "liquids":[
+	    "water/0.2"
+	]  
+	},
+	"items": {
+		"items": [
+        "graphite/1"
+	]
+	}
+	},
+	"pumpAmount": 0.8,
+	"rotateSpeed": 1.25,
+	"result": "slag",
+	"baseEfficiency": 0.5,
+	"attribute": "slag",
+	"category": "production",
+	"research": "矿渣泵"
+}

@@ -1,0 +1,12 @@
+{
+  // 片段：放进单位/武器/炮塔/方块的 parts 数组。不要单独作为 content 文件。
+  // StatefulRegionPart：支持动态图层与动态颜色；状态按单位由 StatefulWeapon 每 tick 推进。
+  "type": "StatefulRegionPart",
+  "suffix": "-barrel",
+  // layerProgress：叠加到原版 layerOffset 的进度源（写法同原版 PartProgress）
+  "layerProgress": "warmup",
+  // colorProgress: 在 color 与 colorTo 间插值
+  "colorProgress": "charge",
+  "color": "ffffff",
+  "colorTo": "ff6600"
+}

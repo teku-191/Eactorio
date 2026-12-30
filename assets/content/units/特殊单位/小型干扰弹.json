@@ -1,0 +1,100 @@
+{
+"type":"missile"
+"template": "MissileUnitType",
+"controller": "MissileAI",
+"speed": 0,
+//"maxRange": 5,
+"lifetime": 540,
+"lowAltitude": true,
+"deathSound": "none",
+"targetUnderBlocks": false,
+"rotateSpeed": 0,
+"engineSize": 0,
+"fogRadius": 8,
+"health": 100,
+"targetPriority":100
+//将攻击优先级设为大值来让敌方优先攻击它
+"abilities":[
+{
+"type": "SuppressionFieldAbility"
+"orbRadius": 1
+"x": 0
+"y": 0
+"reload":120
+"maxDelay":600
+"range":0
+"effectColor":"f3a871"
+"color":"f3a871"
+"applyParticleChance":15
+"particleColor":"f3a871"
+"layer":104.9
+"particles":5
+"particleSize":2
+"particleLife":60
+"active":false
+}
+]
+"parts": [
+    {
+      "type": "HoverPart",
+      "x": 0,
+      "y": 0,
+      "sides": 6,
+      "radius": 8,
+      "phase": 120,
+      "stroke": 5,
+      "layerOffset": -1,
+      "color": "f3a871",
+    },
+{
+"type":"HaloPart",
+"y":0,
+"x":0,
+"tri":true,     
+//"mirror": true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"ff4d51",
+//"haloRotateSpeed":1,
+"haloRadius":7,
+//"haloRadiusTo":-5,
+"stroke":0.2,
+"strokeTo":0.4,
+//"shapeMoveRot":180
+"shapes":3,
+//"triLengthTo":2,
+"triLength":6
+//"radiusTo":24,
+"radius":3
+//"radiusTo":4
+//"haloRotation":15
+//"shapeMoveRot":195
+//"moveY":11
+},   
+{
+"type":"HaloPart",
+"y":0,
+"x":0,
+"tri":true,     
+//"mirror": true,
+"layer":110,
+"color":"f3a871",
+//"colorTo":"ff4d51",
+//"haloRotateSpeed":1,
+"haloRadius":-7,
+//"haloRadiusTo":-5,
+"stroke":0.2,
+"strokeTo":0.4,
+//"shapeMoveRot":180
+"shapes":3,
+//"triLengthTo":2,
+"triLength":6
+//"radiusTo":24,
+"radius":3
+//"radiusTo":4
+"haloRotation":60
+//"shapeMoveRot":195
+//"moveY":11
+},   
+]
+} 

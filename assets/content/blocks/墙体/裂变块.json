@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+    "armor": 12,
+  "health": 20250,	
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "fissile-matter/500"
+  ],
+  "category": "defense",
+}

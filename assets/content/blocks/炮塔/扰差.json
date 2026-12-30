@@ -1,0 +1,24 @@
+{
+  "type": "TractorBeamTurret",
+  "category": "turret",
+  "research": "parallax"
+  "requirements": [
+    { "item": "silicon", "amount": 160 },
+    { "item": "titanium", "amount": 110 },
+    { "item": "graphite", "amount": 50 }
+  ],
+  "hasPower": true,
+  "size": 2,
+  "force": 270
+  "scaledForce": 480
+  "targetGround":true
+  "targetAir":false
+  "conductivePower":true
+  "range": 300,
+  "damage": 0.3,
+  "scaledHealth": 160,
+  "rotateSpeed": 12,
+  "consumes": {
+    "power": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+    "armor": -10,
+  "health": 5650,	
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "metaglass/500"
+  ],
+  "category": "defense",
+}

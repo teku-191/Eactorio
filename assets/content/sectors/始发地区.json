@@ -1,0 +1,25 @@
+{
+//游戏内显示的名称
+//小字介绍
+//"description": "",
+//介绍
+"planet":"萨洛维拉"//母星名字
+"sector":10//区块坐标
+"alwaysUnlocked": false,  
+//"overrideLaunchDefaults":true
+
+"difficulty":2//难度  
+//"captureWave":20//胜利波次  
+"research": {
+"root":true,
+"name": "伽马酱的复仇-第二阶段"
+"planet":"萨洛维拉"
+"objectives": [
+{
+"type": "SectorComplete",//占领地图
+"preset": "区块27"
+},
+"interplanetary-accelerator"
+]
+},
+}

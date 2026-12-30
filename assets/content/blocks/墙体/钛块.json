@@ -1,0 +1,12 @@
+{
+  "type": "Wall",
+  "health": 7500,	
+  //
+ "buildVisibility":"menuSandboxOnly"	
+  "size": 3,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "titanium/500"
+  ],
+  "category": "defense",
+}

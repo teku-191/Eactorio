@@ -1,0 +1,8 @@
+"placeableLiquid":true
+//"floating":true
+"speed":0.12
+"displayedSpeed":15
+"junctionReplacement": "装甲交叉器"
+//拖动放置时使用的交叉器
+"bridgeReplacement": "装甲传送带桥"
+//拖动放置时使用的桥梁

@@ -1,0 +1,10 @@
+{
+"allowRectanglePlacement":true,   
+ "envDisabled":16
+ //在E星禁用
+"requirements": [
+		"lead/20",
+		"silicon/15"
+		"thorium/10"
+	],
+}

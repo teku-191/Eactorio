@@ -1,0 +1,569 @@
+
+{
+"envDisabled":0
+"envEnabled":-1
+"boostMultiplier":2.5
+"mineTier":6
+"mineSpeed":6
+"range":200
+"abilities": [
+{
+"type": "RepairFieldAbility"
+"reload": 180
+"amount": 30
+"range": 120
+}
+]
+"parts": [
+{
+"type":"ShapePart",
+"hollow":true,
+"sides":3,
+"x":0,"y":-11,
+"radius":3,
+//"radiusTo":23,
+"stroke":1,
+"strokeTo":1,
+"color":"84f490",
+"colorTo":"e54f34",
+//"rotateSpeed":0.25,
+"layer":110,
+"rotation":30
+},
+{
+"type":"shapePart",
+"hollow":true,
+"circle":true,
+"y":-6,
+"layer":110,
+"color":"84f490",
+"stroke":1,
+"strokeTo":1.5,
+//"radiusTo":8,
+"radius":4
+},
+
+{
+"type":"HaloPart",
+"y":-6,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"84f490",
+"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":4
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":12,
+"triLength":6
+//"radiusTo":24,
+"radius":3
+//"radiusTo":4
+"haloRotation":60
+},  
+{
+"type":"HaloPart",
+"y":-6,
+//"radius":2,
+"tri":true,
+"layer":110,
+"color":"84f490",
+"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":4
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":2,
+"triLengthTo":12,
+"triLength":6
+//"radiusTo":24,
+"radius":3
+//"radiusTo":4
+"haloRotation":-60
+}, 
+ {
+"type":"HaloPart",
+"mirror":true
+"x":10.5
+"y":7,
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":180,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"haloRotation":0
+}, 
+ {
+"type":"HaloPart",
+"mirror":true
+"x":10.5
+"y":7,
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":4,
+"radius":0
+"haloRotation":180
+}, 
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":20
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":20
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},   
+{
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":40
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":40
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":60
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":60
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},   
+{
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":80
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":80
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":100
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":100
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":120
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":120
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},   
+{
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":140
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":140
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},   
+{
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":160
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":8,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":135
+},  
+ {
+"type":"HaloPart",
+"mirror":true
+"x":0
+"y":8,
+"moveY":160
+"tri":true,
+"layer":110,
+"color":"84f490",
+//"colorTo":"f9ca97",
+//"haloRotateSpeed":0.5,
+"haloRadius":0
+//"haloRadiusTo":40,
+"stroke":0.2,
+//"strokeTo":0.4,
+"shapes":1,
+"triLengthTo":4,
+"triLength":0
+"radiusTo":3,
+"radius":0
+"haloRotation":0
+},  
+],
+"weapons":[
+{
+"name":"vela-weapon"
+"mirror": false,
+"top": false,
+"shake": 4,
+"shootY": 14,
+"x": 0
+"y": 0,
+"shoot":{
+"firstShotDelay":39,
+}
+"parentizeEffects": true,
+"reload": 200,
+"recoil": 0,
+"chargeSound": "chargeVela",
+"shootSound": "beamPlasma",
+"initialShootSound": "shootBeamPlasma",
+"continuous": true,
+"cooldownTime": 200,
+"shootStatus": "shielded",
+"shootStatusDuration": 199,
+"bullet": {
+"type":"ContinuousLaserBulletType"
+"damage": 35,
+"length": 200,
+"hitEffect": "hitMeltHeal",
+"drawSize": 420,
+"lifetime": 160,
+"shake": 1,
+"despawnEffect": "smokeCloud",
+"smokeEffect": "none",
+"chargeEffect": "greenLaserChargeSmall",
+//"incendChance": 0.1,
+//"incendSpread": 5,
+//"incendAmount": 1,
+//constant healing
+"healPercent": 1,
+"collidesTeam": true,
+"colors": [
+"98FFA933",
+"98FFA980",
+"B6FFCB",
+"FFFFFF"
+]
+
+},
+}
+{
+"type":"RepairBeamWeapon"
+"name":"repair-beam-weapon-center-large"
+"x": 11,
+"y": -7.5,
+"shootY": 6,
+"beamWidth": 0.8,
+"repairSpeed": 1.4,
+"bullet":{
+"type":"BulletType"
+"maxRange": 120,
+}
+}
+{
+  "targetGround":false,
+  "name": "雷霆1",
+  "layerOffset":-0.01,
+  "top":false
+  "shootSound": "shootLaser",
+  "reload": 5,
+  "x": -10.5,
+  "y": 7,
+  "rotate": true,
+  "rotationLimit":45,
+  "bullet": {
+"type": "LaserBoltBulletType",
+"speed": 8,
+"damage": 10,
+"lifetime": 26,
+"healPercent": 7.5,
+"collidesTeam": true,
+"backColor": "98ffa9",
+"frontColor": "ffffff"
+   // "width": 2,
+   // "height": 6, 
+  }
+},
+]
+}

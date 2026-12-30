@@ -1,0 +1,13 @@
+{
+  "type": "Wall",
+  "health": 12200,	
+ "buildVisibility":"menuSandboxOnly"
+  "size": 3, 
+  "insulated": true,
+  "absorbLasers": true,
+  "alwaysUnlocked": true,
+  "requirements": [
+  "plastanium/500"
+  ],
+  "category": "defense",
+}

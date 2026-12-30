@@ -1,0 +1,102 @@
+{
+	"type": "MultiCrafter",
+	"health": 540,
+	"itemCapacity": 20,	
+	"liquidCapacity": 20,
+	"size": 3,
+	"hasLiquids": true,
+	"hasItems": true,
+	"recipes": [    	
+	//铜
+	{      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "outputItems": [{"item": "copper", "amount": 5}],
+      "inputPower": 5,
+      "craftTime": 30,
+      "allowOverdrive": true
+    },
+    //铅
+    	{      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "outputItems": [{"item": "lead", "amount": 4}],
+      "inputPower": 5,
+      "craftTime": 30,
+      "allowOverdrive": true
+    },
+    //石墨
+    	{      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "inputPower": 5,
+      "outputItems": [{"item": "graphite", "amount": 3}],
+      "craftTime": 22.5,
+      "allowOverdrive": true
+    },
+    //钛
+	{      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "inputPower": 5,
+      "outputItems": [{"item": "titanium", "amount": 2}],
+      "craftTime": 30,
+      "allowOverdrive": true
+    },
+    //钍
+    {      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "inputPower": 5,
+      "outputItems": [{"item": "thorium", "amount": 2}],
+      "craftTime": 30
+      "allowOverdrive": true
+    },
+    //铍
+    {      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "inputPower": 5,
+      "outputItems": [{"item": "beryllium", "amount": 3}],
+      "craftTime": 40,
+      "allowOverdrive": true
+    },
+    //钨
+    {      
+      "inputItem": {"item": "scrap", "amount": 1},
+      "inputLiquid": {"liquid": "slag", "amount": 0.15},
+      "inputPower": 5,
+      "outputItems": [{"item": "tungsten", "amount": 2}],
+      "craftTime": 30,
+      "allowOverdrive": true
+    },
+    ]
+	"drawer": {
+    "type": "DrawMulti",
+		"drawers": [	
+		{
+		"type": "DrawRegion",
+		"suffix": "-b"
+		},	
+		{
+        "type": "DrawLiquidTile",
+        "drawLiquid": "slag"
+        },		
+        {
+		"type": "DrawRegion",
+		"suffix": "-r",
+		"spinSprite": true,
+		"rotateSpeed": 3.5
+		},
+        "DrawDefault"
+		]
+    },
+	"requirements": [
+		"thorium/85",
+		"silicon/180",
+		"plastanium/50",
+		"tungsten/65",
+	],
+	"category": "crafting",
+	"research": "disassembler"
+}

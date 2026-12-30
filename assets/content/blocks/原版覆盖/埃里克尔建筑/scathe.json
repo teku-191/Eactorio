@@ -1,0 +1,91 @@
+{  
+//"canOverdrive":false
+"coolantMultiplier":4
+"ammoTypes":{
+  "carbide":{
+  "type":"BulletType"
+  "damage": 0,
+  "speed": 0,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"c9a5c8"
+  "ammoMultiplier":2
+  "spawnUnit":"scathe-missile"  
+  }
+  "phase-fabric":{
+  "type":"BulletType"
+  "damage": 0,
+  "speed": 0,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"ffd37f"
+  "spawnUnit":"scathe-missile-phase"
+  "ammoMultiplier":3
+  "reloadMultiplier":0.75
+  "rangeChange":80
+  "unitSort":"mostShield"
+  }
+    "surge-alloy":{
+  "unitSort":"grouped"
+  "type":"BulletType"
+  "damage": 0,
+  "speed": 0,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"f7e97e"
+  "ammoMultiplier":1
+  "spawnUnit":"scathe-missile-surge"   
+  "rangeChange":-112
+  "reloadMultiplie":0.85
+  }    
+  "blast-compound":{
+  "type":"BulletType"
+  "damage": 0,
+  "speed": 0,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"c85c51"
+  "ammoMultiplier":1
+  "spawnUnit":"爆混创伤"   
+  "reloadMultiplier":0.9
+  }
+  "pyratite":{
+  "type":"BulletType"
+  "unitSort":"weakest"
+  "damage": 0,
+  "speed": 0, 
+  "lifetime": 5,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"f8ad42"
+  "ammoMultiplier":1
+  "reloadMultiplier":1.5
+  "fragBullets": 5,      
+  "fragRandomSpread": 0,
+  "fragSpread": 7.5,
+  "fragBullet":{
+  "type":"BulletType"
+  "lifetime": 5,
+  "damage": 0,
+  "speed": 0,
+  "shootEffect":"none",
+  "smokeEffect":"none"
+  "spawnUnit":"硫化创伤"   
+   }
+  } 
+  "fissile-matter":{
+  "type":"BulletType"
+  "unitSort":"strongest"
+  "damage": 0,
+  "speed": 0, 
+  "lifetime": 5,
+  "shootEffect":"shootBig",
+ "smokeEffect":"shootSmokeMissileColor"
+  "hitColor":"5e988f"
+  "ammoMultiplier":3
+  "reloadMultiplier":0.5
+  "spawnUnit":"裂变创伤"     
+  "rangeChange":96
+   }
+}
+}

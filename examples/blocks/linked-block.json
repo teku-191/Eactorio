@@ -1,0 +1,26 @@
+{
+  // LinkedBlock 链接方块基类：相邻同类建筑自动连成共享组，库存叠加，拆除按比例分配；
+  // 液体独立于组、每个建筑单独存，由 outputLiquids 控制输出。
+  // teku191、deepseek-flash 在 momiji 的基础上改进了连接纹理与连接上限。
+  "type": "LinkedBlock",
+  "size": 2,
+  "health": 300,
+  "requirements": [{"item": "copper", "amount": 30}, {"item": "lead", "amount": 20}],
+  "category": "storage",
+  "itemCapacity": 100,
+  "liquidCapacity": 40,
+
+  // ---- MomijiLib 字段 ----
+  "outputLiquids": true,       // 启用液体输出（需要原版 outputsLiquid: true 才生效）
+  "outputsLiquid": true,
+  "linkLiquids": true,         // 仅向同类建筑输出液体
+  "linkLimit": 4,              // 单个共享组最多包含的方块数；0 = 不限制
+  "coreLink": false,           // true：整组接入同队核心，库存并入核心池
+  "unstable": false,           // 等价于原版字段 buildVisibility: "unstable"
+
+  // ---- 自动拼接连接纹理 ----
+  "autotile": true,            // 启用 47 格 blob 自动拼接贴图
+  "teamAutotile": false,       // 阵营色图层也自动拼接（需要 @-team-autotile 图集）
+  "autotileByGroup": true,     // 只有同一共享组内的相邻方块才连成一片
+  "autotileGroupName": ""      // 可选：填另一方块名，让两者互相拼接（空字符串 = 只和同类拼）
+}

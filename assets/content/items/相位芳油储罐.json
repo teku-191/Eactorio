@@ -1,0 +1,12 @@
+{
+	"cost":1,	
+	"hidden":true  
+	"color": "84a94b",
+	//"alwaysUnlocked":true,   
+	"hardness":1,
+	"healthScaling": 1,
+	"radioactivity": 0,
+	"explosiveness": 3,
+	"flammability": 1, 
+	"research": "arkycite"
+}

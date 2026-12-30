@@ -1,0 +1,10 @@
+{
+"liquidMultiplier":1.75	
+"attributes":{
+	"steam":0,
+	"heat":0,
+	"spores":2,
+	"water":-1,
+	"oil":0 
+	},//地板属性 
+}

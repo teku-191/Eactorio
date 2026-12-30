@@ -1,0 +1,11 @@
+{
+  // PolyBlock 异形方块：1 个 1x1 主方块（2）+ N 个 1x1 附属方块（1）；0 = 空。
+  // shape 按行优先排列，第 0 行是最上面一行；必须恰好有一个 2（主方块）。
+  // 支持旋转（以主方块为原点逆时针 90°）与镜像 mirror。
+  "type": "PolyBlock",
+  "shape": "010121010",       // 十字形（3x3）；L 形见 "1120"
+  "category": "distribution",
+  "requirements": [{"item": "copper", "amount": 15}],
+  "health": 240,
+  "mirror": false             // true：允许镜像放置（手性形状会额外生成 -mirror 方块）
+}
