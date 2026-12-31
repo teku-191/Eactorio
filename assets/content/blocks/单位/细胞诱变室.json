@@ -31,27 +31,27 @@
   //洪潮
     {      
     "inputLiquids": [
-      "neoplasm/0.08333333333"
-      "water/0.25"
+      "neoplasm/0.1666666667"
+      "water/0.5"
       ],     
       "outputPayloads": [
       "renale/1"
       ],
-      "craftTime": 360,
-      "inputPower": 5, 
+      "craftTime": 480,
+      "inputPower": 6, 
       "allowOverdrive": true
     }
     //祸端
     {    
     "inputLiquids": [
-      "neoplasm/0.3333333333"
-      "water/1"
+      "neoplasm/0.6666666666"
+      "water/3"
       ],     
       "outputPayloads": [
       "latum/1"
       ],
-      "craftTime": 2160,      
-      "inputPower": 15,
+      "craftTime": 2700,      
+      "inputPower": 20,
       "allowOverdrive": true
     }
   ]

@@ -6,7 +6,7 @@
       "items": ["carbide","oxide","tungsten","beryllium","sand","surge-alloy","phase-fabric","silicon","thorium","graphite","copper","lead","metaglass","coal","titanium","scrap","plastanium","spore-pod","blast-compound","pyratite","dormant-cyst","fissile-matter","液氧储罐","液氢储罐","液氮储罐","液氰储罐","相位水储罐","相位冷冻液储罐","相位石油储罐","相位矿渣储罐","相位镓液储罐","相位芳油储罐","相位瘤液储罐"]
       
       "liquids": ["cyanogen","nitrogen","hydrogen","ozone","arkycite","neoplasm","slag","water","oil","cryofluid","gallium"],
-      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone"]
+      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone","latum","renale"]
     }
     {
       "planet":"serpulo",
@@ -14,7 +14,7 @@
       "items": ["carbide","oxide","tungsten","beryllium","sand","surge-alloy","phase-fabric","silicon","thorium","graphite","copper","lead","metaglass","coal","titanium","scrap","plastanium","spore-pod","blast-compound","pyratite","dormant-cyst","fissile-matter","液氧储罐","液氢储罐","液氮储罐","液氰储罐","相位水储罐","相位冷冻液储罐","相位石油储罐","相位矿渣储罐","相位镓液储罐","相位芳油储罐","相位瘤液储罐"]
       
       "liquids": ["cyanogen","nitrogen","hydrogen","ozone","arkycite","neoplasm","slag","water","oil","cryofluid","gallium"],
-      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone"]
+      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone","latum","renale"]
     }
     {
       "planet":"萨洛维拉",
@@ -22,7 +22,7 @@
       "items": ["carbide","oxide","tungsten","beryllium","sand","surge-alloy","phase-fabric","silicon","thorium","graphite","copper","lead","metaglass","coal","titanium","scrap","plastanium","spore-pod","blast-compound","pyratite","dormant-cyst","fissile-matter","液氧储罐","液氢储罐","液氮储罐","液氰储罐","相位水储罐","相位冷冻液储罐","相位石油储罐","相位矿渣储罐","相位镓液储罐","相位芳油储罐","相位瘤液储罐"]
       
       "liquids": ["cyanogen","nitrogen","hydrogen","ozone","arkycite","neoplasm","slag","water","oil","cryofluid","gallium"],
-      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone"]
+      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone","latum","renale"]
     }
     {
       "planet":"赛普克尔",
@@ -30,7 +30,7 @@
       "items": ["carbide","oxide","tungsten","beryllium","sand","surge-alloy","phase-fabric","silicon","thorium","graphite","copper","lead","metaglass","coal","titanium","scrap","plastanium","spore-pod","blast-compound","pyratite","dormant-cyst","fissile-matter","液氧储罐","液氢储罐","液氮储罐","液氰储罐","相位水储罐","相位冷冻液储罐","相位石油储罐","相位矿渣储罐","相位镓液储罐","相位芳油储罐","相位瘤液储罐"]
       
       "liquids": ["cyanogen","nitrogen","hydrogen","ozone","arkycite","neoplasm","slag","water","oil","cryofluid","gallium"],
-      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone"]
+      "units": ["dagger","mace","fortress","nova","pulsar","quasar","crawler","atrax","spiroct","arkyid","toxopid","flare","horizon","zenith","antumbra","eclipse","mono","poly","mega","quad","oct","risso","minke","bryde","sei","omura","retusa","oxynoe","cyerce","aegires","navanax","alpha","beta","gamma","scepter","reign","vela","corvus","stell","locus","precept","vanquish","conquer","merui","cleroi","anthicus","tecta","collaris","elude","avert","obviate","quell","disrupt","evoke","incite","emanate","manifold","assembly-drone","latum","renale"]
     }
     ]        
 }

@@ -130,7 +130,7 @@
     "color": "66ccff"
     //护盾颜色
   }*/
-    {
+    /*{
     "type": "ShockwaveAbility"
     //新增的震爆塔能力，让单位可以像震爆塔一样清理子弹
     "x": 0,
@@ -153,7 +153,32 @@
     //绘制的旋转速度
     "drawHeat": false
     
-  }
+  }*/
+
+//新增的状态效果影响能力
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "wet",
+    //效果名
+    //"healthMultiplier": 1.5,
+    //额外施加的生命值倍率
+    //"speedMultiplier": 1.2,
+    //额外施加的移速倍率
+    //"reloadMultiplier": 1.1,
+    //额外施加的开火速度倍率
+    //"damageTakenMultiplier": 0.9
+    //受伤害时多受到几倍伤害    
+    "regen": -5,
+    //生命值增长速度，填负数是扣血
+    //"armorMultiplier": 0.5
+    //装甲倍率
+  },
+/*  {
+    "type": "StatusInfluenceAbility",
+    "status": "freezing",
+    "regen": -5,
+    "armorMultiplier": 0.5
+  }*/
 
   ],
   "parts": [

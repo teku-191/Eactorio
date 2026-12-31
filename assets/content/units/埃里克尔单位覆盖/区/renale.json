@@ -1,6 +1,7 @@
 {
 "template": "NeoplasmUnitType",
 "research":"细胞诱变室"
+"immunities":[]
 "health": 350,
 "armor": 35,
 "hitSize": 9,
@@ -17,4 +18,89 @@
 "segmentPhase": 5,
 "segmentMag": 0.5,
 "speed": 1.2
+
+"abilities": [
+{
+"type": "RegenAbility",
+"percentAmount": 0.023809524
+},
+{
+"type": "LiquidExplodeAbility",
+"liquid": "neoplasm"
+},
+{
+"type": "LiquidRegenAbility",
+"liquid": "neoplasm",
+"slurpEffect": "neoplasmHeal"
+}
+{
+    "type": "StatusInfluenceAbility",
+    "status": "wet",
+    //效果名
+    "healthMultiplier": 2,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 0.8
+    //受伤害时多受到几倍伤害    
+    "regen": 2.5,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1.25
+    //装甲倍率
+  },
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "burning",
+    //效果名
+    "healthMultiplier": 1,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1.25,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 1.5
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1
+    //装甲倍率
+  },    
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "melting",
+    //效果名
+    "healthMultiplier": 1,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1.25,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 3
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1
+    //装甲倍率
+  },  
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "freezing",
+    //效果名
+    "healthMultiplier": 0.5,
+    //额外施加的生命值倍率
+    "speedMultiplier": 0.8,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 1
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 0.2
+    //装甲倍率
+  },
+]
+
 }

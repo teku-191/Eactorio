@@ -3,8 +3,10 @@ package momijiLib;
 
 import arc.Core;
 import arc.Events;
+import arc.math.Mathf;
 import arc.struct.Seq;
 import arc.util.Log;
+import arc.util.Nullable;
 import mindustry.Vars;
 import mindustry.content.Blocks;
 import mindustry.content.Items;
@@ -16,6 +18,7 @@ import mindustry.mod.ClassMap;
 import mindustry.mod.Mod;
 import mindustry.type.ItemStack;
 import mindustry.type.LiquidStack;
+import mindustry.type.Planet;
 import mindustry.world.Block;
 import mindustry.world.blocks.production.GenericCrafter;
 import mindustry.world.blocks.defense.turrets.LaserTurret;
@@ -44,6 +47,7 @@ import momijiLib.entities.abilities.OffsetForceFieldAbility;
 import momijiLib.entities.abilities.SegmentedShieldArcAbility;
 import momijiLib.entities.abilities.ShockwaveAbility;
 import momijiLib.entities.abilities.SpinningShieldArcAbility;
+import momijiLib.entities.abilities.StatusInfluenceAbility;
 import momijiLib.entities.part.ArcPart;
 import momijiLib.entities.part.HealthArcPart;
 import momijiLib.entities.part.HealthHaloPart;
@@ -101,7 +105,7 @@ import polyblock.PolyBlockLib;
 public class LibLoad extends Mod{
 
     /** 构建标记: 每次重要改动递增, 方便从日志确认装的是哪一版. */
-    public static final String BUILD = "2026-12-29-crawl-orbit-ai+capacitor-shared-grid";
+    public static final String BUILD = "2026-12-29-crawl-orbit-ai+capacitor-shared-grid+erekir-restore+verilus";
 
     static{
         //尽早替换内容解析器: 让 JSON 里可以直接写 "buildVisibility": "unstable"
@@ -150,6 +154,18 @@ public class LibLoad extends Mod{
 
     /** 是否把所有星球的行星际加速器候选改成"所有星球" (可用 planetLaunchSetup.json 细调). */
     public boolean allPlanetLaunches = true;
+
+    /** 是否把原版隐藏星球 (坦特罗斯) 设成"可见但不可直接着陆": 不在侧边栏行星列表里, 也不能点进去着陆. */
+    public boolean revealHiddenPlanets = true;
+
+    /** 是否解除 Erekir 的数字扇区锁定 (没有预设的扇区也能发射核心过去). */
+    public boolean unlockErekirNumberedSectors = true;
+
+    /** 是否让 Erekir 也支持核心蓝图与发射资源配置 (原版只有 Serpulo 开了这两个开关). */
+    public boolean erekirLaunchLoadout = true;
+
+    /** 是否把 verilus 改成 Serpulo 的卫星 (轨道半径/周期照抄 gier). */
+    public boolean verilusAroundSerpulo = true;
 
     /** PolyBlock 支持是否可用. jar 里缺少 polyblock 包时为 false: 只跳过相关功能, 不影响整局启动. */
     public static boolean polyBlockAvailable = true;
@@ -702,6 +718,32 @@ public class LibLoad extends Mod{
      * 总开关开启时, 各个子开关仍然可以单独关掉某一项.</p>
      */
     private void applyVanillaContentTweaks(){
+        //把原版隐藏星球(坦特罗斯)变成"可见但不可直接着陆"
+        if(revealHiddenPlanets && Planets.tantros != null){
+            Planets.tantros.visible = true;
+            Planets.tantros.accessible = true;
+            Planets.tantros.alwaysUnlocked = false;
+            Log.info("[MomijiLib] 星球 '@' 已设为可见但不可直接着陆.", Planets.tantros.name);
+        }
+
+        //解除 Erekir 的数字扇区锁定: 没有预设的扇区也能发射核心过去
+        if(unlockErekirNumberedSectors){
+            Planets.erekir.allowLaunchToNumbered = true;
+            Log.info("[MomijiLib] 星球 'erekir' 已解除数字扇区锁定.");
+        }
+
+        //Erekir 也支持核心蓝图与发射资源配置
+        if(erekirLaunchLoadout){
+            Planets.erekir.allowLaunchSchematics = true;
+            Planets.erekir.allowLaunchLoadout = true;
+            Log.info("[MomijiLib] 星球 'erekir' 已启用核心蓝图与发射资源配置.");
+        }
+
+        //verilus 改成 Serpulo 的卫星, 轨道半径/周期照抄 gier
+        if(verilusAroundSerpulo){
+            setPlanetParent(Planets.verilus, Planets.serpulo, Planets.gier);
+        }
+
         //把每颗星球的行星际加速器候选改成"所有星球", 让任意星球上的加速器都能去别的星球
         if(allPlanetLaunches){
             PlanetLaunchSetup.apply();
@@ -769,6 +811,50 @@ public class LibLoad extends Mod{
         //retusa 等海军、以及 JSON 单位)都补上维修指令.
         //必须在 content.init() 之后执行, 否则会打乱 UnitType 自动补默认指令的逻辑.
         RepairCommandSupport.install();
+    }
+
+    /**
+     * 改变一颗星球的环绕对象 (变成另一颗星球的卫星), 可选照抄一颗模板星球的轨道半径/周期.
+     *
+     * <p>原版 {@code Planet} 的轨道参数是构造时一次算好的
+     * ({@code orbitRadius = parent.totalRadius + parent.orbitSpacing + totalRadius},
+     * {@code orbitTime = orbitRadius^1.5 * 1000}), 运行期换父级必须自己重算, 并维护两边的 {@code children}
+     * 和整条父链的 {@code totalRadius}, 否则 Universe.updatePlanet 算出来的世界坐标会是错的.</p>
+     *
+     * <p>(星球功能拆分时 PlanetUtil.setParent 搬去了 teku-planetlab, 这里在本库按原实现恢复一份.)</p>
+     */
+    private static void setPlanetParent(Planet planet, @Nullable Planet newParent, @Nullable Planet orbitTemplate){
+        if(planet == null) return;
+
+        Planet oldParent = planet.parent;
+
+        //先从旧父级摘掉, 避免 children 里出现两份
+        if(oldParent != null) oldParent.children.remove(planet);
+
+        planet.parent = newParent;
+
+        //按原版构造函数的方式重算轨道
+        planet.orbitRadius = newParent == null ? 0f : (newParent.totalRadius + newParent.orbitSpacing + planet.totalRadius);
+        planet.orbitTime = Mathf.pow(planet.orbitRadius, 1.5f) * 1000f;
+
+        //照抄模板星球的轨道参数
+        if(orbitTemplate != null){
+            planet.orbitRadius = orbitTemplate.orbitRadius;
+            planet.orbitTime = orbitTemplate.orbitTime;
+        }
+
+        //solarSystem 是"沿 parent 一直往上找到的根", 换父级后要重算
+        planet.solarSystem = newParent == null ? planet : newParent.solarSystem;
+
+        if(newParent != null && !newParent.children.contains(planet)){
+            newParent.children.add(planet);
+        }
+
+        //totalRadius 依赖子星球的 orbitRadius, 所以要自底向上刷新整条链
+        for(Planet p = newParent; p != null; p = p.parent) p.updateTotalRadius();
+        for(Planet p = oldParent; p != null; p = p.parent) p.updateTotalRadius();
+
+        Log.info("[MomijiLib] 星球 '@' 已改为环绕 '@'.", planet.name, newParent == null ? "<center>" : newParent.name);
     }
 
     @Override
@@ -856,6 +942,8 @@ public class LibLoad extends Mod{
         ClassMap.classes.put("IndependentForceFieldAbility", IndependentForceFieldAbility.class);
         //震爆塔能力版: "type": "ShockwaveAbility"
         ClassMap.classes.put("ShockwaveAbility", ShockwaveAbility.class);
+        //状态影响: "type": "StatusInfluenceAbility"
+        ClassMap.classes.put("StatusInfluenceAbility", StatusInfluenceAbility.class);
         ClassMap.classes.put("HealthDrawTurret", HealthDrawTurret.class);
         ClassMap.classes.put("HealthDrawBlockParts", HealthDrawBlockParts.class);
         ClassMap.classes.put("BatchDumpBridge", BatchDumpBridge.class);

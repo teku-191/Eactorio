@@ -1,6 +1,7 @@
 {
 "template": "NeoplasmUnitType",
 "research":"renale"
+"immunities":[]
 "health": 75000,
 "armor": 2,
 "hitSize": 48,
@@ -15,4 +16,93 @@
 "segmentScl": 4,
 "segmentPhase": 5,
 "speed": 0.9,
+"abilities": [
+{
+"type": "RegenAbility",
+"percentAmount": 0.023809524
+},
+{
+"type": "LiquidExplodeAbility",
+"liquid": "neoplasm"
+},
+{
+"type": "LiquidRegenAbility",
+"liquid": "neoplasm",
+"slurpEffect": "neoplasmHeal"
+}
+{
+"type": "SpawnDeathAbility",
+"unit": "renale",
+"amount": 5,
+"spread": 11
+}
+{
+    "type": "StatusInfluenceAbility",
+    "status": "wet",
+    //效果名
+    "healthMultiplier": 1.5,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 0.8
+    //受伤害时多受到几倍伤害    
+    "regen": 5,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1.25
+    //装甲倍率
+  },
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "burning",
+    //效果名
+    "healthMultiplier": 1,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1.25,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 1.5
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1
+    //装甲倍率
+  },    
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "melting",
+    //效果名
+    "healthMultiplier": 1,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1.25,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 3
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 1
+    //装甲倍率
+  },  
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "freezing",
+    //效果名
+    "healthMultiplier": 0.2,
+    //额外施加的生命值倍率
+    "speedMultiplier": 1,
+    //额外施加的移速倍率
+    "reloadMultiplier": 1,
+    //额外施加的开火速度倍率
+    "damageTakenMultiplier": 1
+    //受伤害时多受到几倍伤害    
+    "regen": 0,
+    //生命值增长速度，填负数是扣血，按秒计算
+    "armorMultiplier": 0.5
+    //装甲倍率
+  },
+]
 }

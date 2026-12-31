@@ -1,18 +1,14 @@
+# MomijiLib
 
-# Eactorio-E星工厂
-本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品
-模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容
-**本模组的Java内容由Momiji-TekuLib支持，你可以在遵守协议的情况下将模组的Java部分提取出来以用于你正在开发的项目中**
-# Momiji-TekuLib
-**Momiji-TekuLib 是在 [MomijiLib](https://github.com/Momiji142857)（作者 momiji）与 自适应核心数据库（Adaptive Core Database，作者 guiY）两者的基础上开发的 Mindustry 模组前置库。**
-本库现由 **teku191** 与 **deepseek-flash** 维护与扩展，目标是把更多"原版 JSON 做不了"的能力变成可直接在 JSON 中配置的内容类型。但更新比较缓慢。
+**MomijiLib 是在 [MomijiLib](https://github.com/Momiji142857)（作者 momiji）与 自适应核心数据库（Adaptive Core Database，作者 guiY）两者的基础上开发的 Mindustry 模组前置库。**
+本库现由 **teku191** 与 **deepseek-flash** 维护与扩展，目标是把更多"原版就能做、但 JSON 做不了"的能力变成可直接在 JSON 中配置的内容类型。
 
-- 面向 Mindustry **160.x**（`mod.json` 中 `minGameVersion: 160`，在 160.5～160.7 上开发与测试，兼容MindustryX）
+- 面向 Mindustry **160.x**（`mod.json` 中 `minGameVersion: 160`，在 160.7 上开发与测试）
 - 内部名 `momiji-lib`，入口类 `momijiLib.LibLoad`
 - JSON 里直接写 `"type": "MultiCrafter"` 等名字即可创建对应内容
 - 许可：GPL-3.0
 
-> 曾经的成就系统与星球实验室已拆分为独立模组（`momiji-achievements` / `teku-planetlab`），**不在本库内**，这里不再介绍。
+> 成就系统与星球实验室已拆分为独立模组（`momiji-achievements` / `teku-planetlab`），**不在本库内**，这里不再介绍。
 
 ## 目录
 
@@ -62,7 +58,7 @@ gradlew deploy
 模组的 JSON 内容放在 `content/` 下，路径与原版一致，例如 `assets/content/blocks/xxx.json`、`assets/content/units/xxx.json`。本库自己带的示例内容在 `assets/content/`、`assets/portraits/`。
 
 > 每种 JSON 可调用类的最小示例与字段注释见 [`examples/`](examples/README.md)（按 blocks / units / parts / weapons / bullets / abilities / drawers / configs 分类）。这些示例不在 `assets/` 里，不会被打包进 jar。
-当然，如果你有需要，也可以直接借用模组的Json文件作为参考。** 我个人不建议你这么做，因为那些文件里面的字段简直就是缩进地狱。 **
+
 ---
 
 ## 快速开始
@@ -583,10 +579,57 @@ JSON 示例（新单位）：
 | `OffsetForceFieldAbility` | `Ability`(力场) | 可配置多边形力场；`x/y`、`offsetFollowsRotation`(true)、`followRotation`(false)、`spinSpeed`、`attackSpinMultiplier`(1)、`spinSmooth`(0.15)、`pushUnits`(false)、`pushDiffLayer`(true)、`pushEffectChance`(0.3)、`pushEffect`、`chanceDeflect`(-1)、`reflectVel`(1)、`reflectTime`(0.5)、`reflectBuildingDamage`(1)、`deflectSound`、`color`、`hitFlashStrength`(1)、`hitFlashDuration`(10/60) |
 | `IndependentForceFieldAbility` | `OffsetForceFieldAbility` | 与上一个相同，但护盾容量放在能力自己的 `data` 里，不走单位共享 `shield` 池 |
 | `ShockwaveAbility` | `Ability` | 震爆塔能力的单位版；`x/y`、`offsetFollowsRotation`(true)、`range`(170)、`reload`(80)、`bulletDamage`(160)、`falloffCount`(20)、`shake`(2)、`checkInterval`(8)、`cooldownMultiplier`(1)、`shootSound`(shockwaveTower)、`hitEffect`、`waveEffect`、`drawHeat`、`heatRegionName`、`shapeRotateSpeed`(1)、`shapeRadius`(6)、`shapeSides`(4) |
+| `StatusInfluenceAbility` | `Ability` | 状态影响：单位拥有指定状态效果时修改基础属性，状态消失后恢复（详见下文） |
 
 **AI 控制器（JSON `controller` / `defaultController` 可用）：** `HangarAI`、`RepairSupportAI`（非飞行单位维修 AI）、`CrawlOrbitAI`（毛毛虫绕圈碾压 AI，原版 `latum` / `renale` 已默认换上）。`RepairCommandSupport` 会给"非飞行 + 有治疗武器"的单位补上维修指令（`SupportRepairCommand`）。
 
 > 注意 160.7 的 `ContentParser`：单位 JSON 用 `"controller"`（或 `"defaultController"`）设置 AI；`"aiController"` 键有解析问题，不要用。
+
+## 状态影响（StatusInfluenceAbility）
+
+挂载后，当单位拥有 `status` 指定的状态效果时修改其基础属性；状态消失后自动恢复。
+
+| 字段 | 默认 | 说明 |
+| --- | --- | --- |
+| `status` | `null` | 触发状态（JSON 写内容名，如 `"overclock"`） |
+| `statusName` | `null` | 可选，`init()` 时延迟解析的状态名 |
+| `healthMultiplier` | `1` | 生命上限倍率；变化时当前血量同比例缩放，恢复时按比例缩回 |
+| `regen` | `0` | 自修复速度（生命值/秒，可为负） |
+| `speedMultiplier` | `1` | 移动与转向速度倍率 |
+| `damageMultiplier` | `1` | 造成伤害倍率 |
+| `armorMultiplier` | `1` | 当前有效护甲（优先 `armorOverride`，否则 `armor`）的倍率 |
+| `reloadMultiplier` | `1` | 开火速率倍率（与原版 `reloadMultiplier` 一致，越大越快） |
+| `buildSpeedMultiplier` | `1` | 建造速度倍率 |
+| `damageTakenMultiplier` | `1` | 受到伤害倍率（`0.5` = 只受一半，`2` = 受双倍） |
+
+叠加规则：除 `regen` 外均按**乘法**叠加；`regen` 按**加法**叠加，同一单位上多个本能力由第一个实例统一汇总后结算一次（正数 `unit.heal`，负数直接扣血并在归零时 `kill`）。
+
+实现要点：
+
+- 160.7 的 `StatusComp.update()` 先重置并重算 `speedMultiplier / damageMultiplier / reloadMultiplier / buildSpeedMultiplier / healthMultiplier / armorOverride`（状态效果自身的倍率已乘在里面），之后才执行 `Ability.update()`，所以直接在其基础上乘算，状态何时添加、能力在列表中的顺序都不影响状态的自身修改。
+- `damageTakenMultiplier` 通过 `unit.healthMultiplier *= 1 / damageTakenMultiplier` 实现（160.7 的 `healthMultiplier` 实际是伤害除数）；设为 `0` 相当于免伤。
+- 生命倍率通过缩放 `unit.maxHealth` 和 `unit.health` 实现，上次应用的倍率存放在能力自己的 `data`（会随存档/同步保存），读档后 `setType` 重置 `maxHealth` 时也能正确恢复。
+- 护甲倍率写回 `unit.armorOverride`，原版每 tick 会重置它，状态结束后自动恢复。
+- 单位信息 UI：触发状态像原版一样带状态图标（`emoji()`）并附带悬停提示；数值按好坏着色——增益用 `[stat]`，负面/减益用 `[negstat]`（红色），例如 `healthMultiplier < 1`、`damageTakenMultiplier > 1`、负的 `regen`。各项只在非默认值时显示。
+
+```json
+"abilities": [
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "overclock",
+    "healthMultiplier": 1.5,
+    "speedMultiplier": 1.2,
+    "reloadMultiplier": 1.1,
+    "damageTakenMultiplier": 0.9
+  },
+  {
+    "type": "StatusInfluenceAbility",
+    "status": "freezing",
+    "regen": -5,
+    "armorMultiplier": 0.5
+  }
+]
+```
 
 ## 舰载机库（Hangar）
 
@@ -841,6 +884,10 @@ JSON 示例（新单位）：
 
 | 子开关 | 默认 | 改了什么 |
 | --- | --- | --- |
+| `revealHiddenPlanets` | 开 | 原版隐藏星球坦特罗斯（`tantros`）设为可见但不可直接着陆 |
+| `unlockErekirNumberedSectors` | 开 | 解除 Erekir 的数字扇区锁定（`allowLaunchToNumbered`），没有预设的扇区也能发射核心过去 |
+| `erekirLaunchLoadout` | 开 | Erekir 也支持核心蓝图与发射资源配置（`allowLaunchSchematics` / `allowLaunchLoadout`） |
+| `verilusAroundSerpulo` | 开 | 把 `verilus` 改成 Serpulo 的卫星（`setParent` 重算轨道，轨道半径 / 周期照抄 `gier`） |
 | `erekirTurretCoolant` | 开 | Erekir 科技树物品炮台的固定水冷 → 任意冷却液（`ConsumeCoolant`，同流量）。受影响：`breach`/`diffuse`/`titan`/`disperse`/`scathe`/`smite` |
 | `siliconSmelterTweak` | 开 | 硅冶炼厂：去掉耗电、沙子 2→1 |
 | `impactDrillOzoneTweak` | 开 | 冲击钻：臭氧 3/s→2/s |
@@ -898,7 +945,7 @@ JSON 示例（新单位）：
 
 - 本库基于 **MomijiLib**（momiji）与 **自适应核心数据库**（guiY）开发与整合。
 - 来自 momiji 的原始实现：`OmniCrafter`、`LinkedDrill`、`LinkedBeamDrill`、`BatchDumpBridge`、`ItemLiquidJunction`、`TubePart`；
-  `LinkedBlock` 与 `MultiCrafter` 在 momiji 的基础上由 teku191、deepseek-flash 改进（连接纹理与连接上限；按配方显示 draw、移动端滑动选择配方BUG修复）。
+  `LinkedBlock` 与 `MultiCrafter` 在 momiji 的基础上由 teku191、deepseek-flash 改进（连接纹理与连接上限；按配方显示 draw、移动端滑动选择配方）。
 - 其余功能与代码由 **teku191、deepseek-flash** 开发；源码注释中的 `@author` / 文件头注释标明归属。
 - 特别感谢 EVE / 群友与所有提供思路和反馈的人。
 
